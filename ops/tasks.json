@@ -339,10 +339,15 @@
           "at": "2026-12-30T12:07:18Z",
           "role": "manager",
           "text": "submitted upstream PR #8912 (open); awaiting maintainer review"
+        },
+        {
+          "at": "2026-12-30T12:08:24Z",
+          "role": "manager",
+          "text": "PR #8912 opened; blocked on CLA: owner must sign open62541 CLA at https://cla-assistant.io/open62541/open62541?pullRequest=8912 (legal action, not done by agent)"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T12:07:18Z",
+      "updated": "2026-12-30T12:08:24Z",
       "pr_url": "https://github.com/open62541/open62541/pull/8912"
     },
     {
