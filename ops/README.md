@@ -74,7 +74,7 @@ and a list of what was **not** verified. Handoffs are recorded as task notes
 
 ## Concurrency and conflict handling
 
-- Maximum **50 active tasks** (configured by `runtime.max_concurrent_bots` in `team.json`, enforced by `ops.py validate`).
+- Maximum **16 active tasks** (configured by `runtime.max_concurrent_bots` in `team.json`, enforced by `ops.py validate`).
 - One owner role per task; leases default to 120 minutes and can be reclaimed by
   the Manager with an audit note.
 - One task, one branch (`osa/<task-id>`), one isolated worktree/checkout; two
