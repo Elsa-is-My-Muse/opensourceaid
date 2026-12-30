@@ -1,0 +1,27 @@
+ninja: Entering directory `/home/elsa/osa-t26-build-bin'
+[0/1] Re-running CMake...
+-- NanoMQ versions --
+-- Configuring for NanoMQ version 0.25.7
+-- Build NanoMQ with ACL support --
+-- MODE [Release] --
+NNG_TESTS=ON
+NNG_TOOLS=ON
+-- Configuring for NNG version 1.12.4
+-- Building static libs.
+ Check MQTT_QUIC_CLIENT support:  
+ Check MQTT_QUIC_TRANSPORT support:  
+-- Test zt disabled (unconfigured)
+Install prefix: /usr/local
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/elsa/osa-t26-build-bin
+[1/10] Building C object nanomq/CMakeFiles/nanomq.dir/webhook_post.c.o
+[2/10] Building C object nanomq/CMakeFiles/nanomq.dir/sub_handler.c.o
+[3/10] Building C object nanomq/CMakeFiles/nanomq.dir/apps/nng_bridge.c.o
+[4/10] Building C object nanomq/CMakeFiles/nanomq.dir/bridge.c.o
+[5/10] Building C object nanomq/CMakeFiles/nanomq.dir/pub_handler.c.o
+[6/10] Building C object nanomq/CMakeFiles/nanomq.dir/rest_api.c.o
+[7/10] Building C object nng/CMakeFiles/nng.dir/src/sp/protocol/mqtt/nmq_mqtt.c.o
+[8/10] Building C object nanomq/CMakeFiles/nanomq.dir/apps/broker.c.o
+[9/10] Linking C static library nng/libnng.a
+[10/10] Linking C executable nanomq/nanomq

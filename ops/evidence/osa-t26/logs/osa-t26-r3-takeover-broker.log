@@ -1,0 +1,21 @@
+Abort finding default config path
+path :/home/elsa/osa-t26-build-bin/nanomq/nanomq
+Set new conf path from env: (null)
+NanoMQ Broker is started successfully!
+2026-12-31 03:40:10 [174812] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: obs-9fda1f9499 online!
+2026-12-31 03:40:10 [174824] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: ta-9fda1f9499 online!
+2026-12-31 03:40:10 [174822] ERROR /mnt/g/test/work/upstream/nanomq/nng/src/core/pipe.c:492 nni_pipe_set_pid: Client ID collision or set ID failed!
+2026-12-31 03:40:10 [174811] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/transport/mqtt/broker_tcp.c:594 tcptran_pipe_recv_cb: nni aio recv error!! Object closed
+
+2026-12-31 03:40:10 [174826] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/nmq_mqtt.c:239 nano_pipe_timer_cb: closing pipe due to session conflict
+2026-12-31 03:40:10 [174811] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/transport/mqtt/broker_tcp.c:865 tcptran_pipe_recv_cb: tcptran_pipe_recv_cb: recv_error rv: 139
+
+2026-12-31 03:40:10 [174822] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: ta-9fda1f9499 online!
+2026-12-31 03:40:10 [174815] ERROR /mnt/g/test/work/upstream/nanomq/nanomq/pub_handler.c:2015 handle_pub: Topic Alias 1 is not established on this connection
+2026-12-31 03:40:10 [174825] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/transport/mqtt/broker_tcp.c:594 tcptran_pipe_recv_cb: nni aio recv error!! Object closed
+
+2026-12-31 03:40:10 [174825] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/transport/mqtt/broker_tcp.c:865 tcptran_pipe_recv_cb: tcptran_pipe_recv_cb: recv_error rv: 139
+
+2026-12-31 03:40:12 [174819] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1365 nano_msg_notify: obs-9fda1f9499 offline!
+2026-12-31 03:40:12 [174807] ERROR /mnt/g/test/work/upstream/nanomq/nanomq/apps/broker.c:117 sig_handler: signal signumber: 15 received!
+

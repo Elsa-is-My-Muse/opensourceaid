@@ -1,0 +1,28 @@
+Internal ctest changing into directory: /home/elsa/osa-t26-build
+Test project /home/elsa/osa-t26-build
+      Start  77: nng.mqtt.transport.mqtt.mqtt_tcp_test
+ 1/11 Test  #77: nng.mqtt.transport.mqtt.mqtt_tcp_test ...   Passed    2.24 sec
+      Start  97: nng.mqtt_tcp
+ 2/11 Test  #97: nng.mqtt_tcp ............................   Passed   11.07 sec
+      Start  98: nng.mqtt_broker_tcp
+ 3/11 Test  #98: nng.mqtt_broker_tcp .....................   Passed    0.04 sec
+      Start  99: nng.mqttv5_broker_tcp
+ 4/11 Test  #99: nng.mqttv5_broker_tcp ...................   Passed    0.05 sec
+      Start 126: nanomq.broker_recv_error_test
+ 5/11 Test #126: nanomq.broker_recv_error_test ...........   Passed    0.00 sec
+      Start 127: nanomq.broker_topic_alias_test
+ 6/11 Test #127: nanomq.broker_topic_alias_test ..........   Passed    0.00 sec
+      Start 130: nanomq.pub_handler_test
+ 7/11 Test #130: nanomq.pub_handler_test .................   Passed    0.00 sec
+      Start 133: nanomq.auth_http_fail_closed_test
+ 8/11 Test #133: nanomq.auth_http_fail_closed_test .......   Passed    0.00 sec
+      Start 137: nanomq.broker_order_test
+ 9/11 Test #137: nanomq.broker_order_test ................   Passed    3.01 sec
+      Start 138: nanomq.broker_order_contract_test
+10/11 Test #138: nanomq.broker_order_contract_test .......   Passed    0.03 sec
+      Start 139: nanomq.broker_order_backpressure_test
+11/11 Test #139: nanomq.broker_order_backpressure_test ...   Passed   11.00 sec
+
+100% tests passed, 0 tests failed out of 11
+
+Total Test time (real) =  27.45 sec

@@ -1500,7 +1500,7 @@
       "title": "NanoMQ: MQTT5 topic alias leaks across network connections (#2524)",
       "kind": "development",
       "role": "developer-3",
-      "status": "in_progress",
+      "status": "blocked",
       "priority": 2,
       "repo": "nanomq/nanomq",
       "issue": 2524,
@@ -1539,10 +1539,25 @@
           "at": "2026-12-30T19:34:31Z",
           "role": "developer-3",
           "text": "round-2 Codex REQUEST CHANGES: retired-address stale state, close orphan queue, key uniqueness; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T19:48:21Z",
+          "role": "developer-3",
+          "text": "round-2 fix 43305b95 + nng hook 7f20dcab: connection open/retire hooks, refcounted ownership, exact DISCONNECT tests; round-3 review dispatched"
+        },
+        {
+          "at": "2026-12-30T19:52:40Z",
+          "role": "developer-3",
+          "text": "round-3 review attempt 1 failed/partial (declined concurrency review; nng submodule must land first); retry dispatched"
+        },
+        {
+          "at": "2026-12-30T19:56:55Z",
+          "role": "developer-3",
+          "text": "paused after 3 review rounds: round-3 Codex still finds lifecycle races (duplicate CONNACK open, unordered callbacks, unsafe teardown, init retries) and fix requires landing NanoNNG submodule hook upstream first; no PR submitted; local branch 43305b95 + nng 7f20dcab retained"
         }
       ],
       "created": "2026-12-30T18:47:09Z",
-      "updated": "2026-12-30T19:34:31Z"
+      "updated": "2026-12-30T19:56:55Z"
     },
     {
       "id": "osa-t27",
@@ -1570,6 +1585,33 @@
       ],
       "created": "2026-12-30T19:35:19Z",
       "updated": "2026-12-30T19:35:20Z"
+    },
+    {
+      "id": "osa-t28",
+      "title": "EVerest/libocpp: ChangeConfiguration accepts SupplyVoltage=0 causing FLT_MAX/0W (#3726)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "in_progress",
+      "priority": 2,
+      "repo": "EVerest/EVerest",
+      "issue": 3726,
+      "dedupe_key": "EVerest/EVerest#3726",
+      "deps": [],
+      "owner": "developer-2",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T21:43:58Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T19:43:58Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T19:43:58Z",
+      "updated": "2026-12-30T19:43:58Z"
     }
   ]
 }
