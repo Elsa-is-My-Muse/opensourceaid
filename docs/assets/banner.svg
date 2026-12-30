@@ -17,14 +17,14 @@
   <text x="96" y="208" font-family="Georgia, 'Times New Roman', 'Noto Serif SC', serif" font-size="86" font-weight="700" fill="#1f2933">OpenSourceAid</text>
   <text x="96" y="264" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="30" fill="#3f4a56">Lend a hand — or a GPU — to open source projects that need it.</text>
   <g font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="20" font-weight="600">
-    <rect x="96" y="300" width="170" height="46" rx="23" fill="#2f6f4e"/>
-    <text x="181" y="330" fill="#ffffff" text-anchor="middle">Code &amp; reviews</text>
-    <rect x="282" y="300" width="150" height="46" rx="23" fill="#ffffff" stroke="#2f6f4e" stroke-width="2"/>
-    <text x="357" y="330" fill="#2f6f4e" text-anchor="middle">Tests &amp; docs</text>
-    <rect x="448" y="300" width="150" height="46" rx="23" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
-    <text x="523" y="330" fill="#b45309" text-anchor="middle">Spare compute</text>
-    <rect x="614" y="300" width="170" height="46" rx="23" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-    <text x="699" y="330" fill="#1f2933" text-anchor="middle">Translations</text>
+    <rect x="96" y="300" width="182" height="46" rx="23" fill="#2f6f4e"/>
+    <text x="187" y="330" fill="#ffffff" text-anchor="middle">Code &amp; reviews</text>
+    <rect x="290" y="300" width="178" height="46" rx="23" fill="#ffffff" stroke="#2f6f4e" stroke-width="2"/>
+    <text x="379" y="330" fill="#2f6f4e" text-anchor="middle">Tests &amp; docs</text>
+    <rect x="480" y="300" width="196" height="46" rx="23" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+    <text x="578" y="330" fill="#b45309" text-anchor="middle">Spare compute</text>
+    <rect x="688" y="300" width="182" height="46" rx="23" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+    <text x="779" y="330" fill="#1f2933" text-anchor="middle">Translations</text>
   </g>
   <text x="1180" y="392" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="18" fill="#6b7280" text-anchor="end">github.com/Elsa-is-My-Muse/opensourceaid</text>
 </svg>
