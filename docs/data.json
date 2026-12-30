@@ -9,13 +9,13 @@
   "stats": {
     "contributors": 1,
     "volunteers_registered": 0,
-    "projects": 11,
-    "records_total": 12,
-    "pr_total": 12,
+    "projects": 12,
+    "records_total": 13,
+    "pr_total": 13,
     "merged": 1,
     "accepted_manually": 0,
     "accepted": 1,
-    "open": 11,
+    "open": 12,
     "closed_unaccepted": 0,
     "other_total": 0,
     "as_of": "2026-12-30"
@@ -52,8 +52,8 @@
       "accepted": 1,
       "merged": 1,
       "accepted_manually": 0,
-      "pr_total": 12,
-      "pr_open": 11,
+      "pr_total": 13,
+      "pr_open": 12,
       "other": 0,
       "skills": [],
       "interests": [],
@@ -101,6 +101,19 @@
       "status_label": "Open",
       "date": "2026-12-30",
       "summary": "Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries."
+    },
+    {
+      "id": "2026-12-30-paho-mqtt-c-1786",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "eclipse-paho/paho.mqtt.c",
+      "url": "https://github.com/eclipse-paho/paho.mqtt.c/pull/1786",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Reject wildcard characters in PUBLISH topic names across packet parsing, serialization, client APIs and restored persisted commands, with MQTT 3.1.1/5 tests."
     },
     {
       "id": "2026-12-30-open62541-8912",

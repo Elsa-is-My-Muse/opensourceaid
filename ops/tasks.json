@@ -1025,20 +1025,21 @@
       "title": "paho.mqtt.c: reject wildcard characters (+/#) in PUBLISH topic names (#1677)",
       "kind": "development",
       "role": "developer-2",
-      "status": "testing",
+      "status": "done",
       "priority": 1,
       "repo": "eclipse-paho/paho.mqtt.c",
       "issue": 1677,
       "dedupe_key": "eclipse-paho/paho.mqtt.c#1677",
       "deps": [],
-      "owner": "developer-2",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T17:21:04Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t18",
       "artifacts": [
         "ops/evidence/osa-t18/dev-report.md",
-        "ops/evidence/osa-t18/dev-report.md,ops/evidence/osa-t18/review.md"
+        "ops/evidence/osa-t18/dev-report.md,ops/evidence/osa-t18/review.md",
+        "ops/evidence/osa-t18/dev-report.md,ops/evidence/osa-t18/review.md,ops/evidence/osa-t18/review-round2.md,ops/evidence/osa-t18/review-round3.md,ops/evidence/osa-t18/tests.md,ops/approvals/osa-t18.md"
       ],
       "notes": [
         {
@@ -1075,10 +1076,26 @@
           "at": "2026-12-30T16:25:18Z",
           "role": "developer-2",
           "text": "round-3 Codex APPROVE dd2a8893; final independent tester dispatched"
+        },
+        {
+          "at": "2026-12-30T16:36:46Z",
+          "role": "developer-2",
+          "text": "Codex round3 APPROVE dd2a8893; final independent tests PASS"
+        },
+        {
+          "at": "2026-12-30T16:36:48Z",
+          "role": "developer-2",
+          "text": "PR #1786 opened; registered 2026-12-30-paho-mqtt-c-1786; ECA human prerequisite noted"
+        },
+        {
+          "at": "2026-12-30T16:36:50Z",
+          "role": "manager",
+          "text": "submitted https://github.com/eclipse-paho/paho.mqtt.c/pull/1786"
         }
       ],
       "created": "2026-12-30T15:21:03Z",
-      "updated": "2026-12-30T16:25:18Z"
+      "updated": "2026-12-30T16:36:50Z",
+      "pr_url": "https://github.com/eclipse-paho/paho.mqtt.c/pull/1786"
     },
     {
       "id": "osa-t19",
@@ -1161,10 +1178,20 @@
           "at": "2026-12-30T16:25:17Z",
           "role": "developer-1",
           "text": "dev commit 32df0757: guard IPHC branch + compile-base Makefile rule; WSL IPV6/IPHC/6LORH builds and 72/72 packet tests pass; reviewer+tester dispatched"
+        },
+        {
+          "at": "2026-12-30T16:30:52Z",
+          "role": "developer-1",
+          "text": "round-1 review REQUEST CHANGES (ctx_f04aac152634): frag_size unused with IPV6+FRAG=0; guard declaration + compile-base combined entry; report release-5.2 correction; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T16:37:31Z",
+          "role": "developer-1",
+          "text": "P1 fix 9dd10423: frag_size guard + combined FRAG=0 compile-base entry; builds/packet tests pass; round-2 review+tests dispatched"
         }
       ],
       "created": "2026-12-30T15:53:25Z",
-      "updated": "2026-12-30T16:25:17Z"
+      "updated": "2026-12-30T16:37:31Z"
     },
     {
       "id": "osa-t21",
@@ -1226,6 +1253,33 @@
       "created": "2026-12-30T15:53:25Z",
       "updated": "2026-12-30T16:26:10Z",
       "pr_url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2321"
+    },
+    {
+      "id": "osa-t22",
+      "title": "IRremoteESP8266: HITACHI_AC1 setFan ignores speed in Heat/Fan (#2313)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "in_progress",
+      "priority": 2,
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "issue": 2313,
+      "dedupe_key": "crankyoldgit/IRremoteESP8266#2313",
+      "deps": [],
+      "owner": "developer-1",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T18:30:52Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T16:30:52Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T16:30:52Z",
+      "updated": "2026-12-30T16:30:52Z"
     }
   ]
 }

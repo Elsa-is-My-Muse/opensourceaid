@@ -35,6 +35,17 @@
       "summary": "Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries."
     },
     {
+      "id": "2026-12-30-paho-mqtt-c-1786",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "eclipse-paho/paho.mqtt.c",
+      "url": "https://github.com/eclipse-paho/paho.mqtt.c/pull/1786",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Reject wildcard characters in PUBLISH topic names across packet parsing, serialization, client APIs and restored persisted commands, with MQTT 3.1.1/5 tests."
+    },
+    {
       "id": "2026-12-30-open62541-8912",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

@@ -1,0 +1,98 @@
+== red run: 2026-12-30T16:36:27Z ==
+617:void IRHitachiAc1::setFan(const uint8_t speed, const bool /*force*/) {
+618-  // restrictions
+619-  switch (_.Mode) {
+620-    case kHitachiAc1Dry:
+621-      _.Fan = kHitachiAc1FanLow;  // Dry is locked to Low speed.
+622-      return;
+623-    case kHitachiAc1Auto:
+624-      _.Fan = kHitachiAc1FanAuto;  // Auto is locked to Auto speed.
+625-      return;
+626-    case kHitachiAc1Heat:
+627-    case kHitachiAc1Fan:  // Auto speed not allowed in these modes.
+628-      if (speed == kHitachiAc1FanAuto || _.Fan == kHitachiAc1FanAuto)
+629-        _.Fan = kHitachiAc1FanLow;
+--- make ir_Hitachi_test IRac_test ---
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c ../src/ir_Hitachi.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c ir_Hitachi_test.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c IRac_test.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a ir_Hitachi_test.o gtest.a gmock.a -o ir_Hitachi_test
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a IRac_test.o gtest.a gmock.a -o IRac_test
+make: Leaving directory '/home/elsa/osa-t22-build/test'
+make rc=0
+--- ./test/ir_Hitachi_test --gtest_filter=TestIRHitachiAc1Class.* ---
+  ac.getFan()
+    Which is: '\b' (8)
+ir_Hitachi_test.cpp:1679: Failure
+Expected equality of these values:
+  kHitachiAc1FanHigh
+    Which is: '\x2' (2)
+  ac.getFan()
+    Which is: '\b' (8)
+[  FAILED  ] TestIRHitachiAc1Class.SetAndGetFan (0 ms)
+[ RUN      ] TestIRHitachiAc1Class.HumanReadable
+[       OK ] TestIRHitachiAc1Class.HumanReadable (0 ms)
+[ RUN      ] TestIRHitachiAc1Class.Checksum
+[       OK ] TestIRHitachiAc1Class.Checksum (0 ms)
+[ RUN      ] TestIRHitachiAc1Class.toCommon
+[       OK ] TestIRHitachiAc1Class.toCommon (0 ms)
+[ RUN      ] TestIRHitachiAc1Class.ReconstructKnownGood
+[       OK ] TestIRHitachiAc1Class.ReconstructKnownGood (0 ms)
+[ RUN      ] TestIRHitachiAc1Class.Swing
+[       OK ] TestIRHitachiAc1Class.Swing (0 ms)
+[ RUN      ] TestIRHitachiAc1Class.FanSpeedInDryMode
+[       OK ] TestIRHitachiAc1Class.FanSpeedInDryMode (0 ms)
+[----------] 10 tests from TestIRHitachiAc1Class (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 10 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 9 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestIRHitachiAc1Class.SetAndGetFan
+
+ 1 FAILED TEST
+ir_Hitachi_test(TestIRHitachiAc1Class.*) exit=1
+--- ./test/IRac_test --gtest_filter=TestIRac.Hitachi1* ---
+  r.fanspeed
+    Which is: 4-byte object <02-00 00-00>
+IRac_test.cpp:1097: Failure
+Expected equality of these values:
+  kHitachiAc1FanMed
+    Which is: '\x4' (4)
+  ac.getFan()
+    Which is: '\b' (8)
+IRac_test.cpp:1098: Failure
+Expected equality of these values:
+  "Model: 1 (R-LT0541-HTA-A), Power: On, Power Toggle: Off, " "Mode: 4 (Fan), Temp: 22C, Fan: 4 (Medium), " "Swing(V) Toggle: Off, Swing(V): Off, Swing(H): Off, Sleep: Off, " "On Timer: Off, Off Timer: Off"
+    Which is: "Model: 1 (R-LT0541-HTA-A), Power: On, Power Toggle: Off, Mode: 4 (Fan), Temp: 22C, Fan: 4 (Medium), Swing(V) Toggle: Off, Swing(V): Off, Swing(H): Off, Sleep: Off, On Timer: Off, Off Timer: Off"
+  ac.toString()
+    Which is: "Model: 1 (R-LT0541-HTA-A), Power: On, Power Toggle: Off, Mode: 4 (Fan), Temp: 22C, Fan: 8 (Low), Swing(V) Toggle: Off, Swing(V): Off, Swing(H): Off, Sleep: Off, On Timer: Off, Off Timer: Off"
+IRac_test.cpp:1110: Failure
+Expected equality of these values:
+  stdAc::fanspeed_t::kMedium
+    Which is: 4-byte object <03-00 00-00>
+  r.fanspeed
+    Which is: 4-byte object <02-00 00-00>
+[  FAILED  ] TestIRac.Hitachi1FanSpeedInHeatAndFanModes (0 ms)
+[----------] 2 tests from TestIRac (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestIRac.Hitachi1FanSpeedInHeatAndFanModes
+
+ 1 FAILED TEST
+IRac_test(TestIRac.Hitachi1*) exit=1
+--- full ./test/ir_Hitachi_test ---
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestIRHitachiAc1Class.SetAndGetFan
+
+ 1 FAILED TEST
+full ir_Hitachi_test exit=1
+--- full ./test/IRac_test ---
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestIRac.Hitachi1FanSpeedInHeatAndFanModes
+
+ 1 FAILED TEST
+full IRac_test exit=1
