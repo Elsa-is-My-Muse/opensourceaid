@@ -295,21 +295,39 @@
       "title": "Unit tests for OperationLimits (#1413)",
       "kind": "development",
       "role": "developer-1",
-      "status": "ready",
+      "status": "review",
       "priority": 2,
       "repo": "open62541/open62541",
       "issue": 1413,
       "dedupe_key": "open62541/open62541#1413",
       "deps": [],
-      "owner": null,
+      "owner": "reviewer",
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": null,
-      "branch": null,
-      "artifacts": [],
-      "notes": [],
+      "lease_expires_at": "2026-12-30T13:57:54Z",
+      "branch": "osa/osa-t04",
+      "artifacts": [
+        "ops/evidence/osa-t04/tests.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T11:57:54Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T11:59:01Z",
+          "role": "tester",
+          "text": "dev=developer-1; built with MinGW GCC 16.2 + local libcheck; check_server_ns0_diagnostics 60 checks OK, check_server_asyncop 73 checks OK (incl. new tests)"
+        },
+        {
+          "at": "2026-12-30T11:59:02Z",
+          "role": "reviewer",
+          "text": "submitted for independent Codex review"
+        }
+      ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T09:52:19Z"
+      "updated": "2026-12-30T11:59:02Z"
     },
     {
       "id": "osa-t05",

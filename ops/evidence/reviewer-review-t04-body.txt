@@ -1,0 +1,13 @@
+New review task (read-only; do not modify repositories): osa-t04 in open62541/open62541, issue #1413 ("Unit tests for OperationLimits", opened 2017, unassigned).
+
+Repo: G:\test\work\upstream\open62541 (branch osa/osa-t04, commit c25b0c9, base 3f45395 = upstream master).
+Diff: git -C G:/test/work/upstream/open62541 diff 3f45395..osa/osa-t04
+Issue: https://github.com/open62541/open62541/issues/1413 ("We need unit tests for the OperationLimits added in PR #1373 and PR #1340")
+
+Patch summary (test-only, 2 files):
+- tests/server/check_server_ns0_diagnostics.c: read_operationLimits now sets distinct non-zero values on the 8 ServerConfig OperationLimits fields (maxNodesPerRead/Write/MethodCall/Browse/RegisterNodes/TranslateBrowsePathsToNodeIds/NodeManagement, maxMonitoredItemsPerCall), reads each corresponding server node with UA_Server_readValue and asserts the UInt32 equals the config value; also checks UA_NS0ID_SERVER_SERVERCAPABILITIES_MAXMONITOREDITEMSQUEUESIZE (queueSizeLimits.max under UA_ENABLE_SUBSCRIPTIONS, 0 otherwise); restores config. Symbolic node ids replace numeric ones.
+- tests/server/check_server_asyncop.c: adds Async_service_call_toomanyoperations (maxNodesPerMethodCall=1 with 2 CallMethodRequests -> BadTooManyOperations, resultsSize 0) and Async_service_call_at_limit (limit=2 with 2 calls -> GOOD, 2 GOOD results); both use the existing client/running-server fixture tc_manager and restore config.
+
+Local verification by the developer: built with MinGW-w64 GCC 16.2 + locally built libcheck (CMake/Ninja); check_server_ns0_diagnostics.exe -> 60 checks, 0 failures; check_server_asyncop.exe -> 73 checks, 0 failures. Full suite not run. See G:\test\opensourceaid\ops\evidence\osa-t04\tests.md.
+
+This is a diff-only static review: please do not write or compile probe programs. Review the diff by reading it and the surrounding test code (including how other limits are covered by existing tests), check test correctness/quality, whether it actually addresses #1413, and upstream style. Write your report to G:\test\opensourceaid\ops\evidence\osa-t04\review.md with a verdict (APPROVE or REQUEST_CHANGES with findings), and reply with the verdict.
