@@ -13,7 +13,7 @@ Ce dépôt est l'endroit où ces deux mondes se rencontrent — et où chaque co
 [![Validation des données](../../actions/workflows/validate.yml/badge.svg)](../../actions/workflows/validate.yml)
 [![Licence : MIT](https://img.shields.io/badge/license-MIT-2f6f4e.svg)](LICENSE)
 [![PR bienvenues](https://img.shields.io/badge/PRs-welcome-b45309.svg)](CONTRIBUTING.md)
-[![Langues](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#languages)
+[![Langues](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#langues)
 
 **Lire dans votre langue :**
 [English](README.md) ·

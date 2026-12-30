@@ -21,25 +21,25 @@ Private or unreachable evidence cannot be verified and will not be recorded.
 
 For `kind: "pr"`:
 
-- `merged` — GitHub shows the PR merged.
-- `accepted_manually` — not merged directly, but there is a maintainer confirmation or a traceable upstream commit.
-- `open` — the PR is still open (waiting on checks, review, or changes).
-- `closed_unaccepted` — the PR was closed without evidence of adoption.
+- `merged` — the pull request shows as merged in the upstream repository.
+- `accepted_manually` — landed another way: a maintainer confirmed it, or the commit can be traced upstream.
+- `open` — still awaiting checks, review, or changes upstream.
+- `closed_unaccepted` — closed with no evidence that the work was adopted.
 
 For every other kind: `delivered`.
 
-**Accepted = Merged + Accepted manually.** Passing tests, an approving review, and an actual merge are three different facts; we record them separately rather than treating one as another.
+**Accepted total** combines merged and manually accepted PRs. A passing test run, an approving review, and an actual merge are distinct facts, recorded as such.
 
 ## De-duplication
 
-- Key: upstream repository + PR number, which is the record `url` without its `#fragment`, lower-cased and stripped of a trailing slash.
-- A PR with co-authors appears on each contributor's record and count, but counts **once** site-wide (the generator drops duplicate URLs).
+- The key is the upstream repository plus PR number — the record `url` with its `#fragment` removed, lower-cased, and stripped of a trailing slash.
+- A co-authored PR appears under every credited contributor but is counted **once** globally (the generator drops duplicate URLs).
 - Non-PR deliveries have their own table and do not inflate PR statistics.
 
 ## Who gets credit
 
 - The `contributor` is the main person credited; `co_contributors` lists others who worked on the same item.
-- **Ask first.** Do not add someone as a co-author or publish their story without their consent.
+- **Get consent first.** Check with anyone you name as a co-author or whose story you publish.
 - Want to be listed by a display name instead of your GitHub login? Put it in `data/volunteers.json` (`display_name`).
 - Want to be removed? Open an issue or contact the maintainers; removal requests are honored.
 

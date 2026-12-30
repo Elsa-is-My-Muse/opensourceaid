@@ -6,7 +6,7 @@
 
 **Lend a hand — or a GPU — to open source projects that need it.**
 
-OpenSourceAid is a volunteer mutual-aid hub for open source. Some projects sit for years with a bug nobody has time to chase, a test suite nobody can run, or docs nobody has written down. Some students and maintainers have a clear experiment to run but no spare compute. On the other side, developers have an hour, a skill, or an idle machine.
+OpenSourceAid is a volunteer mutual-aid hub for open source. Plenty of repositories carry a backlog nobody has had bandwidth for: an issue that has gone unanswered, a test suite that only fails on one platform, or setup notes that were never finished. Others have a clear experiment in mind and no hardware to run it on. On the other side are developers with some time, a useful skill, or hardware sitting idle.
 
 This repository is where the two sides find each other — and where every contribution is recorded, verified, and celebrated.
 
@@ -38,7 +38,7 @@ This repository is where the two sides find each other — and where every contr
 | **Sign up as a volunteer** so people can find you | [Join the volunteer list](../../issues/new?template=join-volunteer.yml) |
 | **Share a project, experience, or find a partner** | [Start a community thread](../../issues/new?template=community.yml) |
 
-No account, credit card, or long-term commitment required to help. Ten minutes of reproducing a bug is a real contribution.
+You don't have to hand over hardware, share credentials, or commit to a schedule to take part. Even a short, clear reproduction of a bug counts.
 
 ---
 
@@ -46,17 +46,17 @@ No account, credit card, or long-term commitment required to help. Ten minutes o
 
 ### If your project is stuck
 
-1. **Open a request** with the [project help form](../../issues/new?template=project-help.yml). Link the public repository (or a minimal reproduction), describe exactly where you are stuck, what you already tried, and what a good outcome looks like.
+1. **Open a request** with the [project help form](../../issues/new?template=project-help.yml). Share the public repository (or a minimal reproduction), explain the blocker, list the steps you have already tried, and say what result you are hoping for.
 2. **Talk to the helpers** in the issue thread. Answer questions, share what you have, keep the scope small.
 3. **Close the loop.** When something is fixed or reviewed, say what landed and link the commit or PR. Your helper registers it, or you can do it yourself.
 
-Requests that ask for compute should state **the task, expected usage, and what counts as a successful run**. Requests without a public project are fine too — use [community](../../issues/new?template=community.yml) to scope one first.
+If a request needs compute, spell out **the job to run, a rough resource estimate (hours, GPU memory, model size), and the test that proves it worked**. No public project yet? Use [community](../../issues/new?template=community.yml) to shape the idea first.
 
 ### If you want to help
 
 1. **Pick a request** from the [help wanted list](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) — or any public project you already know.
-2. **Say “I'll take a look”** in the thread and name what you plan to look at, so two people do not duplicate work.
-3. **Deliver in the open.** Reproduce the problem, explain the error, review a PR, improve the README, add a test, or send a fix to the upstream project under its own rules. Post the result back in the thread with **what changed, how you verified it, and what is still unverified**.
+2. **Claim the piece you want** by posting a short note in the thread about what you will handle, so nobody else picks up the same work.
+3. **Deliver in the open.** Reproduce the problem, explain the error, review a PR, improve the README, add a test, or send a fix to the upstream project under its own rules. Post the result back in the thread with **what changed, the evidence you gathered, and anything you could not test**.
 
 ### What counts as a contribution
 
@@ -68,7 +68,7 @@ Requests that ask for compute should state **the task, expected usage, and what 
 | Reproduction / verification | Reproduce a bug on your platform, verify a fix on a device you own |
 | Documentation | README, tutorials, troubleshooting guides, translations |
 | Tests | Regression tests, CI fixes, cross-platform checks |
-| Compute | Run a bounded experiment on your spare hardware and publish the results |
+| Compute | Run a small, clearly scoped job on your spare hardware and publish the results |
 
 ---
 
@@ -86,12 +86,12 @@ The [contribution ledger](CONTRIBUTIONS.md), [Hall of Fame](HALL_OF_FAME.md), an
 
 ### How counting works
 
-- **Merged** — GitHub shows the upstream PR is merged.
-- **Accepted manually** — the PR was not merged directly, but there is a maintainer confirmation or a traceable upstream commit.
-- **Open** — the upstream PR is still open.
-- **Closed, not accepted** — the PR was closed without evidence of adoption.
-- **Accepted = Merged + Accepted manually.** A passing test, an approval, and an actual merge are verified separately.
-- Records are de-duplicated by upstream repository and PR number. Co-authors are credited on every record they share; each PR counts once site-wide.
+- **Merged** — the upstream repository itself shows the pull request merged.
+- **Accepted manually** — the change landed another way: a maintainer confirms it, or the commit exists upstream.
+- **Open** — still awaiting checks, review, or revisions on the upstream side.
+- **Closed, not accepted** — closed with no sign of adoption; we revise the entry if evidence shows up later.
+- **Accepted total** = merged + accepted manually. Green CI, an approving review, and a real merge are three separate facts and are checked one by one.
+- Each entry is keyed by upstream repository and pull request number. Co-authors are credited on every record they share; a PR is counted once globally.
 - Read the full [counting rules](CONTRIBUTING.md#how-records-are-verified) and the [maintainer handbook](docs/guides/maintainer-handbook.md).
 
 ---
@@ -126,7 +126,7 @@ This hub is built for a worldwide community:
 
 - **Public links only.** Never post API keys, passwords, private chat logs, or company-confidential code. See [SECURITY.md](SECURITY.md).
 - **Consent first.** Before naming someone as a co-author or publishing their story, ask them.
-- **Volunteer help, not a contract.** Nobody promises a deadline or a fix. Scope requests small and be kind about time.
+- **Volunteer help, not a contract.** Nobody here is on the clock; requests are answered when a volunteer has time, and no delivery is guaranteed. Scope requests small and be kind about time.
 - **Be a decent human.** Read the [Code of Conduct](CODE_OF_CONDUCT.md).
 - This hub records contributions and helps people meet. Project code lives in each upstream repository and follows its rules and license.
 
@@ -134,7 +134,7 @@ This hub is built for a worldwide community:
 
 ## Roadmap
 
-- **Compute for students** — match student-led projects with volunteers who can run a bounded experiment or help make the design cheaper to run. Not open yet; tell us what you are building in [community](../../issues/new?template=community.yml).
+- **Student compute pilot** — an experiment in pairing student-led projects with volunteers who have idle hardware or can help shrink a workload's resource needs. This is not live yet; tell us what you are building in [community](../../issues/new?template=community.yml).
 - **Auto-generated open request board** — the [dashboard](docs/index.html) syncs open `help wanted` issues automatically.
 - **Volunteer profiles** — a self-maintained profile page in [`profiles/`](profiles/) with skills, timezone, and current interests.
 - **More languages** — community translations with credit on the wall.

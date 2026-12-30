@@ -95,14 +95,30 @@ def load_data():
 def compute(meta, contributions, volunteers):
     records = contributions.get("records", []) or []
     # De-duplicate by upstream PR/issue URL: one PR counts once site-wide, even with co-authors.
+    def record_credits(rec) -> list:
+        out = []
+        raw = [rec.get("contributor", "")] + list(rec.get("co_contributors") or [])
+        for login in raw:
+            login = clean(login)
+            if login and login.lower() not in [x.lower() for x in out]:
+                out.append(login)
+        return out
+
     seen = {}
     duplicates = []
     for rec in records:
         key = canonical_url(rec.get("url", "")) or clean(rec.get("id", ""))
         if key in seen:
+            # Same PR logged twice: count it once, but keep every credited person.
+            kept_credits = seen[key].setdefault("_credits", record_credits(seen[key]))
+            for login in record_credits(rec):
+                if login.lower() not in [x.lower() for x in kept_credits]:
+                    kept_credits.append(login)
             duplicates.append(rec)
             continue
-        seen[key] = rec
+        copy = dict(rec)
+        copy["_credits"] = record_credits(rec)
+        seen[key] = copy
     recs = sorted(seen.values(), key=lambda r: (r.get("date", ""), r.get("id", "")), reverse=True)
 
     pr_records = [r for r in recs if r.get("kind") == "pr"]
@@ -151,10 +167,7 @@ def compute(meta, contributions, volunteers):
             p["links"] = [x for x in v["links"] if isinstance(x, dict) and x.get("url")]
 
     for r in recs:
-        logins = [r.get("contributor", "")]
-        if isinstance(r.get("co_contributors"), list):
-            logins += r["co_contributors"]
-        for login in logins:
+        for login in r.get("_credits") or record_credits(r):
             if not clean(login):
                 continue
             p = person(login)
@@ -174,11 +187,9 @@ def compute(meta, contributions, volunteers):
 
     contributor_logins = set()
     for r in recs:
-        if clean(r.get("contributor", "")):
-            contributor_logins.add(clean(r["contributor"]).lower())
-        for c in r.get("co_contributors", []) or []:
-            if clean(c):
-                contributor_logins.add(clean(c).lower())
+        for login in r.get("_credits") or record_credits(r):
+            if clean(login):
+                contributor_logins.add(clean(login).lower())
 
     as_of = max([r.get("date", "") for r in recs], default="") or clean(meta.get("created", "")) or date.today().isoformat()
 
@@ -306,16 +317,16 @@ def render_contributions(meta, recs, pr_records, other_records, people, stats) -
     add("")
     add("| Status | Evidence checked |")
     add("| --- | --- |")
-    add("| Merged | GitHub shows the upstream PR is merged. |")
-    add("| Accepted manually | The PR was not merged directly, but there is a maintainer confirmation or a traceable upstream commit. |")
-    add("| Open | The upstream PR is still open (waiting on checks, review, or changes). |")
-    add("| Closed, not accepted | The PR is closed without evidence of adoption. |")
+    add("| Merged | The upstream repository shows this pull request as merged. |")
+    add("| Accepted manually | The change landed another way: a maintainer confirms it, or the commit can be traced upstream. |")
+    add("| Open | Still awaiting checks, review, or revisions upstream. |")
+    add("| Closed, not accepted | Closed without evidence that the work was adopted. |")
     add("")
-    add("- Accepted = Merged + Accepted manually. Each PR counts under exactly one status. A passing test, an approval, "
-        "and an actual merge are verified separately.")
-    add("- De-duplicated by upstream repository and PR number. A PR with co-authors is listed for every contributor but "
-        "counted once site-wide. Deliveries without a PR (patch, review, reproduction, docs, test, translation) are "
-        "recorded separately.")
+    add("- Accepted total = merged + accepted manually. Every pull request appears under one status only. "
+        "A green test run, an approving review, and a real merge are three separate facts, each checked on its own.")
+    add("- Each entry is keyed by upstream repository plus pull request number. A pull request with co-authors is "
+        "listed for every contributor, yet counts once globally. Deliveries without a pull request (patch, review, "
+        "reproduction, docs, test, translation) are recorded separately.")
     add("- New records start as pending in the registration issue or profile PR. Maintainers verify them against the "
         "public link before adding them to `data/contributions.json`. This page is generated from that file.")
     add("")
@@ -341,11 +352,11 @@ def render_hall_of_fame(meta, people, stats) -> str:
     add("")
     add("| Tier | What it takes |")
     add("| --- | --- |")
-    add("| **Core Hand** | 10 or more accepted upstream PRs (merged or accepted manually). |")
-    add("| **Skilled Hand** | 3 or more accepted upstream PRs. |")
-    add("| **Rising Hand** | 1 or more accepted upstream PRs. |")
-    add("| **Newcomer** | A verified delivery that is not (yet) an accepted PR — a review, a repro, docs, a test, a translation. |")
-    add("| **Registered volunteer** | Signed up to help; the first contribution is on its way. |")
+    add("| **Core Hand** | 10+ upstream pull requests merged or accepted manually. |")
+    add("| **Skilled Hand** | 3+ upstream pull requests merged or accepted manually. |")
+    add("| **Rising Hand** | At least one upstream pull request merged or accepted manually. |")
+    add("| **Newcomer** | Any verified non-PR delivery — a review, reproduction, docs, test, or translation. |")
+    add("| **Registered volunteer** | Signed up to help; first contribution on the way. |")
     add("")
     add("## Wall of Fame")
     add("")

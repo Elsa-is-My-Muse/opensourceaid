@@ -26,7 +26,7 @@ profiles/                 Self-written volunteer profiles (optional)
 ## Verify a contribution
 
 1. Open the public link from the issue. Check that it matches the claimed project and contributor.
-2. Determine the status for PRs (`merged`, `accepted_manually`, `open`, `closed_unaccepted`) or `delivered` for other kinds. For manual acceptance, quote or link the evidence.
+2. Assign the status — one of `merged`, `accepted_manually`, `open`, `closed_unaccepted` for PRs, or `delivered` for other kinds. When acceptance is manual, quote or link the supporting evidence.
 3. Check for secrets in the posted content; remove/hide if any.
 4. Add the record:
    ```bash

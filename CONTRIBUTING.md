@@ -5,10 +5,10 @@ Thanks for showing up. There are two very different ways to contribute here — 
 ## 1. Help on an open source project
 
 1. **Find a request.** Browse the [help wanted list](../../issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) or any public project you already know.
-2. **Claim your slice.** Comment “I'll take a look” in the issue and say what you plan to look at, so nobody duplicates work.
+2. **Claim your slice.** Post a short note in the issue about which part you will handle, so two people don't chase the same piece.
 3. **Work in the open.** Follow the upstream project's own contributing rules (CLA, code style, tests). Do not paste secrets, private logs, or internal code into any issue or PR.
-4. **Report back in the issue.** Say what you changed, how you verified it, and what is still unverified. If a PR is waiting on the upstream maintainer, write “pending review” — it does not count as resolved yet.
-5. **Register the contribution** in one [contribution issue](../../issues/new?template=contribution.yml) per batch.
+4. **Report back in the issue.** Say what you changed, show how you checked it, and flag anything still untested. If a PR is waiting on the upstream maintainer, write “pending review” — it does not count as resolved yet.
+5. **Register the contribution** — group a whole batch into a single [contribution issue](../../issues/new?template=contribution.yml).
 
 ## 2. Help the hub itself
 
@@ -89,14 +89,14 @@ python scripts/add_contribution.py --contributor alice --kind pr --repo owner/pr
 
 ## How records are verified
 
-- Every record needs a **public link** that a maintainer can open. Private repos, screenshots only, or verbal claims are not enough.
-- Maintainers check the link and set the status:
-  - **Merged** — GitHub shows the upstream PR is merged.
-  - **Accepted manually** — the PR was not merged directly, but there is a maintainer confirmation or a traceable upstream commit.
-  - **Open** — the PR is still open.
-  - **Closed, not accepted** — closed without evidence of adoption.
-- **Accepted = Merged + Accepted manually.** Passing tests, an approving review, and a merge are verified separately.
-- **De-duplication** is by upstream repository and PR number (URL without the fragment, case-insensitive). A PR with co-authors is credited to each person on the record, but counts once site-wide.
+- A maintainer must be able to open a **public link** for every record — private repositories, screenshots alone, or verbal claims don't qualify.
+- Maintainers open the link and assign a status:
+  - **Merged** — the upstream repository itself shows the pull request merged.
+  - **Accepted manually** — the change landed another way: a maintainer confirms it, or the commit exists upstream.
+  - **Open** — still awaiting checks, review, or revisions upstream.
+  - **Closed, not accepted** — closed with no sign of adoption.
+- **Accepted total** is the sum of merged and manually accepted PRs; a green test run, an approving review, and a merge are checked as separate facts.
+- **De-duplication** keys on the upstream repository plus PR number (the URL without its fragment, case-insensitive). Every co-author named on a PR gets credit, yet the PR itself is counted once globally.
 - **Non-PR deliveries** (patch, review, reproduction, docs, test, translation) are recorded separately and do not inflate PR statistics.
 - The generated files (`README.md` stats block, `CONTRIBUTIONS.md`, `HALL_OF_FAME.md`, `docs/data.json`, `docs/badges/*.json`) must be regenerated with `python scripts/build.py` in the same PR. CI runs `validate.py` and `build.py --check` and will fail if they are out of date.
 

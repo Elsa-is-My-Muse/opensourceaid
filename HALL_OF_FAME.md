@@ -8,11 +8,11 @@ Every verified contribution earns a place here. The wall is generated from `data
 
 | Tier | What it takes |
 | --- | --- |
-| **Core Hand** | 10 or more accepted upstream PRs (merged or accepted manually). |
-| **Skilled Hand** | 3 or more accepted upstream PRs. |
-| **Rising Hand** | 1 or more accepted upstream PRs. |
-| **Newcomer** | A verified delivery that is not (yet) an accepted PR — a review, a repro, docs, a test, a translation. |
-| **Registered volunteer** | Signed up to help; the first contribution is on its way. |
+| **Core Hand** | 10+ upstream pull requests merged or accepted manually. |
+| **Skilled Hand** | 3+ upstream pull requests merged or accepted manually. |
+| **Rising Hand** | At least one upstream pull request merged or accepted manually. |
+| **Newcomer** | Any verified non-PR delivery — a review, reproduction, docs, test, or translation. |
+| **Registered volunteer** | Signed up to help; first contribution on the way. |
 
 ## Wall of Fame
 

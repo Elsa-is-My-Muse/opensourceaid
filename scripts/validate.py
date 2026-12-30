@@ -78,11 +78,18 @@ def main() -> int:
         if co is not None and not isinstance(co, list):
             err(f"{where}: 'co_contributors' must be a list")
             co = []
+        co_seen = set()
+        if isinstance(login, str) and login:
+            co_seen.add(login.lower())
         for c in co or []:
             if not isinstance(c, str) or not LOGIN_RE.match(c):
                 err(f"{where}: invalid co-contributor login '{c}'")
             elif isinstance(login, str) and c.lower() == login.lower():
                 err(f"{where}: co_contributors repeats the main contributor")
+            elif c.lower() in co_seen:
+                err(f"{where}: duplicate co-contributor '{c}'")
+            else:
+                co_seen.add(c.lower())
         kind = r.get("kind", "pr")
         if kind != "pr" and kind not in NON_PR_KINDS:
             err(f"{where}: invalid kind '{kind}'")

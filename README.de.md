@@ -13,7 +13,7 @@ Dieses Repository ist der Ort, an dem beide Seiten zueinanderfinden – und an d
 [![Datenvalidierung](../../actions/workflows/validate.yml/badge.svg)](../../actions/workflows/validate.yml)
 [![Lizenz: MIT](https://img.shields.io/badge/license-MIT-2f6f4e.svg)](LICENSE)
 [![PRs willkommen](https://img.shields.io/badge/PRs-welcome-b45309.svg)](CONTRIBUTING.md)
-[![Sprachen](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#languages)
+[![Sprachen](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#sprachen)
 
 **In deiner Sprache lesen:**
 [English](README.md) ·

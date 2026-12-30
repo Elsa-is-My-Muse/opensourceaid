@@ -17,11 +17,11 @@ Replace `<REPO_URL>` with your repository URL (e.g. `https://github.com/your-nam
 
 ### 简体中文
 
-> 开源，靠的是愿意搭把手的人。
+> 开源能走下去，靠的是肯伸手的人。
 >
-> OpenSourceAid 是一个面向全球的开源志愿互助社区：花一小时复现 bug、审一段代码、补一份文档、做一次翻译，或者贡献一点闲置算力，帮一个卡住的开源项目往前走一步。每一份贡献都用公开链接核实、公开记账。
+> OpenSourceAid 是面向世界各地的开源志愿互助社区：抽一小时重现故障、评审一段代码、补写说明、做一次译制，或是拿出一点空闲算力，都能让受困的开源项目迈出下一步。每项付出都凭公开网址查证，并在明面上记账。
 >
-> 贡献汇总 + 荣誉墙 → `<REPO_URL>`
+> 成果总账 + 荣誉榜 → `<REPO_URL>`
 > #开源 #志愿者 #开发者社区
 
 ### 日本語
@@ -90,7 +90,7 @@ Replace `<REPO_URL>` with your repository URL (e.g. `https://github.com/your-nam
 
 > Hi HN,
 >
-> Some open source projects sit for years with a bug nobody has time to chase, a test suite nobody can run, or documentation nobody has written. Meanwhile, plenty of developers have an hour and a skill, and some have idle GPUs.
+> Plenty of repositories carry a backlog nobody has had bandwidth for: an issue that keeps getting reopened, a test suite that only fails on one platform, or setup notes that were never finished. Meanwhile, many developers have a spare hour and a useful skill, and a few have GPUs sitting idle.
 >
 > OpenSourceAid is a small volunteer hub to connect the two sides. There are four issue forms: project help requests, contribution registration, volunteer sign-up, and community threads. Every recorded contribution needs a public link (PR, review, repro, commit) which a maintainer verifies before it goes into the ledger; the generated pages (ledger, Hall of Fame, dashboard) come from a JSON file in the repo, with CI checking they're in sync.
 >
@@ -121,7 +121,7 @@ Replace `<REPO_URL>` with your repository URL (e.g. `https://github.com/your-nam
 
 ## Dev.to / Hashnode / Medium (long-form outline)
 
-1. **Hook:** “A 0-star repository, a 10-year-old issue, and the person who finally reproduced it.”
+1. **Hook:** “A tiny repository nobody starred, an issue that stayed open for years, and the stranger who finally reproduced it.”
 2. **The problem:** why stuck ≠ dead; why maintainers don't ask; why helpers don't know where to start.
 3. **The design:** two-sided loop, small scope, public evidence; what counts and what doesn't (merged / accepted manually / open / closed; non-PR deliveries).
 4. **The build:** why data lives in JSON and pages are generated (`build.py`), why CI checks generated files, how the dashboard syncs open requests via GitHub Actions.
@@ -134,34 +134,34 @@ Replace `<REPO_URL>` with your repository URL (e.g. `https://github.com/your-nam
 ## 中文长文（知乎 / V2EX 分享创造 / 掘金）
 
 **标题参考：**
-- 知乎：「如何让一个 0 star 的开源项目得到帮助？我们做了一个志愿互助社区」
-- V2EX：「分享创造：OpenSourceAid —— 给卡住的开源项目搭把手」
-- 掘金：「写了一个开源互助社区：数据驱动 + 多语言 + 自动统计」
+- 知乎：「0 star 的开源项目，怎样才能等来帮手？我们试着搭了一个志愿互助社区」
+- V2EX：「分享创造：OpenSourceAid —— 为受困的开源项目找帮手」
+- 掘金：「做了一个开源互助社区：用数据说话 + 多语种 + 自动出数」
 
 **正文草稿：**
 
-> 很多小开源项目不是没人维护，而是卡住了：一个只有原作者能复现的 bug、一套跑不起来的测试、一份只有“快速开始”的文档。而很多人其实愿意帮忙——有一小时、会一门语言、有一台闲着的电脑——只是不知道去哪里帮。
+> 许多小型开源项目并非无人打理，只是暂时陷在困境里：某个只有作者本人才弄得出的故障、一组怎么都通不过的测试、一份只写到“快速开始”的说明。另一边，不少人其实乐意伸手——挤得出一个小时、懂一门语言，或正好有台闲电脑——却不知道该把力气使在哪。
 >
-> OpenSourceAid 想做一个全球性的“开源志愿互助”入口：
-> - 项目方用表单提交求助：公开链接、卡在哪、试过什么、希望怎么帮（需要算力也可以写明任务、预计用量、什么算跑通）；
-> - 志愿者在原帖说一声“我来看看”，复现、审查、补文档、翻译、提 PR 或跑一次实验都算贡献；
-> - 贡献用公开链接登记，维护者核实后写入 `data/contributions.json`，自动生成贡献汇总、荣誉墙和在线看板；CI 会检查生成文件是否同步；
-> - Issue 表单接受任何语言，README 有 9 种语言版本。
+> OpenSourceAid 希望成为连接全球开源志愿互助的一处入口：
+> - 需要帮助的项目填写表单：附上公开地址，写清受阻之处、已做过的尝试和期望得到的支援（若要用算力，也请注明打算跑什么、大约消耗多少、以何标准判定跑成）；
+> - 帮手先在原帖留句话说明要接哪部分，之后无论重现问题、做评审、补说明、译制、提交 PR，还是做一轮试跑，都会记上一笔；
+> - 每项成果凭公开网址登记，经维护者查证后进入 `data/contributions.json`，随后由程序生成总账、荣誉榜与在线看板；CI 负责核对生成物是否一致；
+> - Issue 表单不限语种，README 备有 9 种语言版本。
 >
-> 统计口径尽量诚实：已合并、手动采纳、开放中、已关闭分开记录；测试通过不等于已合并；同一 PR 多位协作者都署名，但全站只计一次。
+> 数字的算法尽量公开透明：合并成功、维护者认可、仍在处理、关闭且未采纳各记各的；测试过了不代表已经合入；同一个 PR 即便有数位合作者署名，整站也只统计一条。
 >
-> 新项目刚起步，欢迎提一条真实求助，或者来搭把手。你觉得哪些规则还需要补？`<REPO_URL>`
+> 项目刚刚起步，欢迎抛出第一条真实求助，也欢迎来帮一把。你认为现有规则还缺什么？`<REPO_URL>`
 
 ### 小红书 / 抖音 30 秒脚本
 
 > 画面 1（3 秒）：一个 0 star 的 GitHub 仓库截图。
-> 旁白：“这个项目十年没多少 star，但作者一直在更新。”
-> 画面 2（5 秒）：一个 issue 里只有一句话“没法复现”。
-> 旁白：“很多开源项目不是死了，是卡住了。”
-> 画面 3（6 秒）：打开 OpenSourceAid 页面，指着求助列表和荣誉墙。
-> 旁白：“我们做了一个开源互助社区：有项目就提求助，有时间就搭把手——复现 bug、审代码、写文档、翻译，甚至贡献一点闲置算力都算。”
-> 画面 4（5 秒）：“贡献用公开链接核实，自动上荣誉墙。”
-> 结尾（4 秒）：“链接在评论区 / 主页，欢迎来搭把手。”
+> 旁白：“这个仓库十年间 star 寥寥，作者却始终在更新。”
+> 画面 2（5 秒）：一个 issue 里只留下一句“没法复现”。
+> 旁白：“许多开源项目并非死了，只是被困住了。”
+> 画面 3（6 秒）：打开 OpenSourceAid 页面，指向求助列表和荣誉榜。
+> 旁白：“我们搭了这个开源互助社区：项目有难处就发求助，你有空就伸手——重现故障、评审代码、补写说明、做译制，哪怕只出一点空闲算力，都作数。”
+> 画面 4（5 秒）：“成果凭公开网址查证，随后自动登上荣誉榜。”
+> 结尾（4 秒）：“地址放在评论区或主页，欢迎来帮一把。”
 
 ---
 

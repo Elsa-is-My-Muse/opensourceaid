@@ -13,7 +13,7 @@ OpenSourceAid는 오픈소스를 위한 자원봉사 상부상조 허브입니�
 [![데이터 검증](../../actions/workflows/validate.yml/badge.svg)](../../actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f6f4e.svg)](LICENSE)
 [![PR 환영](https://img.shields.io/badge/PRs-welcome-b45309.svg)](CONTRIBUTING.md)
-[![언어](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#languages)
+[![언어](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#언어)
 
 **내 언어로 읽기:**
 [English](README.md) ·

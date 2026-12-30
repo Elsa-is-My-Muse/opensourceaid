@@ -13,22 +13,22 @@ A good request gets answered faster. You do not need to be a maintainer or a nat
 Use the [project help form](../../../issues/new?template=project-help.yml). Aim for:
 
 - **Project link** — repository URL, or a gist with a minimal reproduction.
-- **Where you are stuck** — the exact error, failing test, missing doc, or blocked decision. Include the command you ran.
-- **What you already tried** — this saves helpers from repeating obvious steps.
-- **What help looks like** — reproduce on Windows? A code review? A fix PR? A walkthrough?
+- **The blocker** — the exact error, failing test, missing doc, or decision you can't get past. Paste the command you ran.
+- **Steps you have already tried** — saves helpers from retracing the basics.
+- **The outcome you need** — a reproduction on Windows? A code review? A fix PR? A walkthrough?
 - **Environment** — OS, runtime version, package manager, and anything unusual.
-- **Compute needs (if any)** — task, expected usage (rough hours / GPU memory / model size), and what counts as a successful run.
+- **Compute needs (if any)** — what should run, roughly how many GPU-hours or how much memory it takes, and the check that shows it succeeded.
 
 ## After you post
 
 - Reply to questions with facts, logs (scrubbed), and links.
-- If someone says “I'll take a look”, give them time; this is volunteer help, with no deadlines.
+- If a volunteer picks it up, give them room — everyone here helps in their own time, and no turnaround is guaranteed.
 - When something is fixed or reviewed, say what landed and link the commit or PR. That closes the loop and gives credit where it is due.
 
 ## What this hub is not
 
 - Not a freelance hiring board or an SLA-backed support desk.
-- Not a place to request homework, exam answers, or access to a free GPU pool.
+- Not a homework, exam, or ghostwriting service, and not a source of free compute.
 - Not a place to dump confidential code. See [SECURITY.md](../../SECURITY.md).
 
 ## When no one answers

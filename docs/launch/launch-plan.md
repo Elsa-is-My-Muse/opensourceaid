@@ -52,11 +52,11 @@ This kit is for the maintainers. It lists where to announce OpenSourceAid, the o
 
 | 渠道 | 适合 | 注意 |
 | --- | --- | --- |
-| **V2EX（分享创造节点）** | 开发者、开源爱好者 | 先看节点规则，标题写清楚，正文有故事有链接，不自顶。 |
-| **知乎**（问题/文章） | 长文、经验分享 | 用真实问题切入：“如何让冷门开源项目得到帮助？”避免硬广。 |
-| **掘金 / 博客园 / SegmentFault** | 技术长文 | 讲工具链、自动化统计、开源运营思路。 |
-| **即刻 / 小红书 / B 站 / 抖音** | 泛开发者与大众 | 短视频/图文：30 秒讲清楚“一个 0 star 项目被搭把手”的真实故事。 |
-| **微信群 / QQ 群** | 熟人扩散 | 先征得群主同意；发布简短介绍+链接。 |
+| **V2EX（分享创造节点）** | 开发者、开源爱好者 | 先读节点置顶规则，标题直白，正文讲清来龙去脉并附链接，不自己顶帖。 |
+| **知乎**（问题/文章） | 长文、经验分享 | 从亲身遇到的问题谈起，例如“冷门开源项目怎样才有人管？”，少些推销味。 |
+| **掘金 / 博客园 / SegmentFault** | 技术长文 | 分享工具链、自动统计与社区运营的做法。 |
+| **即刻 / 小红书 / B 站 / 抖音** | 泛开发者与大众 | 短视频或图文，用 30 秒讲一个“0 star 仓库终于有人伸手”的真实片段。 |
+| **微信群 / QQ 群** | 熟人扩散 | 先和群主打招呼；发简短说明加链接即可。 |
 
 ### 日本語 / 한국어 / Español / Deutsch / Français / Português / Русский
 
@@ -68,11 +68,11 @@ This kit is for the maintainers. It lists where to announce OpenSourceAid, the o
 | Deutsch | X, LinkedIn, Mastodon, Reddit r/opensource (DE posts), heise? | 用 README.de.md。 |
 | Français | X, LinkedIn, Mastodon, Reddit r/france? (以规则为准), Dev.to | 用 README.fr.md。 |
 | Português (BR) | X, LinkedIn, Reddit r/brdev (先看规则), tabnews.com.br | 用 README.pt-BR.md；TabNews 是巴西开发者常用平台。 |
-| Русский | X, Habr (Q&A/文章), Telegram-каналы (через админов) | 用 README.ru.md；先征得频道管理员同意。 |
+| Русский | X, Habr (Q&A/文章), Telegram-каналы (через админов) | 用 README.ru.md；需先获得频道管理员许可。 |
 
 ## 3. Posting principles
 
-1. **Lead with a story, not a link.** “A 10-year-old repo had a bug nobody could reproduce. This week someone did.” Then link.
+1. **Lead with a story, not a link.** “A repo had a bug nobody could reproduce. This week someone did.” Then link.
 2. **One community, one tailored post.** No identical spam across 20 subreddits in an hour.
 3. **Be present.** Reply to every comment for 48 hours; thank critics; ship fixes they point out.
 4. **Never buy stars or ask for upvotes.** It violates most community rules and GitHub's terms.

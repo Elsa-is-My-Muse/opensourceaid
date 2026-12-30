@@ -13,7 +13,7 @@ OpenSourceAid — это волонтёрский центр взаимопом�
 [![Проверка данных](../../actions/workflows/validate.yml/badge.svg)](../../actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f6f4e.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-b45309.svg)](CONTRIBUTING.md)
-[![Языки](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#languages)
+[![Языки](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#языки)
 
 **Выберите свой язык:**
 [English](README.md) ·

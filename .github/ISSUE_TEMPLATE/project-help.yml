@@ -1,5 +1,5 @@
 name: "[Help] Project help request"
-description: "Ask volunteers for help with a public open source project — code, tests, docs, review, or a bounded compute experiment. / 为公开开源项目求助：代码、测试、文档、审查或一次边界清晰的算力实验。"
+description: "Ask volunteers for help with a public open source project — code, tests, docs, review, or a small, clearly scoped compute job. / 为公开开源项目求助：代码、测试、文档、审查或范围明确的算力任务。"
 title: "[Help] "
 labels: ["help wanted"]
 body:
@@ -20,22 +20,22 @@ body:
   - type: textarea
     id: stuck
     attributes:
-      label: "Where are you stuck? / 卡在哪里？"
-      description: "The exact error, failing test, missing documentation, or blocked decision. Include the command you ran."
+      label: "What is blocking you? / 卡在哪里？"
+      description: "The exact error, failing test, missing documentation, or decision you can't get past. Paste the command you ran."
       placeholder: "Running `...` fails with `...`"
     validations:
       required: true
   - type: textarea
     id: tried
     attributes:
-      label: "What have you already tried? / 已经试过什么？"
-      description: "Steps you tried, links you read, and the results."
+      label: "Steps you have tried / 已经试过什么？"
+      description: "Attempts so far, links you read, and the results."
     validations:
       required: false
   - type: textarea
     id: wanted
     attributes:
-      label: "What would help look like? / 希望别人怎么帮？"
+      label: "The outcome you need / 希望别人怎么帮？"
       description: "e.g. reproduce on Windows, review the parser change, write a test, fix the bug, translate the README."
       placeholder: "A fix PR would be ideal, or a confirmed reproduction on Windows 11."
     validations:
@@ -52,7 +52,7 @@ body:
     id: compute
     attributes:
       label: "Compute needs (optional) / 算力需求（可选）"
-      description: "Task, expected usage (hours, GPU memory, model size), and what counts as a successful run. Leave empty if none."
+      description: "What should be run, a rough resource estimate (GPU-hours, memory, model size), and the check that proves it worked. Leave empty if none."
       placeholder: "Fine-tune a small model: ~2 GPU-hours on a 16GB GPU; success = eval script runs end to end."
     validations:
       required: false

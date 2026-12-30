@@ -22,7 +22,7 @@ jobs:
 
             A few quick tips:
             - Keep one issue to one problem, and never paste secrets, private logs, or internal code.
-            - For project help requests, a maintainer will usually reply within a few days. Remember this is volunteer help — there are no promised deadlines.
+            - For project help requests, a maintainer will usually reply within a few days. Keep in mind this is volunteer-run: nobody is on a clock, and no delivery is guaranteed.
             - Write in any language you are comfortable with.
 
             Guides: [asking for help](docs/guides/for-help-seekers.md) · [lending a hand](docs/guides/for-volunteers.md) · [rules](docs/guides/contribution-rules.md)

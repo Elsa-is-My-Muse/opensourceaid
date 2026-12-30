@@ -13,7 +13,7 @@ OpenSourceAid は、オープンソースのためのボランティア互助ハ
 [![データ検証](../../actions/workflows/validate.yml/badge.svg)](../../actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f6f4e.svg)](LICENSE)
 [![PR 歓迎](https://img.shields.io/badge/PRs-welcome-b45309.svg)](CONTRIBUTING.md)
-[![言語](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#languages)
+[![言語](https://img.shields.io/badge/README-9%20languages-1f2933.svg)](#言語)
 
 **あなたの言語で読む：**
 [English](README.md) ·

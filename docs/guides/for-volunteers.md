@@ -1,6 +1,6 @@
 # Guide: lending a hand
 
-You do not need to be an expert. A clear reproduction, a kind explanation, or a careful review is real help.
+You do not need to be an expert. A precise repro, a patient walkthrough, or a thoughtful review all count.
 
 ## Find something to do
 
@@ -10,7 +10,7 @@ You do not need to be an expert. A clear reproduction, a kind explanation, or a 
 
 ## Claim your slice
 
-Comment **“I'll take a look”** and name the part you will look at (for example: “I can reproduce this on Windows” or “I'll review the parser changes, not the UI”). This avoids duplicate work and sets expectations.
+Leave a short note saying which part you will take (for example: “I can try this on Windows” or “I'll review the parser changes, not the UI”). This prevents overlap and sets expectations.
 
 If you later cannot continue, say so early. An honest handoff is much better than silence.
 
@@ -18,10 +18,10 @@ If you later cannot continue, say so early. An honest handoff is much better tha
 
 | You have | You can |
 | --- | --- |
-| 10 minutes | Reproduce a bug and confirm the environment; point out the likely file |
+| A quick look | Reproduce a bug and confirm the environment; point out the likely file |
 | An hour | Review a PR with specific comments; fix a small bug; improve a README |
 | A test device | Verify a fix on your OS / browser / hardware and report results |
-| Spare compute | Run a bounded experiment from a `needs-compute` request; publish the config and results |
+| Spare compute | Run a small, clearly scoped job from a `needs-compute` request; publish the config and results |
 | Another language | Translate docs, error messages, or a README; review a translation |
 
 ## Ground rules
@@ -29,7 +29,7 @@ If you later cannot continue, say so early. An honest handoff is much better tha
 - **Upstream rules first.** Follow the target project's contributing guide, license, and code of conduct. Its rules win over ours.
 - **No secrets.** Never paste API keys, private logs, customer data, or internal code. Scrub before you share.
 - **Be specific and kind.** Explain what you saw and what you changed; avoid “works on my machine” one-liners.
-- **Say what is unverified.** “Verified on Linux, not tested on macOS” is a good report.
+- **Be explicit about gaps.** “Verified on Linux, not tested on macOS” is a good report.
 - **Don't pressure maintainers.** If your PR is waiting on review, note “pending review” in the thread.
 
 ## After you help

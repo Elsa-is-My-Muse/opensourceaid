@@ -1,5 +1,5 @@
 name: "[Contribution] Register contributions"
-description: "Register one or a batch of contributions (PRs, patches, reviews, reproductions, docs, tests, translations). One issue per batch. / 登记一份或一批贡献，一批开一条即可。"
+description: "Register one or a batch of contributions (PRs, patches, reviews, reproductions, docs, tests, translations). A whole batch can go in one issue. / 可一次登记单份或多份成果，合并到同一个 Issue 提交。"
 title: "[Contribution] "
 labels: ["contribution"]
 body:
@@ -7,13 +7,13 @@ body:
     attributes:
       value: |
         **Public links only.** A maintainer will open each link to verify the status before it appears in `CONTRIBUTIONS.md` / the Hall of Fame.
-        Accepted = merged + accepted manually. Passing tests, an approval, and an actual merge are verified separately.
+        The accepted total is the sum of merged and manually accepted PRs; a passing test run, an approving review, and an actual merge are checked as separate facts.
         Rules: [docs/guides/contribution-rules.md](https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/docs/guides/contribution-rules.md)
   - type: textarea
     id: items
     attributes:
       label: "Contribution list / 贡献清单"
-      description: "One item per line: upstream PR/issue link — status (merged / accepted manually / open / closed, not accepted) — one-line summary. A Markdown table or plain list is fine."
+      description: "List each contribution on its own line with the upstream link, its status (merged / accepted manually / open / closed, not accepted), and a one-line summary. Pasting an existing Markdown table or plain list works too."
       placeholder: |
         https://github.com/owner/project/pull/42 — merged — Fix the YAML loader crash on empty files
         https://github.com/other/tool/issues/7#issuecomment-123 — delivered (review) — Walkthrough of v0.3 release, 5 findings
@@ -53,5 +53,5 @@ body:
           required: true
         - label: "I asked any co-authors before naming them. / 已征得共同作者同意。"
           required: true
-        - label: "No secrets, private data, or confidential code are included. / 不含密钥、私人数据或内部代码。"
+        - label: "No secrets, private data, or confidential code are included. / 不包含任何密钥、隐私资料或内部代码。"
           required: true
