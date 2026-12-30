@@ -4,7 +4,7 @@ No upstream PR, issue, comment, or push has been made by the bots. Everything be
 explicit approval. Each approved task has a branch in a local clone; the hub repo branch
 `ops/phase1-coldstart` is also local only.
 
-## Approved tasks
+## Approved / submitted tasks
 
 | Task | Upstream | Local clone | Branch @ commit | Base | Checklist |
 | --- | --- | --- | --- | --- | --- |
@@ -12,6 +12,7 @@ explicit approval. Each approved task has a branch in a local clone; the hub rep
 | osa-t02 | huggingface/smolagents #3535 | `G:\test\work\upstream\smolagents` | `osa/osa-t02` @ `b8bcebd` | `e31bf18` | `ops/approvals/osa-t02.md` |
 | osa-t03 | modelcontextprotocol/python-sdk #4132 | `G:\test\work\upstream\python-sdk` | `osa/osa-t03` @ `ed80d14` | `528341b` | `ops/approvals/osa-t03.md` |
 | osa-t11 | pylessard/python-udsoncan #321/#322 | `G:\test\work\upstream\udsoncan` | `osa/osa-t11` @ `589acb1` | `2af93f3` | `ops/approvals/osa-t11.md` |
+| osa-t05 | nanopb/nanopb #1272 | `G:\test\work\upstream\nanopb` | `osa/osa-t05` @ `cfc6186` | `87bc907` | `ops/approvals/osa-t05.md` (submitted: PR #1278) |
 
 ## Pre-submission checks (repeat right before submitting)
 
