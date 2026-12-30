@@ -1,0 +1,77 @@
+== model-red run: 2026-12-30T16:15:47Z ==
+src/ir_Tcl.cpp from 92a79fd5 (pre-follow-up):
+90:    if (_.MsgType == kTcl112AcNormal) _.isTcl = true;
+145:      0x00, 0x03};
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c IRac_test.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a ir_Tcl_test.o gtest.a gmock.a -o ir_Tcl_test
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a IRac_test.o gtest.a gmock.a -o IRac_test
+make: Leaving directory '/home/elsa/osa-t21-build/test'
+make rc=0
+--- ./test/ir_Tcl_test --gtest_filter=TestTcl112AcClass.SendingQuietOff* ---
+Running main() from ../lib/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TestTcl112AcClass.SendingQuietOff*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from TestTcl112AcClass
+[ RUN      ] TestTcl112AcClass.SendingQuietOff
+[       OK ] TestTcl112AcClass.SendingQuietOff (0 ms)
+[ RUN      ] TestTcl112AcClass.SendingQuietOffGZ055BE1
+ir_Tcl_test.cpp:692: Failure
+Expected equality of these values:
+  tcl_ac_remote_model_t::GZ055BE1
+    Which is: 2
+  ac.getModel()
+    Which is: 1
+ir_Tcl_test.cpp:709: Failure
+Expected equality of these values:
+  0
+  ac._irsend.capture.state[12] & 0x80
+    Which is: 128
+ir_Tcl_test.cpp:710: Failure
+Expected equality of these values:
+  "Model: 2 (GZ055BE1), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, " "Fan: 2 (Low), Swing(V): 0 (Auto), " "On Timer: Off, Off Timer: Off"
+    Which is: "Model: 2 (GZ055BE1), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, Fan: 2 (Low), Swing(V): 0 (Auto), On Timer: Off, Off Timer: Off"
+  IRAcUtils::resultAcToString(&ac._irsend.capture)
+    Which is: "Model: 1 (TAC09CHSD), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, Fan: 2 (Low), Swing(V): 0 (Auto), Swing(H): Off, Econo: Off, Health: Off, Turbo: Off, Light: Off, On Timer: Off, Off Timer: Off"
+[  FAILED  ] TestTcl112AcClass.SendingQuietOffGZ055BE1 (0 ms)
+[----------] 2 tests from TestTcl112AcClass (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestTcl112AcClass.SendingQuietOffGZ055BE1
+
+ 1 FAILED TEST
+ir_Tcl_test(SendingQuietOff*) exit=1
+--- ./test/IRac_test --gtest_filter=TestIRac.Tcl112QuietOff* ---
+Running main() from ../lib/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TestIRac.Tcl112QuietOff*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from TestIRac
+[ RUN      ] TestIRac.Tcl112QuietOff
+[       OK ] TestIRac.Tcl112QuietOff (1 ms)
+[ RUN      ] TestIRac.Tcl112QuietOffGZ055BE1
+IRac_test.cpp:2255: Failure
+Expected equality of these values:
+  0
+  ac._irsend.capture.state[12] & 0x80
+    Which is: 128
+IRac_test.cpp:2256: Failure
+Expected equality of these values:
+  "Model: 2 (GZ055BE1), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, " "Fan: 2 (Low), Swing(V): 0 (Auto), " "On Timer: Off, Off Timer: Off"
+    Which is: "Model: 2 (GZ055BE1), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, Fan: 2 (Low), Swing(V): 0 (Auto), On Timer: Off, Off Timer: Off"
+  IRAcUtils::resultAcToString(&ac._irsend.capture)
+    Which is: "Model: 1 (TAC09CHSD), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, Fan: 2 (Low), Swing(V): 0 (Auto), Swing(H): Off, Econo: Off, Health: Off, Turbo: Off, Light: Off, On Timer: Off, Off Timer: Off"
+[  FAILED  ] TestIRac.Tcl112QuietOffGZ055BE1 (0 ms)
+[----------] 2 tests from TestIRac (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestIRac.Tcl112QuietOffGZ055BE1
+
+ 1 FAILED TEST
+IRac_test(Tcl112QuietOff*) exit=1

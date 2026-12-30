@@ -79,6 +79,17 @@
       "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
     },
     {
+      "id": "2026-12-30-irremoteesp8266-2321",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2321",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Allow turning TCL112AC Quiet off through IRac with transition handling and GZ055BE1 model preservation tests."
+    },
+    {
       "id": "2026-12-30-irremoteesp8266-2320",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

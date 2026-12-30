@@ -1,0 +1,103 @@
+== mode=red run: 2026-12-30T16:16:06Z ==
+src/IRac.cpp:1966:/// @param[in] quiet_prev The device's previous quiet/silent mode.
+src/IRac.cpp:1977:                 const bool iFeel, const bool quiet, const bool quiet_prev,
+src/IRac.cpp:1992:  ac->setQuiet(quiet, quiet_prev);
+src/IRac.cpp:2531:/// @param[in] quiet_prev The device's previous quiet/silent mode.
+src/IRac.cpp:2540:                  const bool quiet, const bool quiet_prev, const bool turbo,
+src/IRac.cpp:2550:  ac->setQuiet(quiet, quiet_prev);
+src/IRac.cpp:3677:      const bool quiet_prev =
+src/IRac.cpp:3682:             quiet_prev, send.turbo, send.light, send.econo, send.filter);
+src/ir_Tcl.cpp:73:  if (_quiet != _quiet_prev) {
+src/ir_Tcl.cpp:86:    _quiet_prev = _quiet;
+src/ir_Tcl.cpp:146:  _quiet_prev = false;
+src/ir_Tcl.cpp:338:  _quiet_prev = prev;
+src/ir_Tcl.h:197:  bool _quiet_prev;
+--- make ir_Tcl_test IRac_test ---
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c ../src/ir_Xmp.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c ../src/ir_York.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c ../src/ir_Zepeal.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c ir_Tcl_test.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c IRac_test.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a ir_Tcl_test.o gtest.a gmock.a -o ir_Tcl_test
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a IRac_test.o gtest.a gmock.a -o IRac_test
+make: Leaving directory '/home/elsa/osa-t21-build/test'
+make rc=0
+--- ./test/ir_Tcl_test --gtest_filter=TestTcl112AcClass.* ---
+[ RUN      ] TestTcl112AcClass.SwingVertical
+[       OK ] TestTcl112AcClass.SwingVertical (0 ms)
+[ RUN      ] TestTcl112AcClass.Turbo
+[       OK ] TestTcl112AcClass.Turbo (0 ms)
+[ RUN      ] TestTcl112AcClass.FanSpeed
+[       OK ] TestTcl112AcClass.FanSpeed (0 ms)
+[ RUN      ] TestTcl112AcClass.Quiet_Mute
+[       OK ] TestTcl112AcClass.Quiet_Mute (0 ms)
+[ RUN      ] TestTcl112AcClass.toCommon
+[       OK ] TestTcl112AcClass.toCommon (0 ms)
+[ RUN      ] TestTcl112AcClass.SendingQuiet
+[       OK ] TestTcl112AcClass.SendingQuiet (0 ms)
+[ RUN      ] TestTcl112AcClass.SendingQuietOff
+[       OK ] TestTcl112AcClass.SendingQuietOff (0 ms)
+[ RUN      ] TestTcl112AcClass.SendingQuietOffGZ055BE1
+[       OK ] TestTcl112AcClass.SendingQuietOffGZ055BE1 (0 ms)
+[ RUN      ] TestTcl112AcClass.isTcl
+[       OK ] TestTcl112AcClass.isTcl (0 ms)
+[ RUN      ] TestTcl112AcClass.Timers
+[       OK ] TestTcl112AcClass.Timers (0 ms)
+[----------] 18 tests from TestTcl112AcClass (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 18 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 18 tests.
+ir_Tcl_test(TestTcl112AcClass.*) exit=0
+--- ./test/IRac_test --gtest_filter=TestIRac.Tcl112* ---
+[----------] 3 tests from TestIRac
+[ RUN      ] TestIRac.Tcl112
+[       OK ] TestIRac.Tcl112 (0 ms)
+[ RUN      ] TestIRac.Tcl112QuietOff
+IRac_test.cpp:2162: Failure
+Expected equality of these values:
+  "Model: 1 (TAC09CHSD), Type: 2, Quiet: Off"
+  IRAcUtils::resultAcToString(irac._lastDecodeResults.get())
+    Which is: "Model: 1 (TAC09CHSD), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, Fan: 0 (Auto), Swing(V): 7 (Swing), Swing(H): Off, Econo: Off, Health: Off, Turbo: Off, Light: Off, On Timer: Off, Off Timer: Off"
+IRac_test.cpp:2169: Failure
+Value of: r.quiet
+  Actual: true
+Expected: false
+IRac_test.cpp:2191: Failure
+Expected equality of these values:
+  "Model: 1 (TAC09CHSD), Type: 2, Quiet: Off"
+  IRAcUtils::resultAcToString(irac._lastDecodeResults.get())
+    Which is: "Model: 2 (GZ055BE1), Type: 1, Power: On, Mode: 3 (Cool), Temp: 24C, Fan: 0 (Auto), Swing(V): 7 (Swing), On Timer: Off, Off Timer: Off"
+[  FAILED  ] TestIRac.Tcl112QuietOff (1 ms)
+[ RUN      ] TestIRac.Tcl112QuietOffGZ055BE1
+[       OK ] TestIRac.Tcl112QuietOffGZ055BE1 (0 ms)
+[----------] 3 tests from TestIRac (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 2 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestIRac.Tcl112QuietOff
+
+ 1 FAILED TEST
+IRac_test(TestIRac.Tcl112*) exit=1
+--- full ./test/ir_Tcl_test ---
+[       OK ] TestDecodeTcl96Ac.SyntheticExample (0 ms)
+[----------] 2 tests from TestDecodeTcl96Ac (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 25 tests from 4 test suites ran. (3 ms total)
+[  PASSED  ] 25 tests.
+full ir_Tcl_test exit=0
+--- full ./test/IRac_test (run 1) ---
+[       OK ] TestIRac.cleanState (0 ms)
+[----------] 88 tests from TestIRac (22 ms total)
+
+[----------] Global test environment tear-down
+[==========] 88 tests from 1 test suite ran. (22 ms total)
+[  PASSED  ] 87 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] TestIRac.Tcl112QuietOff
+
+ 1 FAILED TEST
+full IRac_test exit=1

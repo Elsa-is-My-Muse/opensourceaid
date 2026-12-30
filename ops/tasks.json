@@ -538,10 +538,15 @@
           "at": "2026-12-30T15:43:35Z",
           "role": "developer-3",
           "text": "round-2 fix commit 411f73c (ctx_5031a9140be8): run isolation/fencing, interruptible transport, per-generation recovery, deadline classification, SUBACK validation, retired tracking maps, attempt cancel, async ack cause; round-3 review+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T16:16:30Z",
+          "role": "developer-3",
+          "text": "round-3 fix commit 4e2042e (ctx_b8a7806f7639): bounded pre-readiness queue, TLS HandshakeContext, WebSocket raw conn interrupt, attempt-bound sub, filter validation, SUBACK checks, deterministic tests; round-4 review dispatched"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T15:43:35Z"
+      "updated": "2026-12-30T16:16:30Z"
     },
     {
       "id": "osa-t09",
@@ -988,16 +993,16 @@
       "title": "ThreadX: tx_timer_deactivate wrong remaining time for timers in expired list (#947)",
       "kind": "development",
       "role": "developer-1",
-      "status": "in_progress",
+      "status": "cancelled",
       "priority": 1,
       "repo": "eclipse-threadx/threadx",
       "issue": 947,
       "dedupe_key": "eclipse-threadx/threadx#947",
       "deps": [],
-      "owner": "developer-1",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T17:21:04Z",
+      "lease_expires_at": null,
       "branch": null,
       "artifacts": [],
       "notes": [
@@ -1005,17 +1010,22 @@
           "at": "2026-12-30T15:21:04Z",
           "role": "developer-1",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T15:53:15Z",
+          "role": "manager",
+          "text": "not submitted: maintainer fdesbiens opened competing PR eclipse-threadx/threadx#951 at 15:30Z with alternative fix for #947; local branch f8a35ceb retained for reference only"
         }
       ],
       "created": "2026-12-30T15:21:03Z",
-      "updated": "2026-12-30T15:21:04Z"
+      "updated": "2026-12-30T15:53:15Z"
     },
     {
       "id": "osa-t18",
       "title": "paho.mqtt.c: reject wildcard characters (+/#) in PUBLISH topic names (#1677)",
       "kind": "development",
       "role": "developer-2",
-      "status": "in_progress",
+      "status": "testing",
       "priority": 1,
       "repo": "eclipse-paho/paho.mqtt.c",
       "issue": 1677,
@@ -1027,7 +1037,8 @@
       "lease_expires_at": "2026-12-30T17:21:04Z",
       "branch": "osa/osa-t18",
       "artifacts": [
-        "ops/evidence/osa-t18/dev-report.md"
+        "ops/evidence/osa-t18/dev-report.md",
+        "ops/evidence/osa-t18/dev-report.md,ops/evidence/osa-t18/review.md"
       ],
       "notes": [
         {
@@ -1044,10 +1055,30 @@
           "at": "2026-12-30T15:43:24Z",
           "role": "developer-2",
           "text": "Codex review REQUEST CHANGES (ctx_182340a09264): restored persisted wildcard command handling, test harness attribution, parallel test IDs, serializer alias/# tests, remove AI co-author trailer; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T15:58:10Z",
+          "role": "developer-2",
+          "text": "fix commit 333855aa (amended single commit): persisted wildcard command discard, attribution restored, unique test IDs, alias/# tests, Co-Authored-By removed; round-2 review dispatched"
+        },
+        {
+          "at": "2026-12-30T16:07:13Z",
+          "role": "developer-2",
+          "text": "round-2 Codex REQUEST CHANGES: cross-version c-1/c5- persisted key cleanup, sessionPresent assertions; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T16:16:31Z",
+          "role": "developer-2",
+          "text": "round-2 fix dd2a8893 (amended single commit): cross-version persisted key cleanup, sessionPresent/wire-clear assertions, test 5; round-3 review dispatched"
+        },
+        {
+          "at": "2026-12-30T16:25:18Z",
+          "role": "developer-2",
+          "text": "round-3 Codex APPROVE dd2a8893; final independent tester dispatched"
         }
       ],
       "created": "2026-12-30T15:21:03Z",
-      "updated": "2026-12-30T15:43:24Z"
+      "updated": "2026-12-30T16:25:18Z"
     },
     {
       "id": "osa-t19",
@@ -1100,6 +1131,101 @@
       "created": "2026-12-30T15:21:04Z",
       "updated": "2026-12-30T15:44:19Z",
       "pr_url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2320"
+    },
+    {
+      "id": "osa-t20",
+      "title": "Contiki-NG: fix build with SICSLOWPAN_COMPRESSION_IPV6 (#3326)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "testing",
+      "priority": 2,
+      "repo": "contiki-ng/contiki-ng",
+      "issue": 3326,
+      "dedupe_key": "contiki-ng/contiki-ng#3326",
+      "deps": [],
+      "owner": "developer-1",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T17:53:25Z",
+      "branch": "osa/osa-t20",
+      "artifacts": [
+        "ops/evidence/osa-t20/dev-report.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T15:53:25Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T16:25:17Z",
+          "role": "developer-1",
+          "text": "dev commit 32df0757: guard IPHC branch + compile-base Makefile rule; WSL IPV6/IPHC/6LORH builds and 72/72 packet tests pass; reviewer+tester dispatched"
+        }
+      ],
+      "created": "2026-12-30T15:53:25Z",
+      "updated": "2026-12-30T16:25:17Z"
+    },
+    {
+      "id": "osa-t21",
+      "title": "IRremoteESP8266: TCL112AC Quiet cannot be turned off via IRac (#2312)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "done",
+      "priority": 2,
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "issue": 2312,
+      "dedupe_key": "crankyoldgit/IRremoteESP8266#2312",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": "osa/osa-t21",
+      "artifacts": [
+        "ops/evidence/osa-t21/dev-report.md",
+        "ops/evidence/osa-t21/dev-report.md,ops/evidence/osa-t21/review.md,ops/evidence/osa-t21/review-round2.md,ops/evidence/osa-t21/tests.md,ops/approvals/osa-t21.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T15:53:26Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T16:07:14Z",
+          "role": "developer-2",
+          "text": "dev commit 92a79fd5: TCL112AC quiet off via IRac, tests 24/24+87/87+3/3, cpplint clean; reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T16:11:43Z",
+          "role": "developer-2",
+          "text": "Codex review REQUEST CHANGES: Quiet walkthrough forces GZ055BE1 normal frame to Model 1; preserve selected model + two-frame test; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T16:21:00Z",
+          "role": "developer-2",
+          "text": "P2 fix 1e9dbbd1: stateReset isTcl bit + restore without forcing, GZ055BE1 two-frame tests; Tcl 25/25 IRac 88/88 Teknopoint 3/3 cpplint clean; round-2 review+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T16:26:09Z",
+          "role": "developer-2",
+          "text": "Codex round2 APPROVE 1e9dbbd1; tests PASS"
+        },
+        {
+          "at": "2026-12-30T16:26:09Z",
+          "role": "developer-2",
+          "text": "PR #2321 opened; registered 2026-12-30-irremoteesp8266-2321"
+        },
+        {
+          "at": "2026-12-30T16:26:10Z",
+          "role": "manager",
+          "text": "submitted https://github.com/crankyoldgit/IRremoteESP8266/pull/2321"
+        }
+      ],
+      "created": "2026-12-30T15:53:25Z",
+      "updated": "2026-12-30T16:26:10Z",
+      "pr_url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2321"
     }
   ]
 }
