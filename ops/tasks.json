@@ -295,16 +295,16 @@
       "title": "Unit tests for OperationLimits (#1413)",
       "kind": "development",
       "role": "developer-1",
-      "status": "review",
+      "status": "done",
       "priority": 2,
       "repo": "open62541/open62541",
       "issue": 1413,
       "dedupe_key": "open62541/open62541#1413",
       "deps": [],
-      "owner": "reviewer",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T13:57:54Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t04",
       "artifacts": [
         "ops/evidence/osa-t04/tests.md"
@@ -329,10 +329,21 @@
           "at": "2026-12-30T12:05:27Z",
           "role": "reviewer",
           "text": "Codex round 1: REQUEST_CHANGES (live config mutation in Call tests; scalar shape check; optional helper); fixed in 1d7e16d with pre-startup fixture; awaiting re-review"
+        },
+        {
+          "at": "2026-12-30T12:07:18Z",
+          "role": "manager",
+          "text": "Codex round 2: APPROVE on 1d7e16d; owner approved all operations -> submitted upstream PR https://github.com/open62541/open62541/pull/8912 (open); registered in contributions.json"
+        },
+        {
+          "at": "2026-12-30T12:07:18Z",
+          "role": "manager",
+          "text": "submitted upstream PR #8912 (open); awaiting maintainer review"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T12:05:27Z"
+      "updated": "2026-12-30T12:07:18Z",
+      "pr_url": "https://github.com/open62541/open62541/pull/8912"
     },
     {
       "id": "osa-t05",

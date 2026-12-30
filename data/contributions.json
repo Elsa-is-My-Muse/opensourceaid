@@ -35,6 +35,17 @@
       "summary": "Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries."
     },
     {
+      "id": "2026-12-30-open62541-8912",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "open62541/open62541",
+      "url": "https://github.com/open62541/open62541/pull/8912",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Add unit tests for OperationLimits nodes and maxNodesPerMethodCall boundary handling."
+    },
+    {
       "id": "2026-12-30-nanopb-1278",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

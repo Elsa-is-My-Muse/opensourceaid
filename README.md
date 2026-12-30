@@ -75,7 +75,7 @@ If a request needs compute, spell out **the job to run, a rough resource estimat
 ## Verified contributions
 
 <!-- STATS:START -->
-**1 contributors · 5 projects · 5 PRs recorded · 1 accepted · 0 other deliveries**
+**1 contributors · 6 projects · 6 PRs recorded · 1 accepted · 0 other deliveries**
 
 *Auto-generated from `data/*.json` — as of **2026-12-30**. Do not edit by hand; run `python scripts/build.py`.*
 
