@@ -16,7 +16,10 @@ Every verified contribution earns a place here. The wall is generated from `data
 
 ## Wall of Fame
 
-The wall is waiting for its first name. [Register a contribution](../../issues/new?template=contribution.yml) once you have shipped one, or [sign up as a volunteer](../../issues/new?template=join-volunteer.yml) so people can find you.
+### [elsa-is-my-muse](https://github.com/elsa-is-my-muse) — **Newcomer**
+
+- PRs: 2 (merged 0, accepted manually 0, open 2, closed 0)
+- Details: [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
 
 ## How to join the wall
 

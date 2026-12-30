@@ -4,7 +4,41 @@
 
 ## Verified results
 
-No verified records yet. Once the first contribution is registered and checked against its public upstream link, it will appear here and on the dashboard automatically.
+As of **2026-12-30**, verified records from **1 contributors** cover **2 upstream projects**: **2 pull requests** (**0 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
-**How to be the first:** pick an open request, fix or review one thing, then [register the contribution](../../issues/new?template=contribution.yml) with a public link.
+| Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
+| ---: | ---: | ---: | ---: | ---: |
+| 2 | 0 | 0 | 2 | 0 |
+
+## By volunteer
+
+| Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Newcomer | 2 | 0 | 0 | 2 | 0 | 0 |
+
+## Pull request records
+
+| Date | Contributor | Project | Upstream link | Status | What was done |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pegainfer-project/pegainfer | [link](https://github.com/pegainfer-project/pegainfer/pull/1385) | Open | Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | liuguowei4/LocalDoc | [link](https://github.com/liuguowei4/LocalDoc/pull/19) | Open | Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list). |
+
+## Other deliveries
+
+No non-PR deliveries recorded yet.
+
+## Counting rules
+
+| Status | Evidence checked |
+| --- | --- |
+| Merged | The upstream repository shows this pull request as merged. |
+| Accepted manually | The change landed another way: a maintainer confirms it, or the commit can be traced upstream. |
+| Open | Still awaiting checks, review, or revisions upstream. |
+| Closed, not accepted | Closed without evidence that the work was adopted. |
+
+- Accepted total = merged + accepted manually. Every pull request appears under one status only. A green test run, an approving review, and a real merge are three separate facts, each checked on its own.
+- Each entry is keyed by upstream repository plus pull request number. A pull request with co-authors is listed for every contributor, yet counts once globally. Deliveries without a pull request (patch, review, reproduction, docs, test, translation) are recorded separately.
+- New records start as pending in the registration issue or profile PR. Maintainers verify them against the public link before adding them to `data/contributions.json`. This page is generated from that file.
+
+[Back to home](README.md)
 

@@ -1,4 +1,27 @@
 {
   "version": 1,
-  "records": []
+  "records": [
+    {
+      "id": "2026-12-30-pegainfer-1385",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "pegainfer-project/pegainfer",
+      "url": "https://github.com/pegainfer-project/pegainfer/pull/1385",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries."
+    },
+    {
+      "id": "2026-12-30-localdoc-19",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "liuguowei4/LocalDoc",
+      "url": "https://github.com/liuguowei4/LocalDoc/pull/19",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
+    }
+  ]
 }

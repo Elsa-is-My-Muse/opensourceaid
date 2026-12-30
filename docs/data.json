@@ -7,15 +7,15 @@
     "as_of": "2026-12-30"
   },
   "stats": {
-    "contributors": 0,
+    "contributors": 1,
     "volunteers_registered": 0,
-    "projects": 0,
-    "records_total": 0,
-    "pr_total": 0,
+    "projects": 2,
+    "records_total": 2,
+    "pr_total": 2,
     "merged": 0,
     "accepted_manually": 0,
     "accepted": 0,
-    "open": 0,
+    "open": 2,
     "closed_unaccepted": 0,
     "other_total": 0,
     "as_of": "2026-12-30"
@@ -42,6 +42,52 @@
       "min_accepted": 0
     }
   ],
-  "volunteers": [],
-  "records": []
+  "volunteers": [
+    {
+      "github": "elsa-is-my-muse",
+      "name": "elsa-is-my-muse",
+      "tier": "Newcomer",
+      "tier_key": "newcomer",
+      "registered": false,
+      "accepted": 0,
+      "merged": 0,
+      "accepted_manually": 0,
+      "pr_total": 2,
+      "pr_open": 2,
+      "other": 0,
+      "skills": [],
+      "interests": [],
+      "timezone": "",
+      "intro": "",
+      "links": []
+    }
+  ],
+  "records": [
+    {
+      "id": "2026-12-30-pegainfer-1385",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "pegainfer-project/pegainfer",
+      "url": "https://github.com/pegainfer-project/pegainfer/pull/1385",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries."
+    },
+    {
+      "id": "2026-12-30-localdoc-19",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "liuguowei4/LocalDoc",
+      "url": "https://github.com/liuguowei4/LocalDoc/pull/19",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
+    }
+  ]
 }
