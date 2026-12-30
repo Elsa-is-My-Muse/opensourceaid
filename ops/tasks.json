@@ -112,13 +112,13 @@
       "title": "ISO-TP recv timeout should not expire mid-reception (#146)",
       "kind": "development",
       "role": "developer-1",
-      "status": "review",
+      "status": "awaiting_owner_approval",
       "priority": 1,
       "repo": "pylessard/python-can-isotp",
       "issue": 146,
       "dedupe_key": "pylessard/python-can-isotp#146",
       "deps": [],
-      "owner": "reviewer",
+      "owner": "manager",
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T11:52:35Z",
@@ -161,10 +161,15 @@
           "at": "2026-12-30T10:35:34Z",
           "role": "reviewer",
           "text": "review round 4: REQUEST_CHANGES (error-handler deadlock, negative timeout, test timing); fixed in dfaed7b + 3 tests; round-5 re-review requested"
+        },
+        {
+          "at": "2026-12-30T10:38:01Z",
+          "role": "manager",
+          "text": "Codex round 5: APPROVE (ops/evidence/osa-t01/review.md); only a nonblocking test-scheduling note remains; submission awaits owner approval"
         }
       ],
       "created": "2026-12-30T09:52:18Z",
-      "updated": "2026-12-30T10:35:34Z"
+      "updated": "2026-12-30T10:38:01Z"
     },
     {
       "id": "osa-t02",

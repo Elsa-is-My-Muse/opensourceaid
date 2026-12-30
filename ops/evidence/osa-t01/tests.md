@@ -93,3 +93,9 @@ back-to-back test. Amended commit `dfaed7b`: `_receives_in_background()` exclude
 `recv()` raises `ValueError` for `block=True, timeout<0` before dequeue; back-to-back test waits for B's
 start; added error-handler deadlock test, negative-timeout test, and a real-frame two-expired-readers test.
 Re-verified: `test.test_transport_layer` 27 tests OK (3 repeats), full suite 182 tests OK (skipped=31).
+
+## Review round 5 outcome
+
+Codex fifth review: **APPROVE** on `dfaed7b` (27/27 transport tests, 182 discovery tests with 31 platform
+skips; independent delayed-relay and competing-reader checks passed 5/5 and 10/10). One nonblocking note:
+the real two-reader test's 80 ms sleep could be replaced by an explicit in-wait signal for determinism.

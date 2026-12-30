@@ -1,6 +1,6 @@
 # Approval checklist — osa-t03
 
-**Status: AWAITING OWNER APPROVAL — do NOT submit until the prerequisite below is met.**
+**Status: AWAITING OWNER APPROVAL — Codex APPROVE on `ed80d14`; submission prerequisite below must be met first.**
 
 | Field | Value |
 | --- | --- |

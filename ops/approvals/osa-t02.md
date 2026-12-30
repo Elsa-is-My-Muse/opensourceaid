@@ -1,6 +1,6 @@
 # Approval checklist — osa-t02
 
-**Status: AWAITING OWNER APPROVAL — do NOT submit until the prerequisite below is met.**
+**Status: AWAITING OWNER APPROVAL — Codex APPROVE on `b8bcebd`; submission prerequisite below must be met first.**
 
 | Field | Value |
 | --- | --- |
