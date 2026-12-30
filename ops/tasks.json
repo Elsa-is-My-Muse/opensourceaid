@@ -462,42 +462,54 @@
       "title": "Windows env switching requires .pio cleanup / .pio-link cwd case (#5348)",
       "kind": "development",
       "role": "developer-1",
-      "status": "ready",
+      "status": "in_progress",
       "priority": 2,
       "repo": "platformio/platformio-core",
       "issue": 5348,
       "dedupe_key": "platformio/platformio-core#5348",
       "deps": [],
-      "owner": null,
+      "owner": "developer-2",
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": null,
+      "lease_expires_at": "2026-12-30T16:08:30Z",
       "branch": null,
       "artifacts": [],
-      "notes": [],
+      "notes": [
+        {
+          "at": "2026-12-30T14:08:30Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        }
+      ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T09:52:20Z"
+      "updated": "2026-12-30T14:08:30Z"
     },
     {
       "id": "osa-t08",
       "title": "MQTT consumer: read MQTT 5 user-properties (#11258)",
       "kind": "development",
       "role": "developer-2",
-      "status": "ready",
+      "status": "in_progress",
       "priority": 2,
       "repo": "influxdata/telegraf",
       "issue": 11258,
       "dedupe_key": "influxdata/telegraf#11258",
       "deps": [],
-      "owner": null,
+      "owner": "developer-3",
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": null,
+      "lease_expires_at": "2026-12-30T16:08:30Z",
       "branch": null,
       "artifacts": [],
-      "notes": [],
+      "notes": [
+        {
+          "at": "2026-12-30T14:08:30Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        }
+      ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T09:52:20Z"
+      "updated": "2026-12-30T14:08:30Z"
     },
     {
       "id": "osa-t09",
@@ -606,17 +618,29 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T14:47:51Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t12",
+      "artifacts": [
+        "ops/evidence/osa-t12/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T12:47:51Z",
           "role": "developer-1",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T13:58:48Z",
+          "role": "developer-1",
+          "text": "dev=developer-1; commit 96faf05; ElbClassicServiceTest 43/43, Integration 23/23, AccountIsolation 2/2, checkstyle 0, docs/partition checks pass; tester ctx_a6f9fa321c9d and reviewer ctx_35579b3d010b dispatched"
+        },
+        {
+          "at": "2026-12-30T14:05:49Z",
+          "role": "developer-1",
+          "text": "tester PASS 68/68 (ctx_a6f9fa321c9d); Codex review REQUEST CHANGES (ctx_35579b3d010b): missing PolicyNames must 400 not clear; reject XML-forbidden cookie chars; dev follow-up ctx_a0ba053777c6 fixing"
         }
       ],
       "created": "2026-12-30T12:47:50Z",
-      "updated": "2026-12-30T12:47:51Z"
+      "updated": "2026-12-30T14:05:49Z"
     },
     {
       "id": "osa-t13",
@@ -737,7 +761,7 @@
       "title": "MetPy cross_section: linear path through projection coordinates (#2463)",
       "kind": "development",
       "role": "developer-1",
-      "status": "in_progress",
+      "status": "testing",
       "priority": 1,
       "repo": "Unidata/MetPy",
       "issue": 2463,
@@ -747,36 +771,44 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T15:08:43Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t15",
+      "artifacts": [
+        "ops/evidence/osa-t15/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T13:08:43Z",
           "role": "developer-1",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T14:08:30Z",
+          "role": "developer-1",
+          "text": "tester dispatched for independent verification (commit a218f522)"
         }
       ],
       "created": "2026-12-30T13:08:43Z",
-      "updated": "2026-12-30T13:08:43Z"
+      "updated": "2026-12-30T14:08:30Z"
     },
     {
       "id": "osa-t16",
       "title": "drawsvg: transparent GIF output (gif_transparency/gif_alpha_threshold) (#16)",
       "kind": "development",
       "role": "developer-2",
-      "status": "review",
+      "status": "done",
       "priority": 1,
       "repo": "cduck/drawsvg",
       "issue": 16,
       "dedupe_key": "cduck/drawsvg#16",
       "deps": [],
-      "owner": "reviewer",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T15:08:44Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t16",
       "artifacts": [
-        "ops/evidence/osa-t16/tests.md"
+        "ops/evidence/osa-t16/tests.md",
+        "ops/evidence/osa-t16/dev-report.md,ops/evidence/osa-t16/tests.md,ops/evidence/osa-t16/review.md,ops/approvals/osa-t16.md"
       ],
       "notes": [
         {
@@ -813,10 +845,21 @@
           "at": "2026-12-30T13:32:30Z",
           "role": "reviewer",
           "text": "round 2 fixes in 97e33ddd; tester re-verified 11 passed (Pillow 13), diffcheck clean; sent for Codex round 3"
+        },
+        {
+          "at": "2026-12-30T14:10:19Z",
+          "role": "reviewer",
+          "text": "PR #160 opened 2026-12-30; Codex round 3 APPROVE on 97e33ddd; 11 tests pass; registered 2026-12-30-drawsvg-160"
+        },
+        {
+          "at": "2026-12-30T14:10:19Z",
+          "role": "manager",
+          "text": "submitted PR https://github.com/cduck/drawsvg/pull/160"
         }
       ],
       "created": "2026-12-30T13:08:44Z",
-      "updated": "2026-12-30T13:32:30Z"
+      "updated": "2026-12-30T14:10:19Z",
+      "pr_url": "https://github.com/cduck/drawsvg/pull/160"
     }
   ]
 }

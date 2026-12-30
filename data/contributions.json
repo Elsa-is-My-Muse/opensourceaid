@@ -68,6 +68,17 @@
       "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
     },
     {
+      "id": "2026-12-30-drawsvg-160",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "cduck/drawsvg",
+      "url": "https://github.com/cduck/drawsvg/pull/160",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Add opt-in transparent GIF output (gif_transparency / gif_alpha_threshold) to save_video with Pillow-backed palette handling and tests."
+    },
+    {
       "id": "2026-12-30-devrescue-65",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],
