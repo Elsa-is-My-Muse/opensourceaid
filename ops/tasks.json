@@ -321,7 +321,7 @@
       "title": "RT-Thread packages daily URL/metadata check failures (#2024)",
       "kind": "development",
       "role": "developer-3",
-      "status": "ready",
+      "status": "cancelled",
       "priority": 2,
       "repo": "RT-Thread/packages",
       "issue": 2024,
@@ -333,9 +333,25 @@
       "lease_expires_at": null,
       "branch": null,
       "artifacts": [],
-      "notes": [],
+      "notes": [
+        {
+          "at": "2026-12-30T10:40:07Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T10:42:16Z",
+          "role": "developer-3",
+          "text": "repro attempt 2026-12-30: local ci.py --packages SignalLed Seeed-HDC1000 passes both; upstream daily runs 2026-12-24..29 all success; 2026-12-18 log shows git ls-remote branch check failures for valid master branches -> transient, no code fix justified"
+        },
+        {
+          "at": "2026-12-30T10:42:17Z",
+          "role": "manager",
+          "text": "cancelled: no reproducible defect; avoid low-value CI churn"
+        }
+      ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T09:52:20Z"
+      "updated": "2026-12-30T10:42:17Z"
     },
     {
       "id": "osa-t07",
@@ -420,6 +436,45 @@
       "notes": [],
       "created": "2026-12-30T09:52:24Z",
       "updated": "2026-12-30T09:52:24Z"
+    },
+    {
+      "id": "osa-t11",
+      "title": "UDS Response code classification: unknown negative codes treated positive (#321) and 0x00 accepted in negative response (#322)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "review",
+      "priority": 2,
+      "repo": "pylessard/python-udsoncan",
+      "issue": 321,
+      "dedupe_key": "pylessard/python-udsoncan#321",
+      "deps": [],
+      "owner": "reviewer",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T12:47:20Z",
+      "branch": "osa/osa-t11",
+      "artifacts": [
+        "ops/evidence/osa-t11/tests.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T10:47:20Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T10:49:21Z",
+          "role": "tester",
+          "text": "dev=developer-1; full suite 960 tests OK (skipped=8); base reproduction: 8 failures/errors"
+        },
+        {
+          "at": "2026-12-30T10:49:21Z",
+          "role": "reviewer",
+          "text": "submitted for independent Codex review"
+        }
+      ],
+      "created": "2026-12-30T10:47:20Z",
+      "updated": "2026-12-30T10:49:21Z"
     }
   ]
 }

@@ -1,0 +1,14 @@
+New review task (read-only; do not modify upstream repos): osa-t11 in pylessard/python-udsoncan, issues #321 and #322.
+
+Repo: G:\test\work\upstream\udsoncan (branch osa/osa-t11, commit 589acb1, base 2af93f3).
+Diff: git -C G:/test/work/upstream/udsoncan diff 2af93f3..osa/osa-t11
+Issues:
+- https://github.com/pylessard/python-udsoncan/issues/321 — Response(service, code) treats codes missing from ResponseCode (e.g. 0xF1) as positive; get_payload() then builds a positive response.
+- https://github.com/pylessard/python-udsoncan/issues/322 — Response.from_payload() accepts a negative response with code 0x00 (7F xx 00) as valid.
+Tests: cd G:/test/work/upstream/udsoncan && python -m unittest discover -s test (960 tests, 8 skipped on this Windows host; python-can 4.6.1 is installed globally; stdlib unittest, no venv).
+
+The patch:
+- udsoncan/Response.py: Response.__init__ now sets positive = (code == Response.Code.PositiveResponse); from_payload marks negative response with code 0x00 invalid ("Response code 0x00 (PositiveResponse) is not allowed in a negative response").
+- tests in test/test_response.py (positive classification for 9 codes, unknown negative code payload, unknown negative parse, 0x00 negative invalid) and test/client/test_client.py (InvalidResponseException for 7F xx 00; server Response(..., 0xF1) yields a negative response raising NegativeResponseException).
+
+Please review the diff for correctness, edge cases (other code paths relying on Response.positive/code/valid, is_negative semantics, client exception mapping, suppressed positive response interactions), test quality, and upstream style. Write your report to G:\test\opensourceaid\ops\evidence\osa-t11\review.md with a verdict (APPROVE or REQUEST_CHANGES with findings), and reply with the verdict.
