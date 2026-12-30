@@ -9,13 +9,13 @@
   "stats": {
     "contributors": 1,
     "volunteers_registered": 0,
-    "projects": 12,
-    "records_total": 14,
-    "pr_total": 14,
+    "projects": 13,
+    "records_total": 15,
+    "pr_total": 15,
     "merged": 1,
     "accepted_manually": 0,
     "accepted": 1,
-    "open": 13,
+    "open": 14,
     "closed_unaccepted": 0,
     "other_total": 0,
     "as_of": "2026-12-30"
@@ -52,8 +52,8 @@
       "accepted": 1,
       "merged": 1,
       "accepted_manually": 0,
-      "pr_total": 14,
-      "pr_open": 13,
+      "pr_total": 15,
+      "pr_open": 14,
       "other": 0,
       "skills": [],
       "interests": [],
@@ -231,6 +231,19 @@
       "status_label": "Open",
       "date": "2026-12-30",
       "summary": "Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats."
+    },
+    {
+      "id": "2026-12-30-contiki-ng-3388",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "contiki-ng/contiki-ng",
+      "url": "https://github.com/contiki-ng/contiki-ng/pull/3388",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Fix build with SICSLOWPAN_COMPRESSION_IPV6 and FRAG=0 by guarding IPHC branch and frag_size, with compile-base coverage."
     },
     {
       "id": "2026-12-30-cantools-1042",

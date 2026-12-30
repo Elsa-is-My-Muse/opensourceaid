@@ -145,6 +145,17 @@
       "summary": "Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats."
     },
     {
+      "id": "2026-12-30-contiki-ng-3388",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "contiki-ng/contiki-ng",
+      "url": "https://github.com/contiki-ng/contiki-ng/pull/3388",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Fix build with SICSLOWPAN_COMPRESSION_IPV6 and FRAG=0 by guarding IPHC branch and frag_size, with compile-base coverage."
+    },
+    {
       "id": "2026-12-30-cantools-1042",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

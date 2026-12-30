@@ -4,17 +4,17 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **12 upstream projects**: **14 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **13 upstream projects**: **15 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 14 | 1 | 0 | 13 | 0 |
+| 15 | 1 | 0 | 14 | 0 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 14 | 1 | 0 | 13 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 15 | 1 | 0 | 14 | 0 | 0 |
 
 ## Pull request records
 
@@ -33,6 +33,7 @@ As of **2026-12-30**, verified records from **1 contributors** cover **12 upstre
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | crankyoldgit/IRremoteESP8266 | [link](https://github.com/crankyoldgit/IRremoteESP8266/pull/2320) | Open | Fix IRDaikin128::convertMode() mapping Dry to the DAIKIN128 Dry constant with GoogleTest coverage. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | cduck/drawsvg | [link](https://github.com/cduck/drawsvg/pull/160) | Open | Add opt-in transparent GIF output (gif_transparency / gif_alpha_threshold) to save_video with Pillow-backed palette handling and tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | brunnojob/devrescue | [link](https://github.com/brunnojob/devrescue/pull/65) | Open | Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | contiki-ng/contiki-ng | [link](https://github.com/contiki-ng/contiki-ng/pull/3388) | Open | Fix build with SICSLOWPAN_COMPRESSION_IPV6 and FRAG=0 by guarding IPHC branch and frag_size, with compile-base coverage. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | cantools/cantools | [link](https://github.com/cantools/cantools/pull/1042) | Open | Decouple generate_c_source tests from full-file snapshots using structural assertions over generated C, macros, structs, functions and fuzzer build. |
 
 ## Other deliveries

@@ -543,10 +543,15 @@
           "at": "2026-12-30T16:16:30Z",
           "role": "developer-3",
           "text": "round-3 fix commit 4e2042e (ctx_b8a7806f7639): bounded pre-readiness queue, TLS HandshakeContext, WebSocket raw conn interrupt, attempt-bound sub, filter validation, SUBACK checks, deterministic tests; round-4 review dispatched"
+        },
+        {
+          "at": "2026-12-30T16:53:09Z",
+          "role": "developer-3",
+          "text": "round-4 fix commit 0ec2b3b: bounded 64-metric window/windowed queue, graceful drain vs failed-start disposal, proxy socket tracking/NO_PROXY, QoS0 burst policy, enqueue fence; round-5 review+tests dispatched"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T16:16:30Z"
+      "updated": "2026-12-30T16:53:09Z"
     },
     {
       "id": "osa-t09",
@@ -1154,20 +1159,21 @@
       "title": "Contiki-NG: fix build with SICSLOWPAN_COMPRESSION_IPV6 (#3326)",
       "kind": "development",
       "role": "developer-1",
-      "status": "review",
+      "status": "done",
       "priority": 2,
       "repo": "contiki-ng/contiki-ng",
       "issue": 3326,
       "dedupe_key": "contiki-ng/contiki-ng#3326",
       "deps": [],
-      "owner": "developer-1",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T17:53:25Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t20",
       "artifacts": [
         "ops/evidence/osa-t20/dev-report.md",
-        "ops/evidence/osa-t20/dev-report.md,ops/evidence/osa-t20/review-round2.md"
+        "ops/evidence/osa-t20/dev-report.md,ops/evidence/osa-t20/review-round2.md",
+        "ops/evidence/osa-t20/dev-report.md,ops/evidence/osa-t20/review.md,ops/evidence/osa-t20/review-round2.md,ops/evidence/osa-t20/tests.md,ops/evidence/osa-t20/tests-round2.md,ops/approvals/osa-t20.md"
       ],
       "notes": [
         {
@@ -1194,10 +1200,21 @@
           "at": "2026-12-30T16:42:10Z",
           "role": "developer-1",
           "text": "Codex round2 APPROVE 9dd10423; round-2 independent tests running"
+        },
+        {
+          "at": "2026-12-30T16:52:51Z",
+          "role": "developer-1",
+          "text": "Codex round2 APPROVE 9dd10423; tests PASS; PR #3388 opened; registered 2026-12-30-contiki-ng-3388"
+        },
+        {
+          "at": "2026-12-30T16:52:52Z",
+          "role": "manager",
+          "text": "submitted https://github.com/contiki-ng/contiki-ng/pull/3388"
         }
       ],
       "created": "2026-12-30T15:53:25Z",
-      "updated": "2026-12-30T16:42:10Z"
+      "updated": "2026-12-30T16:52:52Z",
+      "pr_url": "https://github.com/contiki-ng/contiki-ng/pull/3388"
     },
     {
       "id": "osa-t21",
