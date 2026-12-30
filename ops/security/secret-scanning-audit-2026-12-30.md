@@ -2,7 +2,7 @@
 
 ## 1. Executive summary
 
-GitHub secret scanning raised three open `google_api_key` alerts on the two public
+GitHub secret scanning raised three `google_api_key` alerts on the two public
 repositories in scope (`Elsa-is-My-Muse/opensourceaid` and
 `Elsa-is-My-Muse/devrescue`). The flagged string was traced to a synthetic test fixture
 that our own `osa-t13` work added to evidence documentation and devrescue tests earlier
@@ -23,7 +23,8 @@ Actions taken:
   push, and did **not** close any GitHub alert — those remain owner decisions.
 
 Residual risk is low: only the historical commits still contain the synthetic literal
-(see §6). The GitHub alerts stay open until the repository owner resolves them.
+(see §6). All three GitHub alerts were resolved as `used_in_tests` on 2026-12-30T16:00Z
+on owner instruction, with resolution comments pointing to this audit.
 
 ## 2. Scope
 
@@ -56,11 +57,12 @@ ending in `-` or `v`).
 
 | Repo | Alert | Type | State | Labels / flags | Location(s) | Commit |
 | --- | --- | --- | --- | --- | --- | --- |
-| opensourceaid | #1 | `google_api_key` (Google API Key) | Open | Public leak, Multi-repository, validity Unknown | `ops/evidence/osa-t13/dev-report.md:62` | `67ab7f97` |
-| devrescue | #1 | `google_api_key` | Open | Public leak, Multi-repository, validity Unknown | `test/engine.test.js:19`, `test/cli.test.js:40` | `482672ab` |
-| devrescue | #2 | `google_api_key` | Open | Public leak, validity Unknown | `test/engine.test.js:30` | `482672ab` |
+| opensourceaid | #1 | `google_api_key` (Google API Key) | Resolved (`used_in_tests`, 2026-12-30T16:00:08Z) | Public leak, Multi-repository, validity Unknown | `ops/evidence/osa-t13/dev-report.md:62` | `67ab7f97` |
+| devrescue | #1 | `google_api_key` | Resolved (`used_in_tests`, 2026-12-30T16:00:11Z) | Public leak, Multi-repository, validity Unknown | `test/engine.test.js:19`, `test/cli.test.js:40` | `482672ab` |
+| devrescue | #2 | `google_api_key` | Resolved (`used_in_tests`, 2026-12-30T16:00:14Z) | Public leak, validity Unknown | `test/engine.test.js:30` | `482672ab` |
 
-No resolved alerts existed on either repository at audit time.
+No open alerts remain on either repository; all three were resolved by the repository
+owner as synthetic test fixtures after the audit confirmed no real credential exists.
 
 Observed out of scope: `Elsa-is-My-Muse/hq-website` currently has two open
 `google_api_key` alerts (files `assets/js/calendar.js` and `assets/js/upcoming.js`).
@@ -166,9 +168,10 @@ custom patterns.
 
 ### 6.5 Owner actions still required
 
-1. Review and resolve GitHub alerts yourself (we must not close them):
-   opensourceaid #1; devrescue #1 and #2. Resolution "Used in tests" / false positive is
-   appropriate.
+1. ~~Review and resolve GitHub alerts~~ — **Done**: on 2026-12-30T16:00Z the owner
+   directive was carried out and all three alerts (opensourceaid #1, devrescue #1/#2)
+   were resolved as `used_in_tests` with explanatory comments. Current open-alert count
+   is 0 on both repositories.
 2. Decide whether to audit `Elsa-is-My-Muse/hq-website`'s two open `google_api_key`
    alerts (out of scope for this audit).
 3. Optional: enable validity checks / non-provider patterns, and consider making the
