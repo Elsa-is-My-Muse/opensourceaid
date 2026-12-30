@@ -1637,7 +1637,7 @@
       "title": "EVerest/libocpp: ChangeConfiguration accepts SupplyVoltage=0 causing FLT_MAX/0W (#3726)",
       "kind": "development",
       "role": "developer-2",
-      "status": "testing",
+      "status": "awaiting_owner_approval",
       "priority": 2,
       "repo": "EVerest/EVerest",
       "issue": 3726,
@@ -1649,7 +1649,9 @@
       "lease_expires_at": "2026-12-30T21:43:58Z",
       "branch": "osa/osa-t28",
       "artifacts": [
-        "ops/evidence/osa-t28/dev-report.md"
+        "ops/evidence/osa-t28/dev-report.md",
+        "ops/evidence/osa-t28/dev-report.md,ops/evidence/osa-t28/review.md,ops/evidence/osa-t28/tests.md",
+        "ops/approvals/osa-t28.md"
       ],
       "notes": [
         {
@@ -1661,10 +1663,20 @@
           "at": "2026-12-30T20:17:31Z",
           "role": "developer-2",
           "text": "dev commit 9e490ddb: reject SupplyVoltage<=0 + guard conversion; full libocpp 2171 pass/9 skip/0 fail; review+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T20:45:30Z",
+          "role": "developer-2",
+          "text": "Codex APPROVE 9e490ddb; independent tests PASS focused 5/5, full libocpp 2171 pass/9 skip"
+        },
+        {
+          "at": "2026-12-30T20:45:30Z",
+          "role": "developer-2",
+          "text": "NOT submitted: EVerest policy requires human-written PR description and human verification; awaiting owner/human action"
         }
       ],
       "created": "2026-12-30T19:43:58Z",
-      "updated": "2026-12-30T20:17:31Z"
+      "updated": "2026-12-30T20:45:30Z"
     }
   ]
 }
