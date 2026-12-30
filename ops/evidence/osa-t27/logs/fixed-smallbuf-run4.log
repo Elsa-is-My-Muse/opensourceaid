@@ -1,0 +1,8 @@
+=== fixed small-buffer run 4 (mbedTLS 3.6.8) ===
+[doctest] doctest version is "2.4.12"
+[doctest] run with "--help" for options
+===============================================================================
+[doctest] test cases:  1 |  1 passed | 0 failed | 7 skipped
+[doctest] assertions: 72 | 72 passed | 0 failed |
+[doctest] Status: SUCCESS!
+SENDLOG ok=280 bytes=3009422 eagain=873 short=1000 err=0

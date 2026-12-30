@@ -1,0 +1,60 @@
+[2026-12-31 04:10:16.491564] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Absolute_301.json
+[2026-12-31 04:10:16.491806] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Absolute_NoDuration_301.json
+[2026-12-31 04:10:16.491887] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Relative_301.json
+[2026-12-31 04:10:16.491958] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Relative_NoDuration_301.json
+[2026-12-31 04:10:16.492024] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Daily_301.json
+[2026-12-31 04:10:16.492118] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Daily_NoDuration_301.json
+[2026-12-31 04:10:16.492192] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Weekly_301.json
+[2026-12-31 04:10:16.492260] [0x00007de51864f600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Weekly_NoDuration_301.json
+Running main() from gmock_main.cc
+Note: Google Test filter = Config/Configuration.SupplyVoltage/*:SupplyVoltageSchema.*:ConvertIntermediateIntoSchedule.*
+[==========] Running 5 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from SupplyVoltageSchema
+[ RUN      ] SupplyVoltageSchema.ZeroIsRejectedOnLoad
+[2026-12-31 04:10:16.501726] [0x00007de51864f600] [info]    parsing root schema file: "/home/elsa/osa-t28-build/lib/everest/ocpp/tests/resources/v16/profile_schemas/Config.json"
+[2026-12-31 04:10:16.510931] [0x00007de51864f600] [info]    Error while validating OCPP config against schemas: At /Internal/SupplyVoltage of 0 - instance is below minimum of 1.0
+
+[2026-12-31 04:10:16.510961] [0x00007de51864f600] [info]    std::exception
+[       OK ] SupplyVoltageSchema.ZeroIsRejectedOnLoad (9 ms)
+[----------] 1 test from SupplyVoltageSchema (9 ms total)
+
+[----------] 2 tests from ConvertIntermediateIntoSchedule
+[ RUN      ] ConvertIntermediateIntoSchedule.NonPositiveSupplyVoltageUsesDefaultLimit
+[2026-12-31 04:10:16.511319] [0x00007de51864f600] [info]    Supply voltage 0 V is not positive; power and current limits are not converted
+[2026-12-31 04:10:16.511328] [0x00007de51864f600] [info]    Supply voltage 0 V is not positive; power and current limits are not converted
+[       OK ] ConvertIntermediateIntoSchedule.NonPositiveSupplyVoltageUsesDefaultLimit (0 ms)
+[ RUN      ] ConvertIntermediateIntoSchedule.NegativeSupplyVoltageKeepsDirectUnitLimit
+[2026-12-31 04:10:16.511336] [0x00007de51864f600] [info]    Supply voltage -230 V is not positive; power and current limits are not converted
+[2026-12-31 04:10:16.511339] [0x00007de51864f600] [info]    Supply voltage -230 V is not positive; power and current limits are not converted
+[       OK ] ConvertIntermediateIntoSchedule.NegativeSupplyVoltageKeepsDirectUnitLimit (0 ms)
+[----------] 2 tests from ConvertIntermediateIntoSchedule (0 ms total)
+
+[----------] 2 tests from Config/Configuration
+[ RUN      ] Config/Configuration.SupplyVoltage/0
+[2026-12-31 04:10:16.511536] [0x00007de51864f600] [info]    parsing root schema file: "/home/elsa/osa-t28-build/lib/everest/ocpp/tests/resources/v16/profile_schemas/Config.json"
+[2026-12-31 04:10:16.520226] [0x00007de51864f600] [info]    Adding the following default values to the charge point configuration: [{"op":"add","path":"/Internal/AuthorizeConnectorZeroOnConnectorOne","value":true},{"op":"add","path":"/Internal/BootNotificationAfterNetworkProfileSwitch","value":true},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitAmps","value":48},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitWatts","value":33120},{"op":"add","path":"/Internal/CompositeScheduleDefaultNumberPhases","value":3},{"op":"add","path":"/Internal/EnableTLSKeylog","value":false},{"op":"add","path":"/Internal/LogMessages","value":true},{"op":"add","path":"/Internal/LogMessagesRaw","value":false},{"op":"add","path":"/Internal/LogRotation","value":false},{"op":"add","path":"/Internal/LogRotationDateSuffix","value":false},{"op":"add","path":"/Internal/LogRotationMaximumFileCount","value":0},{"op":"add","path":"/Internal/LogRotationMaximumFileSize","value":0},{"op":"add","path":"/Internal/MaxCompositeScheduleDuration","value":31536000},{"op":"add","path":"/Internal/MaxIncomingMessageSize","value":4194304},{"op":"add","path":"/Internal/MaxMessageSize","value":65000},{"op":"add","path":"/Internal/OcspRequestInterval","value":604800},{"op":"add","path":"/Internal/ReportSuspendedEVSEReasonChange","value":false},{"op":"add","path":"/Internal/RetryBackoffRandomRange","value":10},{"op":"add","path":"/Internal/RetryBackoffRepeatTimes","value":3},{"op":"add","path":"/Internal/RetryBackoffWaitMinimum","value":3},{"op":"add","path":"/Internal/StopTransactionIfUnlockNotSupported","value":false},{"op":"add","path":"/Internal/SupplyVoltage","value":230},{"op":"add","path":"/Internal/SupportedChargingProfilePurposeTypes","value":["ChargePointMaxProfile","TxDefaultProfile","TxProfile"]},{"op":"add","path":"/Internal/SupportedCiphers12","value":["ECDHE-ECDSA-AES128-GCM-SHA256","ECDHE-ECDSA-AES256-GCM-SHA384","AES128-GCM-SHA256","AES256-GCM-SHA384"]},{"op":"add","path":"/Internal/SupportedCiphers13","value":["TLS_AES_256_GCM_SHA384","TLS_AES_128_GCM_SHA256"]},{"op":"add","path":"/Internal/SupportedMeasurands","value":"Energy.Active.Import.Register,Energy.Active.Export.Register,Power.Active.Import,Voltage,Current.Import,Frequency,Current.Offered,Power.Offered,SoC,Temperature"},{"op":"add","path":"/Internal/TLSKeylogFile","value":"/tmp/ocpp_tls_keylog.txt"},{"op":"add","path":"/Internal/UseSslDefaultVerifyPaths","value":true},{"op":"add","path":"/Internal/UseTPM","value":false},{"op":"add","path":"/Internal/UseTPMSeccLeafCertificate","value":false},{"op":"add","path":"/Internal/VerifyCsmsAllowWildcards","value":false},{"op":"add","path":"/Internal/VerifyCsmsCommonName","value":true},{"op":"add","path":"/Internal/WaitForStopTransactionsOnResetTimeout","value":60},{"op":"add","path":"/Internal/WebsocketPingPayload","value":"hello there"},{"op":"add","path":"/Internal/WebsocketPongTimeout","value":5},{"op":"add","path":"/Security/DisableSecurityEventNotifications","value":false}]
+get_v16: unable to locate 'ActiveNetworkProfile'
+OCPPCommCtrlr[ActiveNetworkProfile] has no value (ActiveNetworkProfile)
+get_variable not implemented for: OCPPCommCtrlr:ActiveNetworkProfile (ActiveNetworkProfile)
+get_v16: unable to locate 'NetworkConfigurationPriority'
+OCPPCommCtrlr[NetworkConfigurationPriority] has no value (NetworkConfigurationPriority)
+get_variable not implemented for: OCPPCommCtrlr:NetworkConfigurationPriority (NetworkConfigurationPriority)
+SmartChargingCtrlr[SupplyVoltage] = '250' (SupplyVoltage) 0
+get_v16: unable to locate 'ActiveNetworkProfile'
+OCPPCommCtrlr[ActiveNetworkProfile] has no value (ActiveNetworkProfile)
+get_variable not implemented for: OCPPCommCtrlr:ActiveNetworkProfile (ActiveNetworkProfile)
+get_v16: unable to locate 'NetworkConfigurationPriority'
+OCPPCommCtrlr[NetworkConfigurationPriority] has no value (NetworkConfigurationPriority)
+get_variable not implemented for: OCPPCommCtrlr:NetworkConfigurationPriority (NetworkConfigurationPriority)
+SmartChargingCtrlr[SupplyVoltage] = '240' (SupplyVoltage) 0
+[       OK ] Config/Configuration.SupplyVoltage/0 (12 ms)
+[ RUN      ] Config/Configuration.SupplyVoltage/1
+[2026-12-31 04:10:16.524005] [0x00007de51864f600] [info]    parsing root schema file: "/home/elsa/osa-t28-build/lib/everest/ocpp/tests/resources/v16/profile_schemas/Config.json"
+[2026-12-31 04:10:16.532296] [0x00007de51864f600] [info]    Adding the following default values to the charge point configuration: [{"op":"add","path":"/Internal/AuthorizeConnectorZeroOnConnectorOne","value":true},{"op":"add","path":"/Internal/BootNotificationAfterNetworkProfileSwitch","value":true},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitAmps","value":48},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitWatts","value":33120},{"op":"add","path":"/Internal/CompositeScheduleDefaultNumberPhases","value":3},{"op":"add","path":"/Internal/EnableTLSKeylog","value":false},{"op":"add","path":"/Internal/LogMessages","value":true},{"op":"add","path":"/Internal/LogMessagesRaw","value":false},{"op":"add","path":"/Internal/LogRotation","value":false},{"op":"add","path":"/Internal/LogRotationDateSuffix","value":false},{"op":"add","path":"/Internal/LogRotationMaximumFileCount","value":0},{"op":"add","path":"/Internal/LogRotationMaximumFileSize","value":0},{"op":"add","path":"/Internal/MaxCompositeScheduleDuration","value":31536000},{"op":"add","path":"/Internal/MaxIncomingMessageSize","value":4194304},{"op":"add","path":"/Internal/MaxMessageSize","value":65000},{"op":"add","path":"/Internal/OcspRequestInterval","value":604800},{"op":"add","path":"/Internal/ReportSuspendedEVSEReasonChange","value":false},{"op":"add","path":"/Internal/RetryBackoffRandomRange","value":10},{"op":"add","path":"/Internal/RetryBackoffRepeatTimes","value":3},{"op":"add","path":"/Internal/RetryBackoffWaitMinimum","value":3},{"op":"add","path":"/Internal/StopTransactionIfUnlockNotSupported","value":false},{"op":"add","path":"/Internal/SupplyVoltage","value":230},{"op":"add","path":"/Internal/SupportedChargingProfilePurposeTypes","value":["ChargePointMaxProfile","TxDefaultProfile","TxProfile"]},{"op":"add","path":"/Internal/SupportedCiphers12","value":["ECDHE-ECDSA-AES128-GCM-SHA256","ECDHE-ECDSA-AES256-GCM-SHA384","AES128-GCM-SHA256","AES256-GCM-SHA384"]},{"op":"add","path":"/Internal/SupportedCiphers13","value":["TLS_AES_256_GCM_SHA384","TLS_AES_128_GCM_SHA256"]},{"op":"add","path":"/Internal/SupportedMeasurands","value":"Energy.Active.Import.Register,Energy.Active.Export.Register,Power.Active.Import,Voltage,Current.Import,Frequency,Current.Offered,Power.Offered,SoC,Temperature"},{"op":"add","path":"/Internal/TLSKeylogFile","value":"/tmp/ocpp_tls_keylog.txt"},{"op":"add","path":"/Internal/UseSslDefaultVerifyPaths","value":true},{"op":"add","path":"/Internal/UseTPM","value":false},{"op":"add","path":"/Internal/UseTPMSeccLeafCertificate","value":false},{"op":"add","path":"/Internal/VerifyCsmsAllowWildcards","value":false},{"op":"add","path":"/Internal/VerifyCsmsCommonName","value":true},{"op":"add","path":"/Internal/WaitForStopTransactionsOnResetTimeout","value":60},{"op":"add","path":"/Internal/WebsocketPingPayload","value":"hello there"},{"op":"add","path":"/Internal/WebsocketPongTimeout","value":5},{"op":"add","path":"/Security/DisableSecurityEventNotifications","value":false}]
+[       OK ] Config/Configuration.SupplyVoltage/1 (11 ms)
+[----------] 2 tests from Config/Configuration (24 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 3 test suites ran. (34 ms total)
+[  PASSED  ] 5 tests.

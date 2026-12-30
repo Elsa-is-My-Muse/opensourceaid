@@ -1,0 +1,188 @@
+[2026-12-31 04:09:09.214567] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Absolute_301.json
+[2026-12-31 04:09:09.214902] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Absolute_NoDuration_301.json
+[2026-12-31 04:09:09.215001] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Relative_301.json
+[2026-12-31 04:09:09.215084] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Relative_NoDuration_301.json
+[2026-12-31 04:09:09.215162] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Daily_301.json
+[2026-12-31 04:09:09.215247] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Daily_NoDuration_301.json
+[2026-12-31 04:09:09.215334] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Weekly_301.json
+[2026-12-31 04:09:09.215455] [0x0000738ab144e600] [info]    get_charging_profile_from_path: resources/profiles/v2/json/singles/Recurring_Weekly_NoDuration_301.json
+Running main() from gmock_main.cc
+Note: Google Test filter = Config/Configuration.SupplyVoltage/*:SupplyVoltageSchema.*:ConvertIntermediateIntoSchedule.*
+[==========] Running 5 tests from 3 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from SupplyVoltageSchema
+[ RUN      ] SupplyVoltageSchema.ZeroIsRejectedOnLoad
+[2026-12-31 04:09:09.226139] [0x0000738ab144e600] [info]    parsing root schema file: "/home/elsa/osa-t28-build/lib/everest/ocpp/tests/resources/v16/profile_schemas/Config.json"
+[2026-12-31 04:09:09.234349] [0x0000738ab144e600] [info]    Adding the following default values to the charge point configuration: [{"op":"add","path":"/Internal/AuthorizeConnectorZeroOnConnectorOne","value":true},{"op":"add","path":"/Internal/BootNotificationAfterNetworkProfileSwitch","value":true},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitAmps","value":48},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitWatts","value":33120},{"op":"add","path":"/Internal/CompositeScheduleDefaultNumberPhases","value":3},{"op":"add","path":"/Internal/EnableTLSKeylog","value":false},{"op":"add","path":"/Internal/LogMessages","value":true},{"op":"add","path":"/Internal/LogMessagesRaw","value":false},{"op":"add","path":"/Internal/LogRotation","value":false},{"op":"add","path":"/Internal/LogRotationDateSuffix","value":false},{"op":"add","path":"/Internal/LogRotationMaximumFileCount","value":0},{"op":"add","path":"/Internal/LogRotationMaximumFileSize","value":0},{"op":"add","path":"/Internal/MaxCompositeScheduleDuration","value":31536000},{"op":"add","path":"/Internal/MaxIncomingMessageSize","value":4194304},{"op":"add","path":"/Internal/MaxMessageSize","value":65000},{"op":"add","path":"/Internal/OcspRequestInterval","value":604800},{"op":"add","path":"/Internal/ReportSuspendedEVSEReasonChange","value":false},{"op":"add","path":"/Internal/RetryBackoffRandomRange","value":10},{"op":"add","path":"/Internal/RetryBackoffRepeatTimes","value":3},{"op":"add","path":"/Internal/RetryBackoffWaitMinimum","value":3},{"op":"add","path":"/Internal/StopTransactionIfUnlockNotSupported","value":false},{"op":"add","path":"/Internal/SupportedChargingProfilePurposeTypes","value":["ChargePointMaxProfile","TxDefaultProfile","TxProfile"]},{"op":"add","path":"/Internal/SupportedCiphers12","value":["ECDHE-ECDSA-AES128-GCM-SHA256","ECDHE-ECDSA-AES256-GCM-SHA384","AES128-GCM-SHA256","AES256-GCM-SHA384"]},{"op":"add","path":"/Internal/SupportedCiphers13","value":["TLS_AES_256_GCM_SHA384","TLS_AES_128_GCM_SHA256"]},{"op":"add","path":"/Internal/SupportedMeasurands","value":"Energy.Active.Import.Register,Energy.Active.Export.Register,Power.Active.Import,Voltage,Current.Import,Frequency,Current.Offered,Power.Offered,SoC,Temperature"},{"op":"add","path":"/Internal/TLSKeylogFile","value":"/tmp/ocpp_tls_keylog.txt"},{"op":"add","path":"/Internal/UseSslDefaultVerifyPaths","value":true},{"op":"add","path":"/Internal/UseTPM","value":false},{"op":"add","path":"/Internal/UseTPMSeccLeafCertificate","value":false},{"op":"add","path":"/Internal/VerifyCsmsAllowWildcards","value":false},{"op":"add","path":"/Internal/VerifyCsmsCommonName","value":true},{"op":"add","path":"/Internal/WaitForStopTransactionsOnResetTimeout","value":60},{"op":"add","path":"/Internal/WebsocketPingPayload","value":"hello there"},{"op":"add","path":"/Internal/WebsocketPongTimeout","value":5},{"op":"add","path":"/Security/DisableSecurityEventNotifications","value":false}]
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:1219: Failure
+Expected: ocpp::v16::ChargePointConfiguration(config.dump(), "resources/v16/", "resources/config/v16/user_config.json") throws an exception of type std::exception.
+  Actual: it throws nothing.
+
+[  FAILED  ] SupplyVoltageSchema.ZeroIsRejectedOnLoad (9 ms)
+[----------] 1 test from SupplyVoltageSchema (9 ms total)
+
+[----------] 2 tests from ConvertIntermediateIntoSchedule
+[ RUN      ] ConvertIntermediateIntoSchedule.NonPositiveSupplyVoltageUsesDefaultLimit
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1541: Failure
+Expected equality of these values:
+  amps_schedule.front().limit
+    Which is: 3.40282347e+38
+  default_limit_A
+    Which is: 48
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1550: Failure
+Expected equality of these values:
+  watts_schedule.front().limit
+    Which is: 0
+  default_limit_W
+    Which is: 33120
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1551: Failure
+Value of: watts_schedule.front().periodTransformed
+  Actual: true
+Expected: false
+
+[  FAILED  ] ConvertIntermediateIntoSchedule.NonPositiveSupplyVoltageUsesDefaultLimit (0 ms)
+[ RUN      ] ConvertIntermediateIntoSchedule.NegativeSupplyVoltageKeepsDirectUnitLimit
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1561: Failure
+Expected equality of these values:
+  amps_schedule.front().limit
+    Which is: -15.942029
+  16.0F
+    Which is: 16
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1562: Failure
+Expected equality of these values:
+  amps_schedule.front().stackLevel
+    Which is: 1
+  2
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1563: Failure
+Value of: amps_schedule.front().periodTransformed
+  Actual: true
+Expected: false
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1568: Failure
+Expected equality of these values:
+  watts_schedule.front().limit
+    Which is: -11040
+  11000.0F
+    Which is: 11000
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1569: Failure
+Expected equality of these values:
+  watts_schedule.front().stackLevel
+    Which is: 2
+  1
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/profile_testsC.cpp:1570: Failure
+Value of: watts_schedule.front().periodTransformed
+  Actual: true
+Expected: false
+
+[  FAILED  ] ConvertIntermediateIntoSchedule.NegativeSupplyVoltageKeepsDirectUnitLimit (0 ms)
+[----------] 2 tests from ConvertIntermediateIntoSchedule (0 ms total)
+
+[----------] 2 tests from Config/Configuration
+[ RUN      ] Config/Configuration.SupplyVoltage/0
+[2026-12-31 04:09:09.235207] [0x0000738ab144e600] [info]    parsing root schema file: "/home/elsa/osa-t28-build/lib/everest/ocpp/tests/resources/v16/profile_schemas/Config.json"
+[2026-12-31 04:09:09.245017] [0x0000738ab144e600] [info]    Adding the following default values to the charge point configuration: [{"op":"add","path":"/Internal/AuthorizeConnectorZeroOnConnectorOne","value":true},{"op":"add","path":"/Internal/BootNotificationAfterNetworkProfileSwitch","value":true},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitAmps","value":48},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitWatts","value":33120},{"op":"add","path":"/Internal/CompositeScheduleDefaultNumberPhases","value":3},{"op":"add","path":"/Internal/EnableTLSKeylog","value":false},{"op":"add","path":"/Internal/LogMessages","value":true},{"op":"add","path":"/Internal/LogMessagesRaw","value":false},{"op":"add","path":"/Internal/LogRotation","value":false},{"op":"add","path":"/Internal/LogRotationDateSuffix","value":false},{"op":"add","path":"/Internal/LogRotationMaximumFileCount","value":0},{"op":"add","path":"/Internal/LogRotationMaximumFileSize","value":0},{"op":"add","path":"/Internal/MaxCompositeScheduleDuration","value":31536000},{"op":"add","path":"/Internal/MaxIncomingMessageSize","value":4194304},{"op":"add","path":"/Internal/MaxMessageSize","value":65000},{"op":"add","path":"/Internal/OcspRequestInterval","value":604800},{"op":"add","path":"/Internal/ReportSuspendedEVSEReasonChange","value":false},{"op":"add","path":"/Internal/RetryBackoffRandomRange","value":10},{"op":"add","path":"/Internal/RetryBackoffRepeatTimes","value":3},{"op":"add","path":"/Internal/RetryBackoffWaitMinimum","value":3},{"op":"add","path":"/Internal/StopTransactionIfUnlockNotSupported","value":false},{"op":"add","path":"/Internal/SupplyVoltage","value":230},{"op":"add","path":"/Internal/SupportedChargingProfilePurposeTypes","value":["ChargePointMaxProfile","TxDefaultProfile","TxProfile"]},{"op":"add","path":"/Internal/SupportedCiphers12","value":["ECDHE-ECDSA-AES128-GCM-SHA256","ECDHE-ECDSA-AES256-GCM-SHA384","AES128-GCM-SHA256","AES256-GCM-SHA384"]},{"op":"add","path":"/Internal/SupportedCiphers13","value":["TLS_AES_256_GCM_SHA384","TLS_AES_128_GCM_SHA256"]},{"op":"add","path":"/Internal/SupportedMeasurands","value":"Energy.Active.Import.Register,Energy.Active.Export.Register,Power.Active.Import,Voltage,Current.Import,Frequency,Current.Offered,Power.Offered,SoC,Temperature"},{"op":"add","path":"/Internal/TLSKeylogFile","value":"/tmp/ocpp_tls_keylog.txt"},{"op":"add","path":"/Internal/UseSslDefaultVerifyPaths","value":true},{"op":"add","path":"/Internal/UseTPM","value":false},{"op":"add","path":"/Internal/UseTPMSeccLeafCertificate","value":false},{"op":"add","path":"/Internal/VerifyCsmsAllowWildcards","value":false},{"op":"add","path":"/Internal/VerifyCsmsCommonName","value":true},{"op":"add","path":"/Internal/WaitForStopTransactionsOnResetTimeout","value":60},{"op":"add","path":"/Internal/WebsocketPingPayload","value":"hello there"},{"op":"add","path":"/Internal/WebsocketPongTimeout","value":5},{"op":"add","path":"/Security/DisableSecurityEventNotifications","value":false}]
+get_v16: unable to locate 'ActiveNetworkProfile'
+OCPPCommCtrlr[ActiveNetworkProfile] has no value (ActiveNetworkProfile)
+get_variable not implemented for: OCPPCommCtrlr:ActiveNetworkProfile (ActiveNetworkProfile)
+get_v16: unable to locate 'NetworkConfigurationPriority'
+OCPPCommCtrlr[NetworkConfigurationPriority] has no value (NetworkConfigurationPriority)
+get_variable not implemented for: OCPPCommCtrlr:NetworkConfigurationPriority (NetworkConfigurationPriority)
+SmartChargingCtrlr[SupplyVoltage] = '250' (SupplyVoltage) 0
+get_v16: unable to locate 'ActiveNetworkProfile'
+OCPPCommCtrlr[ActiveNetworkProfile] has no value (ActiveNetworkProfile)
+get_variable not implemented for: OCPPCommCtrlr:ActiveNetworkProfile (ActiveNetworkProfile)
+get_v16: unable to locate 'NetworkConfigurationPriority'
+OCPPCommCtrlr[NetworkConfigurationPriority] has no value (NetworkConfigurationPriority)
+get_variable not implemented for: OCPPCommCtrlr:NetworkConfigurationPriority (NetworkConfigurationPriority)
+SmartChargingCtrlr[SupplyVoltage] = '0' (SupplyVoltage) 0
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:926: Failure
+Expected equality of these values:
+  get()->set("SupplyVoltage", "0")
+    Which is: (Accepted)
+  ocpp::v16::ConfigurationStatus::Rejected
+    Which is: Rejected
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:927: Failure
+Expected equality of these values:
+  get()->getSupplyVoltage()
+    Which is: (0)
+  250
+
+[2026-12-31 04:09:09.248418] [0x0000738ab144e600] [info]    set Internal[SupplyVoltage]=-1 failed, value not valid
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:929: Failure
+Expected equality of these values:
+  get()->set("SupplyVoltage", "-1")
+    Which is: (NotSupported)
+  ocpp::v16::ConfigurationStatus::Rejected
+    Which is: Rejected
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:930: Failure
+Expected equality of these values:
+  get()->getSupplyVoltage()
+    Which is: (0)
+  250
+
+[2026-12-31 04:09:09.248484] [0x0000738ab144e600] [info]    set Internal[SupplyVoltage]=not-a-number failed, value not valid
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:932: Failure
+Expected equality of these values:
+  get()->set("SupplyVoltage", "not-a-number")
+    Which is: (NotSupported)
+  ocpp::v16::ConfigurationStatus::Rejected
+    Which is: Rejected
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:933: Failure
+Expected equality of these values:
+  get()->getSupplyVoltage()
+    Which is: (0)
+  250
+
+SmartChargingCtrlr[SupplyVoltage] = '240' (SupplyVoltage) 0
+[  FAILED  ] Config/Configuration.SupplyVoltage/0, where GetParam() = "sql" (13 ms)
+[ RUN      ] Config/Configuration.SupplyVoltage/1
+[2026-12-31 04:09:09.248855] [0x0000738ab144e600] [info]    parsing root schema file: "/home/elsa/osa-t28-build/lib/everest/ocpp/tests/resources/v16/profile_schemas/Config.json"
+[2026-12-31 04:09:09.259288] [0x0000738ab144e600] [info]    Adding the following default values to the charge point configuration: [{"op":"add","path":"/Internal/AuthorizeConnectorZeroOnConnectorOne","value":true},{"op":"add","path":"/Internal/BootNotificationAfterNetworkProfileSwitch","value":true},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitAmps","value":48},{"op":"add","path":"/Internal/CompositeScheduleDefaultLimitWatts","value":33120},{"op":"add","path":"/Internal/CompositeScheduleDefaultNumberPhases","value":3},{"op":"add","path":"/Internal/EnableTLSKeylog","value":false},{"op":"add","path":"/Internal/LogMessages","value":true},{"op":"add","path":"/Internal/LogMessagesRaw","value":false},{"op":"add","path":"/Internal/LogRotation","value":false},{"op":"add","path":"/Internal/LogRotationDateSuffix","value":false},{"op":"add","path":"/Internal/LogRotationMaximumFileCount","value":0},{"op":"add","path":"/Internal/LogRotationMaximumFileSize","value":0},{"op":"add","path":"/Internal/MaxCompositeScheduleDuration","value":31536000},{"op":"add","path":"/Internal/MaxIncomingMessageSize","value":4194304},{"op":"add","path":"/Internal/MaxMessageSize","value":65000},{"op":"add","path":"/Internal/OcspRequestInterval","value":604800},{"op":"add","path":"/Internal/ReportSuspendedEVSEReasonChange","value":false},{"op":"add","path":"/Internal/RetryBackoffRandomRange","value":10},{"op":"add","path":"/Internal/RetryBackoffRepeatTimes","value":3},{"op":"add","path":"/Internal/RetryBackoffWaitMinimum","value":3},{"op":"add","path":"/Internal/StopTransactionIfUnlockNotSupported","value":false},{"op":"add","path":"/Internal/SupplyVoltage","value":230},{"op":"add","path":"/Internal/SupportedChargingProfilePurposeTypes","value":["ChargePointMaxProfile","TxDefaultProfile","TxProfile"]},{"op":"add","path":"/Internal/SupportedCiphers12","value":["ECDHE-ECDSA-AES128-GCM-SHA256","ECDHE-ECDSA-AES256-GCM-SHA384","AES128-GCM-SHA256","AES256-GCM-SHA384"]},{"op":"add","path":"/Internal/SupportedCiphers13","value":["TLS_AES_256_GCM_SHA384","TLS_AES_128_GCM_SHA256"]},{"op":"add","path":"/Internal/SupportedMeasurands","value":"Energy.Active.Import.Register,Energy.Active.Export.Register,Power.Active.Import,Voltage,Current.Import,Frequency,Current.Offered,Power.Offered,SoC,Temperature"},{"op":"add","path":"/Internal/TLSKeylogFile","value":"/tmp/ocpp_tls_keylog.txt"},{"op":"add","path":"/Internal/UseSslDefaultVerifyPaths","value":true},{"op":"add","path":"/Internal/UseTPM","value":false},{"op":"add","path":"/Internal/UseTPMSeccLeafCertificate","value":false},{"op":"add","path":"/Internal/VerifyCsmsAllowWildcards","value":false},{"op":"add","path":"/Internal/VerifyCsmsCommonName","value":true},{"op":"add","path":"/Internal/WaitForStopTransactionsOnResetTimeout","value":60},{"op":"add","path":"/Internal/WebsocketPingPayload","value":"hello there"},{"op":"add","path":"/Internal/WebsocketPongTimeout","value":5},{"op":"add","path":"/Security/DisableSecurityEventNotifications","value":false}]
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:926: Failure
+Expected equality of these values:
+  get()->set("SupplyVoltage", "0")
+    Which is: (Accepted)
+  ocpp::v16::ConfigurationStatus::Rejected
+    Which is: Rejected
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:927: Failure
+Expected equality of these values:
+  get()->getSupplyVoltage()
+    Which is: (0)
+  250
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:930: Failure
+Expected equality of these values:
+  get()->getSupplyVoltage()
+    Which is: (0)
+  250
+
+/mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/tests/lib/ocpp/v16/v2config/test_internal.cpp:933: Failure
+Expected equality of these values:
+  get()->getSupplyVoltage()
+    Which is: (0)
+  250
+
+[  FAILED  ] Config/Configuration.SupplyVoltage/1, where GetParam() = "json" (12 ms)
+[----------] 2 tests from Config/Configuration (26 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 3 test suites ran. (35 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 5 tests, listed below:
+[  FAILED  ] SupplyVoltageSchema.ZeroIsRejectedOnLoad
+[  FAILED  ] ConvertIntermediateIntoSchedule.NonPositiveSupplyVoltageUsesDefaultLimit
+[  FAILED  ] ConvertIntermediateIntoSchedule.NegativeSupplyVoltageKeepsDirectUnitLimit
+[  FAILED  ] Config/Configuration.SupplyVoltage/0, where GetParam() = "sql"
+[  FAILED  ] Config/Configuration.SupplyVoltage/1, where GetParam() = "json"
+
+ 5 FAILED TESTS

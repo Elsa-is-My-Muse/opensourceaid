@@ -1,0 +1,15 @@
+=== base (unpatched mongoose.c) small-buffer run 2 (mbedTLS 3.6.8) ===
+[doctest] doctest version is "2.4.12"
+[doctest] run with "--help" for options
+===============================================================================
+/mnt/g/test/work/upstream/fujinet-firmware/tests/FtpsClientTests.cpp:425:
+TEST CASE:  an upload over TLS to a slow server is complete
+
+/mnt/g/test/work/upstream/fujinet-firmware/tests/FtpsClientTests.cpp:444: FATAL ERROR: REQUIRE( server.uploaded.size() == FILE_SIZE ) is NOT correct!
+  values: REQUIRE( 982980 == 3000000 )
+
+===============================================================================
+[doctest] test cases:  1 |  0 passed | 1 failed | 7 skipped
+[doctest] assertions: 70 | 69 passed | 1 failed |
+[doctest] Status: FAILURE!
+SENDLOG ok=100 bytes=987706 eagain=342 short=312 err=0

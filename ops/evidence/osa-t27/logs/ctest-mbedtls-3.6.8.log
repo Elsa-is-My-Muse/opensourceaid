@@ -1,0 +1,19 @@
+Test project /mnt/g/test/work/upstream/fujinet-firmware/build
+    Start 37: no_build_ifdefs_in_fujidevice
+1/7 Test #37: no_build_ifdefs_in_fujidevice ....   Passed    0.92 sec
+    Start 38: no_system_bus_in_media
+2/7 Test #38: no_system_bus_in_media ...........   Passed    1.36 sec
+    Start 78: mg_http_completion_tests
+3/7 Test #78: mg_http_completion_tests .........   Passed    8.54 sec
+    Start 79: tls_client_tests
+4/7 Test #79: tls_client_tests .................   Passed    1.04 sec
+    Start 81: ftp_client_tests
+5/7 Test #81: ftp_client_tests .................   Passed    1.81 sec
+    Start 82: ftps_client_tests
+6/7 Test #82: ftps_client_tests ................   Passed    2.89 sec
+    Start 83: ftp_stream_tests
+7/7 Test #83: ftp_stream_tests .................   Passed    9.28 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =  26.00 sec

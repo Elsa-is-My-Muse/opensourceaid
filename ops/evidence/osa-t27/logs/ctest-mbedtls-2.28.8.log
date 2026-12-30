@@ -1,0 +1,15 @@
+Test project /home/elsa/osa_t27/build228
+    Start 78: mg_http_completion_tests
+1/5 Test #78: mg_http_completion_tests .........   Passed    8.10 sec
+    Start 79: tls_client_tests
+2/5 Test #79: tls_client_tests .................   Passed    1.02 sec
+    Start 81: ftp_client_tests
+3/5 Test #81: ftp_client_tests .................   Passed    1.80 sec
+    Start 82: ftps_client_tests
+4/5 Test #82: ftps_client_tests ................   Passed    3.43 sec
+    Start 83: ftp_stream_tests
+5/5 Test #83: ftp_stream_tests .................   Passed    9.24 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =  23.61 sec

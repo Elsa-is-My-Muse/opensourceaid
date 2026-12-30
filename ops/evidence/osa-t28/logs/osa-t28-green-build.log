@@ -1,0 +1,5 @@
+[1/5] Building CXX object lib/everest/ocpp/lib/CMakeFiles/ocpp.dir/ocpp/v16/profile.cpp.o
+[2/5] Building CXX object lib/everest/ocpp/lib/CMakeFiles/ocpp.dir/ocpp/v16/charge_point_configuration_devicemodel.cpp.o
+[3/5] Building CXX object lib/everest/ocpp/lib/CMakeFiles/ocpp.dir/ocpp/v16/charge_point_configuration.cpp.o
+[4/5] Linking CXX static library lib/everest/ocpp/lib/libocpp.a
+[5/5] Linking CXX executable lib/everest/ocpp/tests/libocpp_unit_tests

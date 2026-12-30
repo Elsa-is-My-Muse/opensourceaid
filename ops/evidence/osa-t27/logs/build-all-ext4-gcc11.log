@@ -1,0 +1,581 @@
+[  0%] Building C object components_pc/libnfs/rquota/CMakeFiles/nfs_rquota.dir/libnfs-raw-rquota.c.o
+[  0%] Building C object components_pc/libnfs/nfs4/CMakeFiles/nfs_nfs4.dir/libnfs-raw-nfs4.c.o
+[  0%] Building C object components_pc/libnfs/rquota/CMakeFiles/nfs_rquota.dir/rquota.c.o
+[  0%] Building C object components_pc/libnfs/nfs/CMakeFiles/nfs_nfs.dir/libnfs-raw-nfs.c.o
+[  0%] Building C object components_pc/libnfs/mount/CMakeFiles/nfs_mount.dir/mount.c.o
+[  0%] Building C object components_pc/libnfs/mount/CMakeFiles/nfs_mount.dir/libnfs-raw-mount.c.o
+[  0%] Building C object components_pc/libnfs/nlm/CMakeFiles/nfs_nlm.dir/libnfs-raw-nlm.c.o
+[  0%] Building C object components_pc/libnfs/nsm/CMakeFiles/nfs_nsm.dir/libnfs-raw-nsm.c.o
+[  0%] Building C object components_pc/libnfs/portmap/CMakeFiles/nfs_portmap.dir/libnfs-raw-portmap.c.o
+[  0%] Building C object components_pc/cJSON/CMakeFiles/cjson.dir/cJSON.c.o
+[  0%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/attribute.c.o
+[  0%] Create build_version.h file
+[  0%] Building C object CMakeFiles/tjpgd_fn.dir/components_pc/tjpgd/tjpgd.c.o
+[  0%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/aes.c.o
+[  0%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/agent.c.o
+[  1%] Building C object CMakeFiles/miniz_fn.dir/components_pc/miniz/miniz.c.o
+[  1%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/auth.c.o
+Reading /home/elsa/osa_t27/repo/include/version.h
+FujiNet release version: v1.6.2-dev
+FujiNet build git version: v1.6-cd848641e
+FujiNet build git date: 2026-12-30 20:06:31
+Writing /home/elsa/osa_t27/repo/build/include/build_version.h
+[  1%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/base64.c.o
+[  1%] Building C object components_pc/libnfs/nsm/CMakeFiles/nfs_nsm.dir/nsm.c.o
+[  1%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/char_ref.c.o
+[  1%] Built target build_version
+[  1%] Building C object components_pc/libnfs/nlm/CMakeFiles/nfs_nlm.dir/nlm.c.o
+[  1%] Built target nfs_mount
+[  1%] Building C object components_pc/libnfs/portmap/CMakeFiles/nfs_portmap.dir/portmap.c.o
+[  1%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/bignum.c.o
+[  1%] Built target nfs_rquota
+[  1%] Building C object components_pc/libnfs/nfs4/CMakeFiles/nfs_nfs4.dir/nfs4.c.o
+[  1%] Built target nfs_nlm
+[  1%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/char_ref_gperf.c.o
+[  1%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/error.c.o
+[  1%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/aes128ccm.c.o
+[  1%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/alloc.c.o
+[  1%] Built target nfs_nsm
+[  1%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/dcerpc.c.o
+[  1%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/dcerpc-lsa.c.o
+[  1%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/buffer.c.o
+[  2%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/afp.c.o
+[  2%] Built target nfs_portmap
+[  2%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/afp_url.c.o
+[  3%] Building C object components_pc/libnfs/nfs/CMakeFiles/nfs_nfs.dir/nfs.c.o
+[  3%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/parser.c.o
+[  3%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/dcerpc-srvsvc.c.o
+[  4%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/callbacks.c.o
+[  4%] Linking C static library libtjpgd_fn.a
+[  4%] Building C object components_pc/libnfs/nfs/CMakeFiles/nfs_nfs.dir/nfsacl.c.o
+[  4%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/channels.c.o
+[  4%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/client.c.o
+[  4%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/string_buffer.c.o
+[  4%] Building CXX object tests/CMakeFiles/fujibuspacket_tests.dir/FujiBusPacketTests.cpp.o
+[  4%] Linking C static library libminiz_fn.a
+[  4%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/client.c.o
+[  4%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/errors.c.o
+[  4%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/string_piece.c.o
+[  4%] Built target tjpgd_fn
+[  4%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/config.c.o
+[  4%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/connect.c.o
+[  4%] Built target miniz_fn
+[  4%] Building CXX object tests/CMakeFiles/fujibuspacket_tests.dir/__/lib/bus/FujiBusPacket.cpp.o
+[  4%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/codepage.c.o
+[  5%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/tag.c.o
+[  5%] Built target nfs_nfs
+[  5%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/init.c.o
+[  5%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/tokenizer.c.o
+[  5%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/connect.c.o
+[  5%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/debug.c.o
+[  5%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/hmac.c.o
+[  5%] Built target nfs_nfs4
+[  5%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/utf8.c.o
+[  5%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/did.c.o
+[  5%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/connector.c.o
+[  5%] Building CXX object tests/CMakeFiles/fujiiecpacket_tests.dir/FujiIECPacketTests.cpp.o
+[  5%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/hmac-md5.c.o
+[  5%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/util.c.o
+[  5%] Building CXX object tests/CMakeFiles/daisychain_tests.dir/DaisyChainTests.cpp.o
+[  5%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/krb5-wrapper.c.o
+[  5%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/dsi.c.o
+[  5%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/log.c.o
+[  5%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/forklist.c.o
+[  5%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/crypto_common.c.o
+[  5%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/curve25519.c.o
+[  6%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/libsmb2.c.o
+[  6%] Building CXX object tests/CMakeFiles/fn_sanitize_tests.dir/FnSanitizeTests.cpp.o
+[  7%] Linking C static library libcjson.a
+[  7%] Building C object CMakeFiles/gumbo_fn.dir/components/gumbo/vector.c.o
+[  7%] Building CXX object tests/CMakeFiles/fn_sanitize_tests.dir/__/lib/fntext/fn_sanitize.cpp.o
+[  7%] Building CXX object tests/CMakeFiles/fujiiecpacket_tests.dir/__/lib/bus/iec/FujiIECPacket.cpp.o
+[  7%] Building CXX object tests/CMakeFiles/daisychain_tests.dir/__/lib/bus/DaisyChain.cpp.o
+[  7%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/loop.c.o
+[  7%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/lowlevel.c.o
+[  7%] Built target cjson
+[  7%] Building CXX object tests/CMakeFiles/charset_tests.dir/CharsetTests.cpp.o
+[  7%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/dh.c.o
+[  7%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/ecdh.c.o
+[  7%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/md4c.c.o
+[  7%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/error.c.o
+[  8%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/macroman.c.o
+[  8%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/map_def.c.o
+[  8%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/getpass.c.o
+[  9%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/gzip.c.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/midlevel.c.o
+[  9%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/init.c.o
+[  9%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/samStub.cpp.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_attr.c.o
+[  9%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/md5.c.o
+[  9%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/kdf.c.o
+[  9%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/kex.c.o
+[  9%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/peoples_url_parser.cpp.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_desktop.c.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_directory.c.o
+[  9%] Building CXX object tests/CMakeFiles/charset_tests.dir/__/lib/charset/charset.cpp.o
+[  9%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/ntlmssp.c.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_files.c.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_fork.c.o
+[  9%] Building CXX object tests/CMakeFiles/utils_tests.dir/UtilsTests.cpp.o
+[  9%] Building CXX object tests/CMakeFiles/charset_tests.dir/__/lib/charset/charset_tables.cpp.o
+[  9%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/known_hosts.c.o
+[  9%] Building CXX object tests/CMakeFiles/charset_tests.dir/__/lib/charset/transcoder.cpp.o
+[  9%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/string_utils.cpp.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_login.c.o
+[  9%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/knownhosts.c.o
+[  9%] Linking C static library libgumbo_fn.a
+[  9%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/utils.cpp.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_map.c.o
+[  9%] Building CXX object tests/CMakeFiles/fnxml_query_tests.dir/FnxmlQueryTests.cpp.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_replyblock.c.o
+[  9%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/pdu.c.o
+[  9%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_server.c.o
+[  9%] Built target gumbo_fn
+[  9%] Building CXX object tests/CMakeFiles/charset_tests.dir/__/lib/fntext/fn_sanitize.cpp.o
+[ 10%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_session.c.o
+[ 10%] Building CXX object tests/CMakeFiles/fnjson_tests.dir/FnJSONTests.cpp.o
+[ 10%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/proto_volume.c.o
+[ 10%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/resource.c.o
+[ 10%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/legacy.c.o
+[ 10%] Building CXX object tests/CMakeFiles/utils_tests.dir/__/lib/utils/peoples_url_parser.cpp.o
+[ 10%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/sha1.c.o
+[ 10%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/sha224-256.c.o
+[ 10%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/sha384-512.c.o
+[ 10%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/server.c.o
+[ 10%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-close.c.o
+[ 10%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/U8Char.cpp.o
+[ 10%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/log.c.o
+[ 10%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-create.c.o
+[ 10%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/server_match.c.o
+[ 10%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/match.c.o
+[ 11%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/punycode.cpp.o
+[ 11%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-echo.c.o
+[ 11%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/status.c.o
+[ 11%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-error.c.o
+[ 11%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/uams.c.o
+[ 11%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/messages.c.o
+[ 11%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/misc.c.o
+[ 12%] Building CXX object tests/CMakeFiles/fnxml_query_tests.dir/__/lib/fnxml/fnxml_query.cpp.o
+[ 12%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-flush.c.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-ioctl.c.o
+[ 13%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/uams_def.c.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-logoff.c.o
+[ 13%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/unicode.c.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-negotiate.c.o
+[ 13%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/users.c.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-query-directory.c.o
+[ 13%] Building CXX object tests/CMakeFiles/fnxml_query_tests.dir/__/lib/tinyxml2/tinyxml2.cpp.o
+[ 13%] Building CXX object tests/CMakeFiles/fnjson_tests.dir/__/lib/fnjson/fnjson.cpp.o
+[ 13%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/utf8.c.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-query-info.c.o
+[ 13%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/options.c.o
+[ 13%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/lib/utils.c.o
+[ 13%] Building C object tests/CMakeFiles/url_parser_utils.dir/__/lib/compat/compat_gettimeofday.c.o
+[ 13%] Building CXX object tests/CMakeFiles/utils_tests.dir/__/lib/utils/string_utils.cpp.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-read.c.o
+[ 13%] Building CXX object tests/CMakeFiles/charset_tests.dir/__/lib/utils/U8Char.cpp.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-session-setup.c.o
+[ 13%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/esp32/gcrypt.c.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-set-info.c.o
+[ 13%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-tree-connect.c.o
+[ 14%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/esp32/cast5.c.o
+[ 14%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-tree-disconnect.c.o
+[ 15%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/packet.c.o
+[ 15%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-cmd-write.c.o
+[ 15%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-data-file-info.c.o
+[ 16%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-data-filesystem-info.c.o
+[ 16%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-data-security-descriptor.c.o
+[ 16%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/esp32/des.c.o
+[ 16%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-data-reparse-point.c.o
+[ 16%] Building C object CMakeFiles/afpfs_fn.dir/components/afpfs-ng/esp32/afp_random.c.o
+[ 16%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-share-enum.c.o
+[ 16%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/packet_cb.c.o
+[ 16%] Linking C static library libafpfs_fn.a
+[ 16%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb3-seal.c.o
+[ 16%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/Canvas.cpp.o
+[ 16%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/packet_crypt.c.o
+[ 16%] Built target afpfs_fn
+[ 16%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/Dither.cpp.o
+[ 16%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/smb2-signing.c.o
+[ 16%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/pcap.c.o
+[ 16%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/socket.c.o
+[ 17%] Building CXX object tests/CMakeFiles/fnjson_tests.dir/__/lib/fntext/fn_sanitize.cpp.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/pki.c.o
+[ 17%] Building C object tests/CMakeFiles/url_parser_utils.dir/__/lib/compat/strlcat.c.o
+[ 17%] Building C object tests/CMakeFiles/url_parser_utils.dir/__/lib/compat/strlcpy.c.o
+[ 17%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/sync.c.o
+[ 17%] Building CXX object tests/CMakeFiles/charset_tests.dir/__/lib/utils/punycode.cpp.o
+[ 17%] Linking CXX static library liburl_parser_utils.a
+[ 17%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/GIFDecoder.cpp.o
+[ 17%] Building CXX object tests/CMakeFiles/calendar_tests.dir/CalendarTests.cpp.o
+[ 17%] Building CXX object tests/CMakeFiles/utils_tests.dir/__/lib/utils/string_view_utils.cpp.o
+[ 17%] Built target url_parser_utils
+[ 17%] Building CXX object tests/CMakeFiles/utils_tests.dir/__/lib/utils/utils.cpp.o
+[ 17%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/timestamps.c.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/pki_container_openssh.c.o
+[ 17%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/unicode.c.o
+[ 17%] Linking CXX executable fujiiecpacket_tests
+[ 17%] Building C object components_pc/libsmb2/lib/CMakeFiles/smb2.dir/usha.c.o
+[ 17%] Linking C static library libsmb2.a
+[ 17%] Built target fujiiecpacket_tests
+[ 17%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/GrayMap.cpp.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/poll.c.o
+[ 17%] Building CXX object tests/CMakeFiles/fnjson_tests.dir/__/lib/utils/string_utils.cpp.o
+[ 17%] Built target smb2
+[ 17%] Building CXX object tests/CMakeFiles/calendar_tests.dir/__/lib/utils/fn_time.cpp.o
+[ 17%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/HardwarePalette.cpp.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/session.c.o
+[ 17%] Building CXX object tests/CMakeFiles/fnjson_tests.dir/__/lib/utils/utils.cpp.o
+[ 17%] Building CXX object tests/CMakeFiles/calendar_tests.dir/__/lib/network-protocol/calendar_draft.cpp.o
+[ 17%] Building CXX object tests/CMakeFiles/qrcode_tests.dir/QRCodeTests.cpp.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/scp.c.o
+[ 17%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/ImageConversion.cpp.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/socket.c.o
+[ 17%] Building CXX object tests/CMakeFiles/mail_tests.dir/MailDraftTests.cpp.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/string.c.o
+[ 17%] Building C object tests/CMakeFiles/qrcode_tests.dir/__/lib/qrcode/qrcode.c.o
+[ 17%] Linking CXX executable daisychain_tests
+[ 17%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/ImageDecoder.cpp.o
+[ 17%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/threads.c.o
+[ 17%] Built target daisychain_tests
+[ 17%] Building CXX object tests/CMakeFiles/fnjson_tests.dir/__/lib/utils/U8Char.cpp.o
+[ 18%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/ttyopts.c.o
+[ 18%] Building CXX object tests/CMakeFiles/utils_tests.dir/__/lib/utils/U8Char.cpp.o
+[ 18%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/wrapper.c.o
+[ 19%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/ImageError.cpp.o
+[ 19%] Building CXX object tests/CMakeFiles/imdimage_tests.dir/IMDImageTests.cpp.o
+[ 19%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/external/bcrypt_pbkdf.c.o
+[ 19%] Building CXX object tests/CMakeFiles/utils_tests.dir/__/lib/utils/punycode.cpp.o
+[ 19%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/external/blowfish.c.o
+[ 20%] Building CXX object tests/CMakeFiles/mail_tests.dir/__/lib/network-protocol/mail_draft.cpp.o
+[ 20%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/ImageMemory.cpp.o
+[ 21%] Building C object tests/CMakeFiles/utils_tests.dir/__/lib/compat/compat_gettimeofday.c.o
+[ 21%] Building CXX object tests/CMakeFiles/media_tests.dir/MediaTests.cpp.o
+[ 21%] Building CXX object tests/CMakeFiles/fnjson_tests.dir/__/lib/utils/punycode.cpp.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/config_parser.c.o
+[ 21%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/ImageReader.cpp.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/token.c.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/pki_ed25519_common.c.o
+[ 21%] Building CXX object tests/CMakeFiles/rawdisk_tests.dir/RawDiskTests.cpp.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/threads/noop.c.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/threads/pthread.c.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/threads/libcrypto.c.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/pki_crypto.c.o
+[ 21%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/ImageSpec.cpp.o
+[ 21%] Linking CXX executable fujibuspacket_tests
+[ 21%] Built target fujibuspacket_tests
+[ 21%] Building CXX object tests/CMakeFiles/imdimage_tests.dir/__/lib/media/IMDImage.cpp.o
+[ 21%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/InverseColorMatcher.cpp.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/ecdh_crypto.c.o
+[ 21%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/getrandom_crypto.c.o
+[ 21%] Building C object tests/CMakeFiles/fnjson_tests.dir/__/lib/compat/compat_gettimeofday.c.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/md_crypto.c.o
+[ 22%] Building C object tests/CMakeFiles/utils_tests.dir/__/lib/compat/strlcat.c.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/libcrypto.c.o
+[ 22%] Building C object tests/CMakeFiles/utils_tests.dir/__/lib/compat/strlcpy.c.o
+[ 22%] Building CXX object tests/CMakeFiles/rawdisk_tests.dir/__/lib/media/media.cpp.o
+[ 22%] Building C object tests/CMakeFiles/fnjson_tests.dir/__/components_pc/cJSON/cJSON.c.o
+[ 22%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/MSXDiskImageTests.cpp.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/dh_crypto.c.o
+[ 22%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/image_formats.cpp.o
+[ 22%] Linking CXX executable utils_tests
+[ 22%] Built target utils_tests
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/sftp.c.o
+[ 22%] Building CXX object tests/CMakeFiles/imddisk_tests.dir/IMDDiskTests.cpp.o
+[ 22%] Building C object tests/CMakeFiles/fnjson_tests.dir/__/components_pc/cJSON/cJSON_Utils.c.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/sftp_common.c.o
+[ 22%] Building C object tests/CMakeFiles/fnjson_tests.dir/__/lib/compat/strlcpy.c.o
+[ 22%] Building CXX object tests/CMakeFiles/media_tests.dir/hostStubs.cpp.o
+[ 22%] Linking CXX executable charset_tests
+[ 22%] Building C object tests/CMakeFiles/fnjson_tests.dir/__/lib/compat/strlcat.c.o
+[ 22%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/IndexedFormat.cpp.o
+[ 22%] Linking CXX executable fnjson_tests
+[ 22%] Built target charset_tests
+[ 22%] Building CXX object tests/CMakeFiles/media_tests.dir/__/lib/FileSystem/fnFile.cpp.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/sftp_aio.c.o
+[ 22%] Built target fnjson_tests
+[ 22%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/msxDiskStubs.cpp.o
+[ 22%] Building CXX object tests/CMakeFiles/imddisk_tests.dir/__/lib/media/media.cpp.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/sftpserver.c.o
+[ 22%] Building CXX object tests/CMakeFiles/media_tests.dir/__/lib/media/media.cpp.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/server.c.o
+[ 22%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/AdaptivePaletteFormat.cpp.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/bind.c.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/bind_config.c.o
+[ 22%] Building CXX object tests/CMakeFiles/imddisk_tests.dir/__/lib/media/IMDImage.cpp.o
+[ 22%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/media/media.cpp.o
+[ 22%] Building C object components_pc/libssh/src/CMakeFiles/ssh.dir/dh-gex.c.o
+[ 22%] Linking CXX executable fnxml_query_tests
+[ 22%] Linking C static library libssh.a
+[ 22%] Built target fnxml_query_tests
+[ 22%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 23%] Building CXX object tests/CMakeFiles/rawdisk_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 23%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/IndexedSettings.cpp.o
+[ 23%] Built target ssh
+[ 23%] Building CXX object tests/CMakeFiles/imddisk_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 23%] Linking CXX executable qrcode_tests
+[ 23%] Built target qrcode_tests
+[ 23%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 23%] Building CXX object tests/CMakeFiles/rawdisk_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 23%] Linking CXX executable mail_tests
+[ 23%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/LevelHistogram.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/imddisk_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 24%] Built target mail_tests
+[ 24%] Building CXX object tests/CMakeFiles/imddisk_tests.dir/__/lib/media/disk/IMDDisk.cpp.o
+[ 24%] Linking CXX executable fn_sanitize_tests
+[ 24%] Built target fn_sanitize_tests
+[ 24%] Building CXX object tests/CMakeFiles/rawdisk_tests.dir/__/lib/media/disk/RawDisk.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/media/disk/RawDisk.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/PackedRows.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/JPEGDecoder.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/media/disk/MSXDiskImage.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/FileSystem/fnFS.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/FileSystem/fnDirCache.cpp.o
+[ 24%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/FileSystem/fnFsSPIFFS.cpp.o
+[ 25%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/FileSystem/fnFileLocal.cpp.o
+[ 25%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/JPEGHeader.cpp.o
+[ 25%] Building CXX object tests/CMakeFiles/altairdsk_tests.dir/AltairDSKTests.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/JPEGMarker.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/JPEGReducedDecoder.cpp.o
+[ 26%] Linking CXX executable media_tests
+[ 26%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/MedianCut.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/FileSystem/fnFile.cpp.o
+[ 26%] Building C object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/compat/strlcpy.c.o
+[ 26%] Built target media_tests
+[ 26%] Building C object tests/CMakeFiles/msxdiskimage_tests.dir/__/lib/compat/strlcat.c.o
+[ 26%] Building CXX object tests/CMakeFiles/apple2mg_tests.dir/Apple2MGTests.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/altairdsk_tests.dir/__/lib/media/media.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/CellFormat.cpp.o
+[ 26%] Linking CXX executable rawdisk_tests
+[ 26%] Building CXX object tests/CMakeFiles/atrmedia_tests.dir/ATRMediaTests.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/altairdsk_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 26%] Built target rawdisk_tests
+[ 26%] Building CXX object tests/CMakeFiles/xexmedia_tests.dir/XEXMediaTests.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/xexmedia_tests.dir/__/lib/media/media.cpp.o
+[ 26%] Building CXX object tests/CMakeFiles/apple2mg_tests.dir/__/lib/media/media.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/apple2mg_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 27%] Linking CXX executable calendar_tests
+[ 27%] Building CXX object tests/CMakeFiles/atxmedia_tests.dir/ATXMediaTests.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/altairdsk_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/xexmedia_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/hd20media_tests.dir/HD20MediaTests.cpp.o
+[ 27%] Built target calendar_tests
+[ 27%] Building CXX object tests/CMakeFiles/apple2mg_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/atrmedia_tests.dir/__/lib/media/media.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/PictureFit.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/hd20media_tests.dir/__/lib/media/media.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/atxmedia_tests.dir/__/lib/media/media.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/altairdsk_tests.dir/__/lib/media/disk/AltairDSK.cpp.o
+[ 27%] Building CXX object tests/CMakeFiles/apple2mg_tests.dir/__/lib/media/disk/Apple2MG.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/atrmedia_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/atrmedia_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/xexmedia_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/PNGDecoder.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/atrmedia_tests.dir/__/lib/media/disk/ATRMedia.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/hd20media_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/FluxMediaTests.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/hd20media_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/Disk35MediaTests.cpp.o
+In file included from /usr/include/c++/11/bits/specfun.h:45,
+                 from /usr/include/c++/11/cmath:1935,
+                 from /home/elsa/osa_t27/repo/components_pc/doctest/doctest.h:3151,
+                 from /home/elsa/osa_t27/repo/tests/Apple2MGTests.cpp:2:
+In static member function ‘static constexpr _Tp* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(const _Tp*, const _Tp*, _Tp*) [with _Tp = unsigned char; bool _IsMove = true]’,
+    inlined from ‘constexpr _OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:495:30,
+    inlined from ‘constexpr _OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:522:42,
+    inlined from ‘constexpr _OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:529:31,
+    inlined from ‘constexpr _OI std::copy(_II, _II, _OI) [with _II = std::move_iterator<unsigned char*>; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:620:7,
+    inlined from ‘static _ForwardIterator std::__uninitialized_copy<true>::__uninit_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:110:27,
+    inlined from ‘_ForwardIterator std::uninitialized_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:151:15,
+    inlined from ‘_ForwardIterator std::__uninitialized_copy_a(_InputIterator, _InputIterator, _ForwardIterator, std::allocator<_Tp>&) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*; _Tp = unsigned char]’ at /usr/include/c++/11/bits/stl_uninitialized.h:333:37,
+    inlined from ‘_ForwardIterator std::__uninitialized_move_if_noexcept_a(_InputIterator, _InputIterator, _ForwardIterator, _Allocator&) [with _InputIterator = unsigned char*; _ForwardIterator = unsigned char*; _Allocator = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_uninitialized.h:355:2,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_range_insert(std::vector<_Tp, _Alloc>::iterator, _ForwardIterator, _ForwardIterator, std::forward_iterator_tag) [with _ForwardIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/vector.tcc:783:9,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_insert_dispatch(std::vector<_Tp, _Alloc>::iterator, _InputIterator, _InputIterator, std::__false_type) [with _InputIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_vector.h:1665:19,
+    inlined from ‘std::vector<_Tp, _Alloc>::iterator std::vector<_Tp, _Alloc>::insert(std::vector<_Tp, _Alloc>::const_iterator, _InputIterator, _InputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; <template-parameter-2-2> = void; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_vector.h:1383:22,
+    inlined from ‘std::vector<unsigned char> {anonymous}::two_mg(const std::vector<unsigned char>&, const {anonymous}::TwoMGOptions&)’ at /home/elsa/osa_t27/repo/tests/Apple2MGTests.cpp:107:17:
+/usr/include/c++/11/bits/stl_algobase.h:431:30: error: ‘void* __builtin_memcpy(void*, const void*, long unsigned int)’ reading 1 or more bytes from a region of size 0 [-Werror=stringop-overread]
+  431 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33,
+                 from /usr/include/c++/11/bits/allocator.h:46,
+                 from /usr/include/c++/11/string:41,
+                 from /usr/include/c++/11/bits/locale_classes.h:40,
+                 from /usr/include/c++/11/bits/ios_base.h:41,
+                 from /usr/include/c++/11/ios:42,
+                 from /usr/include/c++/11/istream:38,
+                 from /usr/include/c++/11/fstream:38,
+                 from /home/elsa/osa_t27/repo/components_pc/doctest/doctest.h:3163,
+                 from /home/elsa/osa_t27/repo/tests/Apple2MGTests.cpp:2:
+/usr/include/c++/11/ext/new_allocator.h: In function ‘std::vector<unsigned char> {anonymous}::two_mg(const std::vector<unsigned char>&, const {anonymous}::TwoMGOptions&)’:
+/usr/include/c++/11/ext/new_allocator.h:127:48: note: at offset 64 into source object of size 64 allocated by ‘operator new’
+  127 |         return static_cast<_Tp*>(::operator new(__n * sizeof(_Tp)));
+      |                                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+[ 28%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/PaletteQuantizer.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/hd20media_tests.dir/__/lib/media/disk/HD20Media.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/xexmedia_tests.dir/__/lib/media/disk/XEXMedia.cpp.o
+In file included from /usr/include/c++/11/bits/specfun.h:45,
+                 from /usr/include/c++/11/cmath:1935,
+                 from /home/elsa/osa_t27/repo/components_pc/doctest/doctest.h:3151,
+                 from /home/elsa/osa_t27/repo/tests/HD20MediaTests.cpp:2:
+In static member function ‘static constexpr _Tp* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(const _Tp*, const _Tp*, _Tp*) [with _Tp = unsigned char; bool _IsMove = true]’,
+    inlined from ‘constexpr _OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:495:30,
+    inlined from ‘constexpr _OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:522:42,
+    inlined from ‘constexpr _OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:529:31,
+    inlined from ‘constexpr _OI std::copy(_II, _II, _OI) [with _II = std::move_iterator<unsigned char*>; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:620:7,
+    inlined from ‘static _ForwardIterator std::__uninitialized_copy<true>::__uninit_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:110:27,
+    inlined from ‘_ForwardIterator std::uninitialized_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:151:15,
+    inlined from ‘_ForwardIterator std::__uninitialized_copy_a(_InputIterator, _InputIterator, _ForwardIterator, std::allocator<_Tp>&) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*; _Tp = unsigned char]’ at /usr/include/c++/11/bits/stl_uninitialized.h:333:37,
+    inlined from ‘_ForwardIterator std::__uninitialized_move_if_noexcept_a(_InputIterator, _InputIterator, _ForwardIterator, _Allocator&) [with _InputIterator = unsigned char*; _ForwardIterator = unsigned char*; _Allocator = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_uninitialized.h:355:2,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_range_insert(std::vector<_Tp, _Alloc>::iterator, _ForwardIterator, _ForwardIterator, std::forward_iterator_tag) [with _ForwardIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/vector.tcc:783:9,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_insert_dispatch(std::vector<_Tp, _Alloc>::iterator, _InputIterator, _InputIterator, std::__false_type) [with _InputIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_vector.h:1665:19,
+    inlined from ‘std::vector<_Tp, _Alloc>::iterator std::vector<_Tp, _Alloc>::insert(std::vector<_Tp, _Alloc>::const_iterator, _InputIterator, _InputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; <template-parameter-2-2> = void; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_vector.h:1383:22,
+    inlined from ‘std::vector<unsigned char> {anonymous}::dc42_image(const std::vector<unsigned char>&)’ at /home/elsa/osa_t27/repo/tests/HD20MediaTests.cpp:109:17:
+/usr/include/c++/11/bits/stl_algobase.h:431:30: error: ‘void* __builtin_memcpy(void*, const void*, long unsigned int)’ reading 1 or more bytes from a region of size 0 [-Werror=stringop-overread]
+  431 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33,
+                 from /usr/include/c++/11/bits/allocator.h:46,
+                 from /usr/include/c++/11/string:41,
+                 from /usr/include/c++/11/bits/locale_classes.h:40,
+                 from /usr/include/c++/11/bits/ios_base.h:41,
+                 from /usr/include/c++/11/ios:42,
+                 from /usr/include/c++/11/istream:38,
+                 from /usr/include/c++/11/fstream:38,
+                 from /home/elsa/osa_t27/repo/components_pc/doctest/doctest.h:3163,
+                 from /home/elsa/osa_t27/repo/tests/HD20MediaTests.cpp:2:
+/usr/include/c++/11/ext/new_allocator.h: In function ‘std::vector<unsigned char> {anonymous}::dc42_image(const std::vector<unsigned char>&)’:
+/usr/include/c++/11/ext/new_allocator.h:127:48: note: at offset 84 into source object of size 84 allocated by ‘operator new’
+  127 |         return static_cast<_Tp*>(::operator new(__n * sizeof(_Tp)));
+      |                                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+[ 28%] Building CXX object tests/CMakeFiles/hd20media_tests.dir/__/lib/media/disk/DiskCopy42Media.cpp.o
+In file included from /usr/include/c++/11/bits/specfun.h:45,
+                 from /usr/include/c++/11/cmath:1935,
+                 from /home/elsa/osa_t27/repo/components_pc/doctest/doctest.h:3151,
+                 from /home/elsa/osa_t27/repo/tests/HD20MediaTests.cpp:2:
+In static member function ‘static constexpr _Tp* std::__copy_move<_IsMove, true, std::random_access_iterator_tag>::__copy_m(const _Tp*, const _Tp*, _Tp*) [with _Tp = unsigned char; bool _IsMove = true]’,
+    inlined from ‘constexpr _OI std::__copy_move_a2(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:495:30,
+    inlined from ‘constexpr _OI std::__copy_move_a1(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:522:42,
+    inlined from ‘constexpr _OI std::__copy_move_a(_II, _II, _OI) [with bool _IsMove = true; _II = unsigned char*; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:529:31,
+    inlined from ‘constexpr _OI std::copy(_II, _II, _OI) [with _II = std::move_iterator<unsigned char*>; _OI = unsigned char*]’ at /usr/include/c++/11/bits/stl_algobase.h:620:7,
+    inlined from ‘static _ForwardIterator std::__uninitialized_copy<true>::__uninit_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:110:27,
+    inlined from ‘_ForwardIterator std::uninitialized_copy(_InputIterator, _InputIterator, _ForwardIterator) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*]’ at /usr/include/c++/11/bits/stl_uninitialized.h:151:15,
+    inlined from ‘_ForwardIterator std::__uninitialized_copy_a(_InputIterator, _InputIterator, _ForwardIterator, std::allocator<_Tp>&) [with _InputIterator = std::move_iterator<unsigned char*>; _ForwardIterator = unsigned char*; _Tp = unsigned char]’ at /usr/include/c++/11/bits/stl_uninitialized.h:333:37,
+    inlined from ‘_ForwardIterator std::__uninitialized_move_if_noexcept_a(_InputIterator, _InputIterator, _ForwardIterator, _Allocator&) [with _InputIterator = unsigned char*; _ForwardIterator = unsigned char*; _Allocator = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_uninitialized.h:355:2,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_range_insert(std::vector<_Tp, _Alloc>::iterator, _ForwardIterator, _ForwardIterator, std::forward_iterator_tag) [with _ForwardIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/vector.tcc:783:9,
+    inlined from ‘void std::vector<_Tp, _Alloc>::_M_insert_dispatch(std::vector<_Tp, _Alloc>::iterator, _InputIterator, _InputIterator, std::__false_type) [with _InputIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_vector.h:1665:19,
+    inlined from ‘std::vector<_Tp, _Alloc>::iterator std::vector<_Tp, _Alloc>::insert(std::vector<_Tp, _Alloc>::const_iterator, _InputIterator, _InputIterator) [with _InputIterator = __gnu_cxx::__normal_iterator<const unsigned char*, std::vector<unsigned char> >; <template-parameter-2-2> = void; _Tp = unsigned char; _Alloc = std::allocator<unsigned char>]’ at /usr/include/c++/11/bits/stl_vector.h:1383:22,
+    inlined from ‘std::vector<unsigned char> {anonymous}::drive_image(const std::vector<unsigned char>&, uint32_t, const char*)’ at /home/elsa/osa_t27/repo/tests/HD20MediaTests.cpp:137:17:
+/usr/include/c++/11/bits/stl_algobase.h:431:30: error: ‘void* __builtin_memcpy(void*, const void*, long unsigned int)’ reading 1 or more bytes from a region of size 0 [-Werror=stringop-overread]
+  431 |             __builtin_memmove(__result, __first, sizeof(_Tp) * _Num);
+      |             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33,
+                 from /usr/include/c++/11/bits/allocator.h:46,
+                 from /usr/include/c++/11/string:41,
+                 from /usr/include/c++/11/bits/locale_classes.h:40,
+                 from /usr/include/c++/11/bits/ios_base.h:41,
+                 from /usr/include/c++/11/ios:42,
+                 from /usr/include/c++/11/istream:38,
+                 from /usr/include/c++/11/fstream:38,
+                 from /home/elsa/osa_t27/repo/components_pc/doctest/doctest.h:3163,
+                 from /home/elsa/osa_t27/repo/tests/HD20MediaTests.cpp:2:
+/usr/include/c++/11/ext/new_allocator.h: In function ‘std::vector<unsigned char> {anonymous}::drive_image(const std::vector<unsigned char>&, uint32_t, const char*)’:
+/usr/include/c++/11/ext/new_allocator.h:127:48: note: at offset 4096 into source object of size 4096 allocated by ‘operator new’
+  127 |         return static_cast<_Tp*>(::operator new(__n * sizeof(_Tp)));
+      |                                  ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+[ 28%] Linking CXX executable imdimage_tests
+[ 28%] Building CXX object tests/CMakeFiles/adammedia_tests.dir/AdamMediaTests.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/atxmedia_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 28%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/Resampler.cpp.o
+[ 28%] Built target imdimage_tests
+[ 29%] Building CXX object tests/CMakeFiles/hd20media_tests.dir/__/lib/media/disk/MacDriveMedia.cpp.o
+[ 29%] Linking CXX executable imddisk_tests
+[ 29%] Building CXX object tests/CMakeFiles/adammedia_tests.dir/__/lib/media/media.cpp.o
+[ 29%] Built target imddisk_tests
+[ 29%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/SpecSettings.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/atxmedia_tests.dir/__/lib/media/disk/ATXMedia.cpp.o
+[ 29%] Linking CXX executable msxdiskimage_tests
+[ 29%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/media.cpp.o
+[ 29%] Built target msxdiskimage_tests
+[ 29%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/media.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/SpecText.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/adammedia_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/atari/AtariPalette.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/adammedia_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/adammedia_tests.dir/__/lib/media/disk/AdamDDP.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/jv1disk_tests.dir/JV1DiskTests.cpp.o
+[ 29%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/atari/VBXEFormat.cpp.o
+[ 30%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/apple/AppleFormat.cpp.o
+[ 30%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 30%] Building CXX object tests/CMakeFiles/adammedia_tests.dir/__/lib/media/disk/AdamDSK.cpp.o
+[ 30%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/apple/AppleHiresSink.cpp.o
+[ 30%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/apple/AppleLoresPalette.cpp.o
+[ 30%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/msdos/CGAFormat.cpp.o
+[ 30%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 30%] Linking CXX executable altairdsk_tests
+[ 31%] Linking CXX executable xexmedia_tests
+[ 31%] Building CXX object tests/CMakeFiles/blankimage_tests.dir/BlankImageTests.cpp.o
+[ 31%] Built target altairdsk_tests
+[ 32%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/msdos/CGAPalette.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/jv1disk_tests.dir/__/lib/media/media.cpp.o
+[ 32%] Built target xexmedia_tests
+[ 32%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/disk/Apple2MG.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/blankimage_tests.dir/__/lib/media/cbm/BlankImage.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/msdos/CGARows.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/file_size_tests.dir/FileSizeTests.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/jv1disk_tests.dir/__/lib/media/disk/DiskMedia.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/disk/AppleGCRCodec.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/msdos/VGAFormat.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/atari2600_mapper_tests.dir/Atari2600MapperTests.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/blankimage_tests.dir/__/lib/media/cbm/mediaType.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/tms9918/TMS9918Screen.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/atari2600_mapper_tests.dir/__/lib/media/rom/Atari2600Mapper.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/disk/FluxMedia.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/tms9918/TMS9918Palette.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/v9938/V9938Palette.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/jv1disk_tests.dir/__/lib/media/disk/BlockMedia.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/v9938/Screen5Format.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/HD20Media.cpp.o
+[ 32%] Linking CXX executable atrmedia_tests
+[ 32%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/disk/WOZImage.cpp.o
+cc1plus: all warnings being treated as errors
+gmake[2]: *** [tests/CMakeFiles/apple2mg_tests.dir/build.make:76: tests/CMakeFiles/apple2mg_tests.dir/Apple2MGTests.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:1765: tests/CMakeFiles/apple2mg_tests.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 32%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/v9938/Screen8Format.cpp.o
+[ 32%] Built target atrmedia_tests
+[ 32%] Building CXX object tests/CMakeFiles/fluxmedia_tests.dir/__/lib/media/disk/GCRTranslator.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/jv1disk_tests.dir/__/lib/media/disk/JV1Disk.cpp.o
+[ 32%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/DiskCopy42Media.cpp.o
+[ 33%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/zxspectrum/ZXSpectrumScreen.cpp.o
+cc1plus: all warnings being treated as errors
+[ 33%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/AppleGCRCodec.cpp.o
+gmake[2]: *** [tests/CMakeFiles/hd20media_tests.dir/build.make:76: tests/CMakeFiles/hd20media_tests.dir/HD20MediaTests.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:1869: tests/CMakeFiles/hd20media_tests.dir/all] Error 2
+[ 33%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/zxspectrum/ZXSpectrumPalette.cpp.o
+[ 33%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/c64/C64Screen.cpp.o
+[ 33%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/image/c64/C64Palette.cpp.o
+[ 34%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/FluxMedia.cpp.o
+[ 34%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/MOOFMedia.cpp.o
+[ 34%] Building CXX object tests/CMakeFiles/image_lib.dir/__/lib/utils/string_view_utils.cpp.o
+[ 34%] Building CXX object tests/CMakeFiles/disk35media_tests.dir/__/lib/media/disk/Disk35Translator.cpp.o
+[ 34%] Linking CXX static library libimage_lib.a
+[ 34%] Built target image_lib
+[ 34%] Linking CXX executable fluxmedia_tests
+[ 35%] Linking CXX executable atxmedia_tests
+[ 35%] Built target fluxmedia_tests
+[ 35%] Built target atxmedia_tests
+[ 35%] Linking CXX executable blankimage_tests
+[ 35%] Built target blankimage_tests
+[ 35%] Linking CXX executable disk35media_tests
+[ 35%] Built target disk35media_tests
+[ 35%] Linking CXX executable file_size_tests
+[ 35%] Built target file_size_tests
+[ 35%] Linking CXX executable jv1disk_tests
+[ 35%] Linking CXX executable adammedia_tests
+[ 35%] Built target jv1disk_tests
+[ 35%] Built target adammedia_tests
+[ 35%] Linking CXX executable atari2600_mapper_tests
+[ 35%] Built target atari2600_mapper_tests
+gmake: *** [Makefile:146: all] Error 2

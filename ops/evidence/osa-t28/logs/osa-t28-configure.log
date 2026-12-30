@@ -1,0 +1,372 @@
+-- The CXX compiler identification is GNU 11.4.0
+-- The C compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test HAVE_CXX_ATOMICS_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS_WITHOUT_LIB - Success
+-- Performing Test HAVE_CXX_ATOMICS64_WITHOUT_LIB
+-- Performing Test HAVE_CXX_ATOMICS64_WITHOUT_LIB - Success
+-- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+-- Using edm 0.9.0 from: /home/elsa/.local/bin/edm
+[0m[edm]: Parsing dependencies file: /mnt/g/test/work/upstream/EVerest/dependencies.yaml[0m
+[0m[edm]: Dependency "catch2": "v3.16.1" is a tag[0m
+[0m[edm]: Dependency "libcurl": "curl-8_23_0" is a tag[0m
+[0m[edm]: Dependency "pugixml": "v1.16" is a tag[0m
+[0m[edm]: Dependency "json-rpc-cxx": "v0.3.2" is a tag[0m
+[0m[edm]: Dependency "ftxui": "v7.0.3" is a tag[0m
+[0m[edm]: Dependency "grpc-extended-cpp-plugin": "v0.2.0" is a tag[0m
+[0m[edm]: Dependency "mosquitto": "v2.0.23" is a tag[0m
+[0m[edm]: Dependency "ryml": "v0.16.0" is a tag[0m
+[0m[edm]: Dependency "nlohmann_json": "v3.12.0" is a tag[0m
+[0m[edm]: Dependency "sdbus-cpp": "v2.2.1" is a tag[0m
+[0m[edm]: Dependency "libnfc-nci": "2026.10.0" is a tag[0m
+[0m[edm]: Dependency "grpc": "v1.71.0" is a tag[0m
+[0m[edm]: Dependency "eebus-grpc": "v0.2.0" is a tag[0m
+[0m[edm]: Dependency "sigslot": "v1.2.3" is a tag[0m
+[0m[edm]: Dependency "gtest": "v1.18.0" is a tag[0m
+[0m[edm]: Dependency "libwebsockets": "v5.0.0" is a tag[0m
+[0m[edm]: Dependency "pybind11_json": "0.2.15" is a tag[0m
+[0m[edm]: Dependency "nlohmann_json_schema_validator": "2.4.1" is a tag[0m
+[0m[edm]: Dependency "date": "v3.0.5" is a tag[0m
+[0m[edm]: Dependency "libfmt": "12.2.1" is a tag[0m
+[0m[edm]: Dependency "pybind11": "v3.1.0" is a tag[0m
+[0m[edm]: Saving dependencies in: /home/elsa/osa-t28-build/dependencies.cmake[0m
+-- Excluding dependency sigslot based on cmake_condition
+-- Excluding dependency pugixml based on cmake_condition
+-- CPM: Adding package libwebsockets@ (/home/elsa/deps-t28/libwebsockets-5.0.0)
+-- Compiled with LWS_WITH_DIR and LWS_WITH_LEJP_CONF
+-- Found Git: /usr/bin/git (found version "2.34.1") 
+fatal: not a git repository (or any of the parent directories): .git
+Git commit hash: 
+-- Performing Test LWS_HAVE_inline
+-- Performing Test LWS_HAVE_inline - Success
+-- Performing Test LWS_HAVE___inline__
+-- Performing Test LWS_HAVE___inline__ - Success
+-- Performing Test LWS_HAVE___inline
+-- Performing Test LWS_HAVE___inline - Success
+-- Performing Test LWS_HAVE_MALLOC_TRIM
+-- Performing Test LWS_HAVE_MALLOC_TRIM - Success
+-- Performing Test LWS_HAVE_MALLOC_USABLE_SIZE
+-- Performing Test LWS_HAVE_MALLOC_USABLE_SIZE - Success
+-- Looking for fork
+-- Looking for fork - found
+-- Looking for getenv
+-- Looking for getenv - found
+-- Looking for malloc
+-- Looking for malloc - found
+-- Looking for memset
+-- Looking for memset - found
+-- Looking for realloc
+-- Looking for realloc - found
+-- Looking for socket
+-- Looking for socket - found
+-- Looking for strerror
+-- Looking for strerror - found
+-- Looking for vfork
+-- Looking for vfork - found
+-- Looking for execvpe
+-- Looking for execvpe - found
+-- Looking for getifaddrs
+-- Looking for getifaddrs - found
+-- Looking for snprintf
+-- Looking for snprintf - found
+-- Looking for _snprintf
+-- Looking for _snprintf - not found
+-- Looking for _vsnprintf
+-- Looking for _vsnprintf - not found
+-- Looking for getloadavg
+-- Looking for getloadavg - found
+-- Looking for atoll
+-- Looking for atoll - found
+-- Looking for _atoi64
+-- Looking for _atoi64 - not found
+-- Looking for _stat32i64
+-- Looking for _stat32i64 - not found
+-- Looking for clock_gettime
+-- Looking for clock_gettime - found
+-- Looking for localtime_r
+-- Looking for localtime_r - found
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+-- Looking for ctime_r
+-- Looking for ctime_r - found
+-- Looking for getgrgid_r
+-- Looking for getgrgid_r - found
+-- Looking for getgrnam_r
+-- Looking for getgrnam_r - found
+-- Looking for getpwuid_r
+-- Looking for getpwuid_r - found
+-- Looking for getpwnam_r
+-- Looking for getpwnam_r - found
+-- Looking for timegm
+-- Looking for timegm - found
+-- Performing Test LWS_HAVE_IN6ADDR_H
+-- Performing Test LWS_HAVE_IN6ADDR_H - Success
+-- Performing Test LWS_HAVE_MEMORY_H
+-- Performing Test LWS_HAVE_MEMORY_H - Success
+-- Performing Test LWS_HAVE_NETINET_IN_H
+-- Performing Test LWS_HAVE_NETINET_IN_H - Success
+-- Performing Test LWS_HAVE_STDINT_H
+-- Performing Test LWS_HAVE_STDINT_H - Success
+-- Performing Test LWS_HAVE_STDLIB_H
+-- Performing Test LWS_HAVE_STDLIB_H - Success
+-- Performing Test LWS_HAVE_STRINGS_H
+-- Performing Test LWS_HAVE_STRINGS_H - Success
+-- Performing Test LWS_HAVE_STRING_H
+-- Performing Test LWS_HAVE_STRING_H - Success
+-- Performing Test LWS_HAVE_SYS_PRCTL_H
+-- Performing Test LWS_HAVE_SYS_PRCTL_H - Success
+-- Performing Test LWS_HAVE_SYS_SOCKET_H
+-- Performing Test LWS_HAVE_SYS_SOCKET_H - Success
+-- Performing Test LWS_HAVE_SYS_SOCKIO_H
+-- Performing Test LWS_HAVE_SYS_SOCKIO_H - Failed
+-- Performing Test LWS_HAVE_SYS_STAT_H
+-- Performing Test LWS_HAVE_SYS_STAT_H - Success
+-- Performing Test LWS_HAVE_SYS_TYPES_H
+-- Performing Test LWS_HAVE_SYS_TYPES_H - Success
+-- Performing Test LWS_HAVE_UNISTD_H
+-- Performing Test LWS_HAVE_UNISTD_H - Success
+-- Performing Test LWS_HAVE_VFORK_H
+-- Performing Test LWS_HAVE_VFORK_H - Failed
+-- Performing Test LWS_HAVE_MALLOC_H
+-- Performing Test LWS_HAVE_MALLOC_H - Success
+-- Performing Test LWS_HAVE_PTHREAD_H
+-- Performing Test LWS_HAVE_PTHREAD_H - Success
+-- Performing Test LWS_HAVE_INTTYPES_H
+-- Performing Test LWS_HAVE_INTTYPES_H - Success
+-- Performing Test LWS_HAVE_SYS_RESOURCE_H
+-- Performing Test LWS_HAVE_SYS_RESOURCE_H - Success
+-- Performing Test LWS_HAVE_LINUX_IPV6_H
+-- Performing Test LWS_HAVE_LINUX_IPV6_H - Success
+-- Performing Test LWS_HAVE_NET_IF_ETHER_H
+-- Performing Test LWS_HAVE_NET_IF_ETHER_H - Failed
+-- Performing Test LWS_HAVE_NET_ETHERNET_H
+-- Performing Test LWS_HAVE_NET_ETHERNET_H - Success
+-- Performing Test LWS_HAVE_SYSTEMD_H
+-- Performing Test LWS_HAVE_SYSTEMD_H - Failed
+-- Looking for 3 include files stdlib.h, ..., string.h
+-- Looking for 3 include files stdlib.h, ..., string.h - found
+-- Performing Test LWS_HAS_INTPTR_T
+-- Performing Test LWS_HAS_INTPTR_T - Success
+-- Performing Test LWS_HAS_PTHREAD_SETNAME_NP
+-- Performing Test LWS_HAS_PTHREAD_SETNAME_NP - Success
+-- Performing Test LWS_HAS_GETOPT_LONG
+-- Performing Test LWS_HAS_GETOPT_LONG - Success
+-- Performing Test LWS_HAVE_RTA_PREF
+-- Performing Test LWS_HAVE_RTA_PREF - Success
+-- Performing Test LWS_HAVE_SUSECONDS_T
+-- Performing Test LWS_HAVE_SUSECONDS_T - Success
+-- Performing Test LWS_HAVE_VISIBILITY
+-- Performing Test LWS_HAVE_VISIBILITY - Success
+-- Performing Test LWS_GCC_HAS_IGNORED_QUALIFIERS
+-- Performing Test LWS_GCC_HAS_IGNORED_QUALIFIERS - Success
+-- Performing Test LWS_GCC_HAS_TYPE_LIMITS
+-- Performing Test LWS_GCC_HAS_TYPE_LIMITS - Success
+-- Performing Test LWS_GCC_HAS_NO_DEPRECATED_DECLARATIONS
+-- Performing Test LWS_GCC_HAS_NO_DEPRECATED_DECLARATIONS - Success
+-- Looking for eventfd_read
+-- Looking for eventfd_read - found
+-- Performing Test LWS_HAVE_PIPE2
+-- Performing Test LWS_HAVE_PIPE2 - Success
+-- Performing Test LWS_HAVE_TCP_USER_TIMEOUT
+-- Performing Test LWS_HAVE_TCP_USER_TIMEOUT - Success
+Compiling with SSL support
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+OpenSSL include dir: /usr/include
+OpenSSL libraries: /usr/lib/x86_64-linux-gnu/libssl.so;/usr/lib/x86_64-linux-gnu/libcrypto.so
+-- Looking for openssl/ecdh.h
+-- Looking for openssl/ecdh.h - found
+-- Performing Test HAVE_WORKING_ATOMIC_64
+-- Performing Test HAVE_WORKING_ATOMIC_64 - Success
+-- Looking for SSL_CTX_set1_param
+-- Looking for SSL_CTX_set1_param - found
+-- Looking for SSL_set_info_callback
+-- Looking for SSL_set_info_callback - found
+-- Looking for X509_VERIFY_PARAM_set1_host
+-- Looking for X509_VERIFY_PARAM_set1_host - found
+-- Looking for RSA_set0_key
+-- Looking for RSA_set0_key - found
+-- Looking for X509_get_key_usage
+-- Looking for X509_get_key_usage - found
+-- Looking for SSL_CTX_EVP_PKEY_new_raw_private_key
+-- Looking for SSL_CTX_EVP_PKEY_new_raw_private_key - not found
+-- Looking for SSL_CTX_get0_certificate
+-- Looking for SSL_CTX_get0_certificate - found
+-- Looking for SSL_get0_alpn_selected
+-- Looking for SSL_get0_alpn_selected - found
+-- Looking for SSL_set_alpn_protos
+-- Looking for SSL_set_alpn_protos - found
+-- Looking for EVP_aes_128_cfb8
+-- Looking for EVP_aes_128_cfb8 - found
+-- Looking for EVP_aes_128_cfb128
+-- Looking for EVP_aes_128_cfb128 - found
+-- Looking for EVP_aes_192_cfb8
+-- Looking for EVP_aes_192_cfb8 - found
+-- Looking for EVP_aes_192_cfb128
+-- Looking for EVP_aes_192_cfb128 - found
+-- Looking for EVP_aes_256_cfb8
+-- Looking for EVP_aes_256_cfb8 - found
+-- Looking for EVP_aes_256_cfb128
+-- Looking for EVP_aes_256_cfb128 - found
+-- Looking for EVP_aes_128_xts
+-- Looking for EVP_aes_128_xts - found
+-- Looking for EVP_aes_128_ofb
+-- Looking for EVP_aes_128_ofb - found
+-- Looking for EVP_aes_128_ecb
+-- Looking for EVP_aes_128_ecb - found
+-- Looking for EVP_aes_128_ctr
+-- Looking for EVP_aes_128_ctr - found
+-- Looking for RSA_verify_pss_mgf1
+-- Looking for RSA_verify_pss_mgf1 - not found
+-- Looking for HMAC_CTX_new
+-- Looking for HMAC_CTX_new - found
+-- Looking for SSL_CTX_set_ciphersuites
+-- Looking for SSL_CTX_set_ciphersuites - found
+-- Looking for EVP_PKEY_new_raw_private_key
+-- Looking for EVP_PKEY_new_raw_private_key - found
+-- Looking for SSL_SESSION_set_time
+-- Looking for SSL_SESSION_set_time - found
+-- Looking for SSL_SESSION_up_ref
+-- Looking for SSL_SESSION_up_ref - found
+-- Looking for SSL_CTX_set_keylog_callback
+-- Looking for SSL_CTX_set_keylog_callback - found
+-- Looking for EC_KEY_new_by_curve_name
+-- Looking for EC_KEY_new_by_curve_name - found
+-- Performing Test LWS_HAVE_SSL_EXTRA_CHAIN_CERTS
+-- Performing Test LWS_HAVE_SSL_EXTRA_CHAIN_CERTS - Success
+-- Performing Test LWS_HAVE_EVP_MD_CTX_free
+-- Performing Test LWS_HAVE_EVP_MD_CTX_free - Success
+-- Performing Test LWS_HAVE_OPENSSL_STACK
+-- Performing Test LWS_HAVE_OPENSSL_STACK - Success
+-- Performing Test LWS_HAVE_SSL_CTX_SET_ECDH_AUTO
+-- Performing Test LWS_HAVE_SSL_CTX_SET_ECDH_AUTO - Success
+-- Performing Test LWS_HAVE_SSL_set_tlsext_host_name
+-- Performing Test LWS_HAVE_SSL_set_tlsext_host_name - Success
+-- Looking for ECDSA_SIG_set0
+-- Looking for ECDSA_SIG_set0 - found
+-- Looking for BN_bn2binpad
+-- Looking for BN_bn2binpad - found
+-- Looking for EVP_aes_128_wrap
+-- Looking for EVP_aes_128_wrap - found
+-- Looking for EC_POINT_get_affine_coordinates
+-- Looking for EC_POINT_get_affine_coordinates - found
+-- Looking for SSL_CTX_load_verify_file
+-- Looking for SSL_CTX_load_verify_file - found
+-- Looking for SSL_CTX_load_verify_dir
+-- Looking for SSL_CTX_load_verify_dir - found
+-- Performing Test LWS_HAVE_SSL_SET_QUIC_METHOD
+-- Performing Test LWS_HAVE_SSL_SET_QUIC_METHOD - Failed
+-- Looking for TLS_client_method
+-- Looking for TLS_client_method - found
+-- Looking for TLSv1_2_client_method
+-- Looking for TLSv1_2_client_method - found
+Searching for OpenSSL executable and dlls
+OpenSSL executable: /usr/bin/openssl
+ GENCERTS = 0
+-- LWS_BUILTIN_PLUGIN_NAMES: 
+-- CONFIG_SCOPE: 
+LWS_HAVE_SSL_set_tlsext_host_name: 1
+-- LWS_BUILTIN_PLUGIN_NAMES: 
+-- CONFIG_SCOPE: 
+LWS_HAVE_SSL_set_tlsext_host_name: 1
+-- LWS_BUILTIN_PLUGIN_NAMES: 
+-- CONFIG_SCOPE: 
+LWS_HAVE_SSL_set_tlsext_host_name: 1
+-- LWS_BUILTIN_PLUGIN_NAMES: 
+-- CONFIG_SCOPE: 
+LWS_HAVE_SSL_set_tlsext_host_name: 1
+DIR /home/elsa/osa-t28-build/_deps/libwebsockets-build CMP /home/elsa/deps-t28/libwebsockets-5.0.0/cmake
+-- LWS_BUILTIN_PLUGIN_NAMES: 
+-- CONFIG_SCOPE: 
+LWS_HAVE_SSL_set_tlsext_host_name: 1
+-- LWS_BUILTIN_PLUGIN_NAMES: 
+-- CONFIG_SCOPE: 
+LWS_HAVE_SSL_set_tlsext_host_name: 1
+-- Excluding dependency json-rpc-cxx based on cmake_condition
+-- Excluding dependency libcurl based on cmake_condition
+-- Excluding dependency libnfc-nci based on cmake_condition
+-- Excluding dependency ftxui based on cmake_condition
+-- Excluding dependency sdbus-cpp based on cmake_condition
+-- CPM: Adding package gtest@ (/home/elsa/deps-t28/googletest-1.18.0)
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- CPM: Adding package catch2@ (/home/elsa/deps-t28/Catch2-3.16.1)
+-- Performing Test HAVE_FLAG__ffile_prefix_map__home_elsa_deps_t28_Catch2_3_16_1__
+-- Performing Test HAVE_FLAG__ffile_prefix_map__home_elsa_deps_t28_Catch2_3_16_1__ - Success
+-- CPM: Adding package mosquitto@ (/home/elsa/deps-t28/mosquitto-2.0.23)
+-- WITH_DLT = OFF
+-- Could NOT find cJSON (missing: CJSON_INCLUDE_DIR CJSON_LIBRARY) 
+-- Optional dependency cJSON not found. Some features will be disabled.
+-- CPM: Adding package ryml@ (/home/elsa/deps-t28/rapidyaml-0.16.0)
+-- ryml: using C++ standard: C++11
+-- ryml: setting C++ standard: 11
+-- ryml: setting C++ standard required: ON
+-- Excluding dependency grpc based on cmake_condition
+-- Excluding dependency eebus-grpc based on cmake_condition
+-- Excluding dependency grpc-extended-cpp-plugin based on cmake_condition
+-- CPM: Adding package nlohmann_json@ (/home/elsa/deps-t28/json-3.12.0)
+-- Using the multi-header code from /home/elsa/deps-t28/json-3.12.0/include/
+-- CPM: Adding package nlohmann_json_schema_validator@ (/home/elsa/deps-t28/json-schema-validator-2.4.1)
+-- JsonValidator: Configured for Debug
+-- JsonValidator: nlohmann_json_VERSION is not set. Possible value: v3.12.0
+-- CPM: Adding package date@ (/home/elsa/deps-t28/date-3.0.5)
+# date: USE_SYSTEM_TZ_DB ON
+# date: MANUAL_TZ_DB OFF
+# date: USE_TZ_DB_IN_DOT OFF
+# date: BUILD_SHARED_LIBS ON
+# date: ENABLE_DATE_TESTING OFF
+# date: DISABLE_STRING_VIEW OFF
+-- Excluding dependency libfmt based on cmake_condition
+-- Excluding dependency pybind11 based on cmake_condition
+-- Excluding dependency pybind11_json based on cmake_condition
+[0m[edm]: No metadata.yaml provided, downloading...[0m
+[0m[edm]: Using metadata file: /home/elsa/osa-t28-build/everest-metadata.yaml[0m
+-- Found SQLite3: /home/elsa/local-t28/usr/include (found version "3.37.2") 
+-- Found Boost: /home/elsa/local-t28/usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: log_setup log 
+Not building liblog example binaries.
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+Doxygen is needed to generate documentation
+-- Found Boost: /home/elsa/local-t28/usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+-- Using the default logging header
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found suitable version "3.0.2", minimum required is "3")  
+-- Using the default logging header
+-- Looking for net/ethernet.h
+-- Looking for net/ethernet.h - found
+-- Found Boost: /home/elsa/local-t28/usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: program_options thread 
+Parsing migration files in folder: /mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/config/v16/core_migrations/
+Parsing migration files in folder: /mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/config/v16/../common/device_model_migrations/
+Parsing migration files in folder: /mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/config/v2/core_migrations/
+Parsing migration files in folder: /mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/config/v2/../common/device_model_migrations/
+-- Using ocpp standardized component config file path: /mnt/g/test/work/upstream/EVerest/lib/everest/ocpp/config/v2/../common/component_config/standardized
+-- Using the default logging header
+Not building libocpp 1.6 example binaries.
+Add test libocpp_unit_tests
+Add test libocpp_utils_tests
+Add test libocpp_test_authorization
+Add test libocpp_test_availability
+Add test libocpp_test_remote_transaction_control
+Add test libocpp_test_security
+Add test libocpp_test_tariff_and_cost
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+Doxygen is needed to generate documentation
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    EVEREST_EXCLUDE_MODULES
+
+
+-- Build files have been written to: /home/elsa/osa-t28-build

@@ -145,6 +145,28 @@
       "summary": "Fix IRDaikin128::convertMode() mapping Dry to the DAIKIN128 Dry constant with GoogleTest coverage."
     },
     {
+      "id": "2026-12-30-fujinet-firmware-2969",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "FujiNetWIFI/fujinet-firmware",
+      "url": "https://github.com/FujiNetWIFI/fujinet-firmware/pull/2969",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Clamp mbedTLS writes in mg_tls_send so partial records/retry do not drop FTPS upload bytes, with host tests."
+    },
+    {
+      "id": "2026-12-30-freertos-plus-tcp-1446",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "FreeRTOS/FreeRTOS-Plus-TCP",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/pull/1446",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Accept ACK+FIN in eSYN_RECEIVED, transition to ESTABLISHED and process FIN with sequence-gap protection and CMock tests."
+    },
+    {
       "id": "2026-12-30-drawsvg-160",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

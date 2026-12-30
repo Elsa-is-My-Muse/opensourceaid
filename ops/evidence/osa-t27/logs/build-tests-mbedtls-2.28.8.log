@@ -1,0 +1,57 @@
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/ftp/fnFTP.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/ftp/FtpConnection.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/tcpip/fnTcpClient.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/tcpip/fnTcpClientSecure.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/tcpip/fnTcpServer.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/tcpip/fnDNS.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/utils/peoples_url_parser.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/utils/string_utils.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/utils/utils.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/utils/U8Char.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/utils/punycode.cpp.o
+[ 50%] Building C object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/compat/compat_gettimeofday.c.o
+[ 50%] Building C object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/compat/compat_inet.c.o
+[ 50%] Building C object tests/CMakeFiles/ftp_client_under_test.dir/__/components_pc/mongoose/mongoose.c.o
+[ 50%] Building C object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/compat/strlcat.c.o
+[ 50%] Building C object tests/CMakeFiles/ftp_client_under_test.dir/__/lib/compat/strlcpy.c.o
+[ 50%] Linking CXX static library libftp_client_under_test.a
+[ 50%] Built target ftp_client_under_test
+[ 50%] Building CXX object tests/CMakeFiles/ftp_client_tests.dir/FtpClientTests.cpp.o
+[100%] Linking CXX executable ftp_client_tests
+[100%] Built target ftp_client_tests
+Consolidate compiler generated dependencies of target ftp_client_under_test
+[100%] Built target ftp_client_under_test
+[100%] Building CXX object tests/CMakeFiles/ftps_client_tests.dir/FtpsClientTests.cpp.o
+[100%] Linking CXX executable ftps_client_tests
+[100%] Built target ftps_client_tests
+[100%] Built target ftp_client_under_test
+[100%] Building CXX object tests/CMakeFiles/tls_client_tests.dir/TLSClientTests.cpp.o
+[100%] Linking CXX executable tls_client_tests
+[100%] Built target tls_client_tests
+[  0%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/samStub.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/peoples_url_parser.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/string_utils.cpp.o
+[  0%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/utils.cpp.o
+[ 33%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/punycode.cpp.o
+[ 33%] Building CXX object tests/CMakeFiles/url_parser_utils.dir/__/lib/utils/U8Char.cpp.o
+[ 33%] Building C object tests/CMakeFiles/url_parser_utils.dir/__/lib/compat/compat_gettimeofday.c.o
+[ 33%] Building C object tests/CMakeFiles/url_parser_utils.dir/__/lib/compat/strlcat.c.o
+[ 66%] Built target ftp_client_under_test
+[ 66%] Building C object tests/CMakeFiles/url_parser_utils.dir/__/lib/compat/strlcpy.c.o
+[ 66%] Linking CXX static library liburl_parser_utils.a
+[ 66%] Built target url_parser_utils
+[ 66%] Building CXX object tests/CMakeFiles/ftp_stream_tests.dir/FtpStreamTests.cpp.o
+[ 66%] Building CXX object tests/CMakeFiles/ftp_stream_tests.dir/__/lib/FileSystem/fnDirCache.cpp.o
+[ 66%] Building CXX object tests/CMakeFiles/ftp_stream_tests.dir/__/lib/FileSystem/fnFS.cpp.o
+[ 66%] Building CXX object tests/CMakeFiles/ftp_stream_tests.dir/__/lib/FileSystem/fnFsFTP.cpp.o
+[ 66%] Building CXX object tests/CMakeFiles/ftp_stream_tests.dir/__/lib/FileSystem/fnFileMem.cpp.o
+[ 66%] Building CXX object tests/CMakeFiles/ftp_stream_tests.dir/__/lib/FileSystem/fnFile.cpp.o
+[100%] Building CXX object tests/CMakeFiles/ftp_stream_tests.dir/__/lib/FileSystem/fnFileFTP.cpp.o
+[100%] Linking CXX executable ftp_stream_tests
+[100%] Built target ftp_stream_tests
+Building CXX object tests/CMakeFiles/mg_http_completion_probe.dir/MgHttpCompletionProbe.cpp.o
+Building CXX object tests/CMakeFiles/mg_http_completion_probe.dir/__/lib/http/mgHttpClient.cpp.o
+Building C object tests/CMakeFiles/mg_http_completion_probe.dir/__/components_pc/mongoose/mongoose.c.o
+Building C object tests/CMakeFiles/mg_http_completion_probe.dir/__/lib/compat/strlcpy.c.o
+Linking CXX executable mg_http_completion_probe
+Built target mg_http_completion_probe

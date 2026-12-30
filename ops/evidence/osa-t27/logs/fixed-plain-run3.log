@@ -1,0 +1,13 @@
+=== fixed plain run 3 (all 8 ftps cases, mbedTLS 3.6.8) ===
+[doctest] doctest version is "2.4.12"
+[doctest] run with "--help" for options
+===============================================================================
+/mnt/g/test/work/upstream/fujinet-firmware/tests/FtpsClientTests.cpp:347:
+TEST CASE:  TLS starts at once on the implicit port
+
+/mnt/g/test/work/upstream/fujinet-firmware/tests/FtpsClientTests.cpp:352: MESSAGE: port 990 is not available, not tested
+
+===============================================================================
+[doctest] test cases:    8 |    8 passed | 0 failed | 0 skipped
+[doctest] assertions: 3138 | 3138 passed | 0 failed |
+[doctest] Status: SUCCESS!

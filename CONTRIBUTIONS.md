@@ -4,17 +4,17 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **14 upstream projects**: **17 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **16 upstream projects**: **19 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 17 | 1 | 0 | 16 | 0 |
+| 19 | 1 | 0 | 18 | 0 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 17 | 1 | 0 | 16 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 19 | 1 | 0 | 18 | 0 | 0 |
 
 ## Pull request records
 
@@ -33,6 +33,8 @@ As of **2026-12-30**, verified records from **1 contributors** cover **14 upstre
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | crankyoldgit/IRremoteESP8266 | [link](https://github.com/crankyoldgit/IRremoteESP8266/pull/2322) | Open | Fix HITACHI_AC1 setFan() to honor Low/Medium/High in Heat/Fan modes with Hitachi and IRac regression tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | crankyoldgit/IRremoteESP8266 | [link](https://github.com/crankyoldgit/IRremoteESP8266/pull/2321) | Open | Allow turning TCL112AC Quiet off through IRac with transition handling and GZ055BE1 model preservation tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | crankyoldgit/IRremoteESP8266 | [link](https://github.com/crankyoldgit/IRremoteESP8266/pull/2320) | Open | Fix IRDaikin128::convertMode() mapping Dry to the DAIKIN128 Dry constant with GoogleTest coverage. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | FujiNetWIFI/fujinet-firmware | [link](https://github.com/FujiNetWIFI/fujinet-firmware/pull/2969) | Open | Clamp mbedTLS writes in mg_tls_send so partial records/retry do not drop FTPS upload bytes, with host tests. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | FreeRTOS/FreeRTOS-Plus-TCP | [link](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/pull/1446) | Open | Accept ACK+FIN in eSYN_RECEIVED, transition to ESTABLISHED and process FIN with sequence-gap protection and CMock tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | cduck/drawsvg | [link](https://github.com/cduck/drawsvg/pull/160) | Open | Add opt-in transparent GIF output (gif_transparency / gif_alpha_threshold) to save_video with Pillow-backed palette handling and tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | brunnojob/devrescue | [link](https://github.com/brunnojob/devrescue/pull/65) | Open | Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | contiki-ng/contiki-ng | [link](https://github.com/contiki-ng/contiki-ng/pull/3388) | Open | Fix build with SICSLOWPAN_COMPRESSION_IPV6 and FRAG=0 by guarding IPHC branch and frag_size, with compile-base coverage. |

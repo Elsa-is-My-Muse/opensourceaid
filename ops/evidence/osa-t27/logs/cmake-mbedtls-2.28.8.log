@@ -1,0 +1,412 @@
+-- Running CMake to build FujiNet-PC (Linux, macOS, Windows), target ATARI
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+***************** Mbed TLS *****************
+MBEDTLS_VERSION=2.28.8 (3.x is preferred)
+MBEDTLS_INCLUDE_DIR=/home/elsa/osa_t27/mbedtls-228-install/include
+MBEDTLS_STATIC_LIB=/home/elsa/osa_t27/mbedtls-228-install/lib/libmbedtls.a
+MBEDX509_STATIC_LIB=/home/elsa/osa_t27/mbedtls-228-install/lib/libmbedx509.a
+MBEDCRYPTO_STATIC_LIB=/home/elsa/osa_t27/mbedtls-228-install/lib/libmbedcrypto.a
+********************************************
+-- Performing Test FLAG_SUPPORTED_stdc89
+-- Performing Test FLAG_SUPPORTED_stdc89 - Success
+-- Performing Test FLAG_SUPPORTED_pedantic
+-- Performing Test FLAG_SUPPORTED_pedantic - Success
+-- Performing Test FLAG_SUPPORTED_Wall
+-- Performing Test FLAG_SUPPORTED_Wall - Success
+-- Performing Test FLAG_SUPPORTED_Wextra
+-- Performing Test FLAG_SUPPORTED_Wextra - Success
+-- Performing Test FLAG_SUPPORTED_Werror
+-- Performing Test FLAG_SUPPORTED_Werror - Success
+-- Performing Test FLAG_SUPPORTED_Wstrictprototypes
+-- Performing Test FLAG_SUPPORTED_Wstrictprototypes - Success
+-- Performing Test FLAG_SUPPORTED_Wwritestrings
+-- Performing Test FLAG_SUPPORTED_Wwritestrings - Success
+-- Performing Test FLAG_SUPPORTED_Wshadow
+-- Performing Test FLAG_SUPPORTED_Wshadow - Success
+-- Performing Test FLAG_SUPPORTED_Winitself
+-- Performing Test FLAG_SUPPORTED_Winitself - Success
+-- Performing Test FLAG_SUPPORTED_Wcastalign
+-- Performing Test FLAG_SUPPORTED_Wcastalign - Success
+-- Performing Test FLAG_SUPPORTED_Wformat2
+-- Performing Test FLAG_SUPPORTED_Wformat2 - Success
+-- Performing Test FLAG_SUPPORTED_Wmissingprototypes
+-- Performing Test FLAG_SUPPORTED_Wmissingprototypes - Success
+-- Performing Test FLAG_SUPPORTED_Wstrictoverflow2
+-- Performing Test FLAG_SUPPORTED_Wstrictoverflow2 - Success
+-- Performing Test FLAG_SUPPORTED_Wcastqual
+-- Performing Test FLAG_SUPPORTED_Wcastqual - Success
+-- Performing Test FLAG_SUPPORTED_Wundef
+-- Performing Test FLAG_SUPPORTED_Wundef - Success
+-- Performing Test FLAG_SUPPORTED_Wswitchdefault
+-- Performing Test FLAG_SUPPORTED_Wswitchdefault - Success
+-- Performing Test FLAG_SUPPORTED_Wconversion
+-- Performing Test FLAG_SUPPORTED_Wconversion - Success
+-- Performing Test FLAG_SUPPORTED_Wccompat
+-- Performing Test FLAG_SUPPORTED_Wccompat - Success
+-- Performing Test FLAG_SUPPORTED_fstackprotectorstrong
+-- Performing Test FLAG_SUPPORTED_fstackprotectorstrong - Success
+-- Performing Test FLAG_SUPPORTED_Wcomma
+-- Performing Test FLAG_SUPPORTED_Wcomma - Failed
+-- Performing Test FLAG_SUPPORTED_Wdoublepromotion
+-- Performing Test FLAG_SUPPORTED_Wdoublepromotion - Success
+-- Performing Test FLAG_SUPPORTED_Wparentheses
+-- Performing Test FLAG_SUPPORTED_Wparentheses - Success
+-- Performing Test FLAG_SUPPORTED_Wformatoverflow
+-- Performing Test FLAG_SUPPORTED_Wformatoverflow - Success
+-- Performing Test FLAG_SUPPORTED_Wunusedmacros
+-- Performing Test FLAG_SUPPORTED_Wunusedmacros - Success
+-- Performing Test FLAG_SUPPORTED_Wmissingvariabledeclarations
+-- Performing Test FLAG_SUPPORTED_Wmissingvariabledeclarations - Failed
+-- Performing Test FLAG_SUPPORTED_Wusedbutmarkedunused
+-- Performing Test FLAG_SUPPORTED_Wusedbutmarkedunused - Failed
+-- Performing Test FLAG_SUPPORTED_Wswitchenum
+-- Performing Test FLAG_SUPPORTED_Wswitchenum - Success
+-- Performing Test FLAG_SUPPORTED_fvisibilityhidden
+-- Performing Test FLAG_SUPPORTED_fvisibilityhidden - Success
+-- Looking for arpa/inet.h
+-- Looking for arpa/inet.h - found
+-- Looking for dlfcn.h
+-- Looking for dlfcn.h - found
+-- Looking for gssapi/gssapi.h
+-- Looking for gssapi/gssapi.h - not found
+-- Looking for inttypes.h
+-- Looking for inttypes.h - found
+-- Looking for memory.h
+-- Looking for memory.h - found
+-- Looking for netdb.h
+-- Looking for netdb.h - found
+-- Looking for netinet/in.h
+-- Looking for netinet/in.h - found
+-- Looking for netinet/tcp.h
+-- Looking for netinet/tcp.h - found
+-- Looking for net/if.h
+-- Looking for net/if.h - found
+-- Looking for poll.h
+-- Looking for poll.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stdlib.h
+-- Looking for stdlib.h - found
+-- Looking for strings.h
+-- Looking for strings.h - found
+-- Looking for string.h
+-- Looking for string.h - found
+-- Looking for sys/filio.h
+-- Looking for sys/filio.h - not found
+-- Looking for sys/ioctl.h
+-- Looking for sys/ioctl.h - found
+-- Looking for sys/socket.h
+-- Looking for sys/socket.h - found
+-- Looking for sys/sockio.h
+-- Looking for sys/sockio.h - not found
+-- Looking for sys/statvfs.h
+-- Looking for sys/statvfs.h - found
+-- Looking for sys/stat.h
+-- Looking for sys/stat.h - found
+-- Looking for sys/sysmacros.h
+-- Looking for sys/sysmacros.h - found
+-- Looking for sys/time.h
+-- Looking for sys/time.h - found
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for sys/uio.h
+-- Looking for sys/uio.h - found
+-- Looking for sys/vfs.h
+-- Looking for sys/vfs.h - found
+-- Looking for unistd.h
+-- Looking for unistd.h - found
+-- Looking for utime.h
+-- Looking for utime.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Performing Test HAVE_SOCKADDR_LEN
+-- Performing Test HAVE_SOCKADDR_LEN - Failed
+-- Performing Test HAVE_SOCKADDR_STORAGE
+-- Performing Test HAVE_SOCKADDR_STORAGE - Success
+-- Looking for makedev
+-- Looking for makedev - not found
+-- Looking for makedev
+-- Looking for makedev - found
+-- Performing Test C_ACCEPTS_WALL
+-- Performing Test C_ACCEPTS_WALL - Success
+-- Performing Test REQUIRED_FLAGS_WERROR
+-- Performing Test REQUIRED_FLAGS_WERROR - Success
+-- Performing Test WITH_WPEDANTIC_FLAG
+-- Performing Test WITH_WPEDANTIC_FLAG - Success
+-- Performing Test WITH_WALL_FLAG
+-- Performing Test WITH_WALL_FLAG - Success
+-- Performing Test WITH_WSHADOW_FLAG
+-- Performing Test WITH_WSHADOW_FLAG - Success
+-- Performing Test WITH_WMISSING_PROTOTYPES_FLAG
+-- Performing Test WITH_WMISSING_PROTOTYPES_FLAG - Success
+-- Performing Test WITH_WCAST_ALIGN_FLAG
+-- Performing Test WITH_WCAST_ALIGN_FLAG - Success
+-- Performing Test WITH_WERROR_ADDRESS_FLAG
+-- Performing Test WITH_WERROR_ADDRESS_FLAG - Success
+-- Performing Test WITH_WSTRICT_PROTOTYPES_FLAG
+-- Performing Test WITH_WSTRICT_PROTOTYPES_FLAG - Success
+-- Performing Test WITH_WERROR_STRICT_PROTOTYPES_FLAG
+-- Performing Test WITH_WERROR_STRICT_PROTOTYPES_FLAG - Success
+-- Performing Test WITH_WWRITE_STRINGS_FLAG
+-- Performing Test WITH_WWRITE_STRINGS_FLAG - Success
+-- Performing Test WITH_WERROR_WRITE_STRINGS_FLAG
+-- Performing Test WITH_WERROR_WRITE_STRINGS_FLAG - Success
+-- Performing Test WITH_WERROR_IMPLICIT_FUNCTION_DECLARATION_FLAG
+-- Performing Test WITH_WERROR_IMPLICIT_FUNCTION_DECLARATION_FLAG - Success
+-- Performing Test WITH_WPOINTER_ARITH_FLAG
+-- Performing Test WITH_WPOINTER_ARITH_FLAG - Success
+-- Performing Test WITH_WERROR_POINTER_ARITH_FLAG
+-- Performing Test WITH_WERROR_POINTER_ARITH_FLAG - Success
+-- Performing Test WITH_WDECLARATION_AFTER_STATEMENT_FLAG
+-- Performing Test WITH_WDECLARATION_AFTER_STATEMENT_FLAG - Success
+-- Performing Test WITH_WERROR_DECLARATION_AFTER_STATEMENT_FLAG
+-- Performing Test WITH_WERROR_DECLARATION_AFTER_STATEMENT_FLAG - Success
+-- Performing Test WITH_WRETURN_TYPE_FLAG
+-- Performing Test WITH_WRETURN_TYPE_FLAG - Success
+-- Performing Test WITH_WERROR_RETURN_TYPE_FLAG
+-- Performing Test WITH_WERROR_RETURN_TYPE_FLAG - Success
+-- Performing Test WITH_WUNINITIALIZED_FLAG
+-- Performing Test WITH_WUNINITIALIZED_FLAG - Success
+-- Performing Test WITH_WERROR_UNINITIALIZED_FLAG
+-- Performing Test WITH_WERROR_UNINITIALIZED_FLAG - Success
+-- Performing Test WITH_WIMPLICIT_FALLTHROUGH_FLAG
+-- Performing Test WITH_WIMPLICIT_FALLTHROUGH_FLAG - Success
+-- Performing Test WITH_WERROR_STRICT_OVERFLOW_FLAG
+-- Performing Test WITH_WERROR_STRICT_OVERFLOW_FLAG - Success
+-- Performing Test WITH_WSTRICT_OVERFLOW_2_FLAG
+-- Performing Test WITH_WSTRICT_OVERFLOW_2_FLAG - Success
+-- Performing Test WITH_WNO_FORMAT_ZERO_LENGTH_FLAG
+-- Performing Test WITH_WNO_FORMAT_ZERO_LENGTH_FLAG - Success
+-- Performing Test WITH_WMISSING_FIELD_INITIALIZERS_FLAG
+-- Performing Test WITH_WMISSING_FIELD_INITIALIZERS_FLAG - Success
+-- Performing Test WITH_WSIGN_COMPARE_FLAG
+-- Performing Test WITH_WSIGN_COMPARE_FLAG - Success
+-- Performing Test WITH_WOLD_STYLE_DEFINITION_FLAG
+-- Performing Test WITH_WOLD_STYLE_DEFINITION_FLAG - Success
+-- Performing Test WITH_WERROR_OLD_STYLE_DEFINITION_FLAG
+-- Performing Test WITH_WERROR_OLD_STYLE_DEFINITION_FLAG - Success
+-- Performing Test WITH_WIMPLICIT_INT_FLAG
+-- Performing Test WITH_WIMPLICIT_INT_FLAG - Success
+-- Performing Test WITH_WERROR_IMPLICIT_INT_FLAG
+-- Performing Test WITH_WERROR_IMPLICIT_INT_FLAG - Success
+-- Performing Test WITH_WINT_CONVERSION_FLAG
+-- Performing Test WITH_WINT_CONVERSION_FLAG - Success
+-- Performing Test WITH_WERROR_INT_CONVERSION_FLAG
+-- Performing Test WITH_WERROR_INT_CONVERSION_FLAG - Success
+-- Performing Test WITH_WERROR_UNUSED_VARIABLE_FLAG
+-- Performing Test WITH_WERROR_UNUSED_VARIABLE_FLAG - Success
+-- Performing Test REQUIRED_FLAGS_WFORMAT
+-- Performing Test REQUIRED_FLAGS_WFORMAT - Success
+-- Performing Test WITH_WFORMAT_SECURITY_FLAG
+-- Performing Test WITH_WFORMAT_SECURITY_FLAG - Success
+-- Performing Test WITH_WERROR_FORMAT_SECURITY_FLAG
+-- Performing Test WITH_WERROR_FORMAT_SECURITY_FLAG - Success
+-- Performing Test WITH_FNO_COMMON_FLAG
+-- Performing Test WITH_FNO_COMMON_FLAG - Success
+-- Performing Test WITH_STACK_PROTECTOR_STRONG
+-- Performing Test WITH_STACK_PROTECTOR_STRONG - Success
+-- Performing Test WITH_STACK_CLASH_PROTECTION
+-- Performing Test WITH_STACK_CLASH_PROTECTION - Success
+-- Performing Test WITH_WNO_DEPRECATED_DECLARATIONS_FLAG
+-- Performing Test WITH_WNO_DEPRECATED_DECLARATIONS_FLAG - Success
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found suitable version "3.0.2", minimum required is "1.1.1")  
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Checking for module 'heimdal-gssapi'
+--   No package 'heimdal-gssapi' found
+-- Could NOT find GSSAPI (missing: GSSAPI_LIBRARIES GSSAPI_INCLUDE_DIR) 
+-- Could NOT find NaCl (missing: NACL_LIBRARIES NACL_INCLUDE_DIRS) 
+-- Found Python: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+-- Could not find `abimap` in PATH. It can be found in PyPI as `abimap` (try `pip install abimap`)
+-- Could NOT find ABIMap (missing: ABIMAP_EXECUTABLE) (Required is at least version "0.3.1")
+-- Performing Test WITH_VISIBILITY_HIDDEN
+-- Performing Test WITH_VISIBILITY_HIDDEN - Success
+-- Looking for argp_parse
+-- Looking for argp_parse - found
+-- Looking for argp.h
+-- Looking for argp.h - found
+-- Looking for pty.h
+-- Looking for pty.h - found
+-- Looking for utmp.h
+-- Looking for utmp.h - found
+-- Looking for termios.h
+-- Looking for termios.h - found
+-- Looking for util.h
+-- Looking for util.h - not found
+-- Looking for libutil.h
+-- Looking for libutil.h - not found
+-- Looking for sys/utime.h
+-- Looking for sys/utime.h - not found
+-- Looking for sys/param.h
+-- Looking for sys/param.h - found
+-- Looking for byteswap.h
+-- Looking for byteswap.h - found
+-- Looking for glob.h
+-- Looking for glob.h - found
+-- Looking for valgrind/valgrind.h
+-- Looking for valgrind/valgrind.h - not found
+-- Looking for ifaddrs.h
+-- Looking for ifaddrs.h - found
+-- Looking for openssl/des.h
+-- Looking for openssl/des.h - found
+-- Looking for openssl/aes.h
+-- Looking for openssl/aes.h - found
+-- Looking for openssl/ecdh.h
+-- Looking for openssl/ecdh.h - found
+-- Looking for openssl/ec.h
+-- Looking for openssl/ec.h - found
+-- Looking for openssl/ecdsa.h
+-- Looking for openssl/ecdsa.h - found
+-- Looking for EVP_KDF_CTX_new_id
+-- Looking for EVP_KDF_CTX_new_id - not found
+-- Looking for EVP_KDF_CTX_new
+-- Looking for EVP_KDF_CTX_new - found
+-- Looking for FIPS_mode
+-- Looking for FIPS_mode - not found
+-- Looking for RAND_priv_bytes
+-- Looking for RAND_priv_bytes - found
+-- Looking for EVP_chacha20
+-- Looking for EVP_chacha20 - found
+-- Looking for isblank
+-- Looking for isblank - found
+-- Looking for strncpy
+-- Looking for strncpy - found
+-- Looking for strndup
+-- Looking for strndup - found
+-- Looking for strtoull
+-- Looking for strtoull - found
+-- Looking for explicit_bzero
+-- Looking for explicit_bzero - found
+-- Looking for memset_s
+-- Looking for memset_s - not found
+-- Performing Test HAVE_GLOB_GL_FLAGS_MEMBER
+-- Performing Test HAVE_GLOB_GL_FLAGS_MEMBER - Success
+-- Looking for glob
+-- Looking for glob - found
+-- Looking for vsnprintf
+-- Looking for vsnprintf - found
+-- Looking for snprintf
+-- Looking for snprintf - found
+-- Looking for poll
+-- Looking for poll - found
+-- Looking for select
+-- Looking for select - found
+-- Looking for getaddrinfo
+-- Looking for getaddrinfo - found
+-- Looking for ntohll
+-- Looking for ntohll - not found
+-- Looking for htonll
+-- Looking for htonll - not found
+-- Looking for clock_gettime in rt
+-- Looking for clock_gettime in rt - found
+-- Looking for forkpty in util
+-- Looking for forkpty in util - found
+-- Looking for cfmakeraw
+-- Looking for cfmakeraw - found
+-- Looking for __strtoull
+-- Looking for __strtoull - not found
+-- Performing Test HAVE_GCC_THREAD_LOCAL_STORAGE
+-- Performing Test HAVE_GCC_THREAD_LOCAL_STORAGE - Success
+-- Performing Test HAVE_MSC_THREAD_LOCAL_STORAGE
+-- Performing Test HAVE_MSC_THREAD_LOCAL_STORAGE - Failed
+-- Performing Test HAVE_CONSTRUCTOR_ATTRIBUTE
+-- Performing Test HAVE_CONSTRUCTOR_ATTRIBUTE - Success
+-- Performing Test HAVE_DESTRUCTOR_ATTRIBUTE
+-- Performing Test HAVE_DESTRUCTOR_ATTRIBUTE - Success
+-- Performing Test HAVE_FALLTHROUGH_ATTRIBUTE
+-- Performing Test HAVE_FALLTHROUGH_ATTRIBUTE - Success
+-- Performing Test HAVE_WEAK_ATTRIBUTE
+-- Performing Test HAVE_WEAK_ATTRIBUTE - Success
+-- Performing Test HAVE_UNUSED_ATTRIBUTE
+-- Performing Test HAVE_UNUSED_ATTRIBUTE - Success
+-- Performing Test HAVE_GCC_VOLATILE_MEMORY_PROTECTION
+-- Performing Test HAVE_GCC_VOLATILE_MEMORY_PROTECTION - Success
+-- Performing Test HAVE_COMPILER__FUNC__
+-- Performing Test HAVE_COMPILER__FUNC__ - Success
+-- Performing Test HAVE_COMPILER__FUNCTION__
+-- Performing Test HAVE_COMPILER__FUNCTION__ - Success
+-- Performing Test HAVE_LD_VERSION_SCRIPT
+-- Performing Test HAVE_LD_VERSION_SCRIPT - Success
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Threads_FOUND=TRUE
+-- ********************************************
+-- ********** libssh build options : **********
+-- Build type: Release
+-- Coverage: 
+-- zlib support: ON
+-- libgcrypt support: OFF
+-- libmbedTLS support: OFF
+-- libnacl support: OFF
+-- SFTP support: ON
+-- Server support : ON
+-- GSSAPI support : 0
+-- GEX support : ON
+-- Support insecure none cipher and MAC : OFF
+-- Support exec : ON
+-- Pcap debugging support : ON
+-- Build shared library: OFF
+-- Unit testing: OFF
+-- Client code testing: OFF
+-- Blowfish cipher support: 
+-- PKCS #11 URI support: OFF
+-- With PKCS #11 provider support: OFF
+-- Server code testing: OFF
+-- Public API documentation generation
+-- Benchmarks: OFF
+-- Symbol versioning: ON
+-- Allow ABI break: OFF
+-- Release is final: 
+-- Global client config: /etc/ssh/ssh_config
+-- Global bind config: /etc/ssh/libssh_server_config
+-- ********************************************
+-- Looking for dispatch/dispatch.h
+-- Looking for dispatch/dispatch.h - not found
+-- Looking for fuse.h
+-- Looking for fuse.h - not found
+-- Looking for pwd.h
+-- Looking for pwd.h - found
+-- Looking for stdatomic.h
+-- Looking for stdatomic.h - found
+-- Looking for signal.h
+-- Looking for signal.h - found
+-- Looking for sys/utsname.h
+-- Looking for sys/utsname.h - found
+-- Performing Test HAVE_STRUCT_STAT_ST_MTIM_TV_NSEC
+-- Performing Test HAVE_STRUCT_STAT_ST_MTIM_TV_NSEC - Success
+-- Performing Test HAVE_SO_BINDTODEVICE
+-- Performing Test HAVE_SO_BINDTODEVICE - Success
+-- Performing Test HAVE_TALLOC_TEVENT
+-- Performing Test HAVE_TALLOC_TEVENT - Failed
+-- Performing Test NO_LFS_REQUIRED
+-- Performing Test NO_LFS_REQUIRED - Success
+-- Performing Test HAVE_GNUTLS_TRANSPORT_IS_KTLS_ENABLED
+-- Performing Test HAVE_GNUTLS_TRANSPORT_IS_KTLS_ENABLED - Failed
+-- Performing Test HAVE_PTHREAD
+-- Performing Test HAVE_PTHREAD - Success
+-- Looking for pthread_threadid_np
+-- Looking for pthread_threadid_np - not found
+-- Could NOT find GnuTLS (missing: GNUTLS_LIBRARY GNUTLS_INCLUDE_DIR) (Required is at least version "3.4.6")
+-- Found Python3: /home/elsa/osa_t27/tools/bin/python (found version "3.10.12") found components: Interpreter 
+-- Looking for C++ include sys/queue.h
+-- Looking for C++ include sys/queue.h - found
+-- unar or SIT_SAMPLES_DIR not found - skipping stuffit_sample_tests
+-- unar, make, NDIF2RAW_DIR or Now_Software.sit not found - skipping ndif_sample_tests
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/elsa/osa_t27/build228

@@ -1,0 +1,52 @@
+-- Running CMake to build FujiNet-PC (Linux, macOS, Windows), target ATARI
+***************** Mbed TLS *****************
+MBEDTLS_VERSION=3.6.8
+MBEDTLS_INCLUDE_DIR=/home/elsa/osa_t27/mbedtls-install/include
+MBEDTLS_STATIC_LIB=/home/elsa/osa_t27/mbedtls-install/lib/libmbedtls.a
+MBEDX509_STATIC_LIB=/home/elsa/osa_t27/mbedtls-install/lib/libmbedx509.a
+MBEDCRYPTO_STATIC_LIB=/home/elsa/osa_t27/mbedtls-install/lib/libmbedcrypto.a
+********************************************
+-- Checking for module 'heimdal-gssapi'
+--   No package 'heimdal-gssapi' found
+-- Could NOT find GSSAPI (missing: GSSAPI_LIBRARIES GSSAPI_INCLUDE_DIR) 
+-- Could NOT find NaCl (missing: NACL_LIBRARIES NACL_INCLUDE_DIRS) 
+-- Could not find `abimap` in PATH. It can be found in PyPI as `abimap` (try `pip install abimap`)
+-- Could NOT find ABIMap (missing: ABIMAP_EXECUTABLE) (Required is at least version "0.3.1")
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Threads_FOUND=TRUE
+-- ********************************************
+-- ********** libssh build options : **********
+-- Build type: Release
+-- Coverage: 
+-- zlib support: ON
+-- libgcrypt support: OFF
+-- libmbedTLS support: OFF
+-- libnacl support: OFF
+-- SFTP support: ON
+-- Server support : ON
+-- GSSAPI support : 0
+-- GEX support : ON
+-- Support insecure none cipher and MAC : OFF
+-- Support exec : ON
+-- Pcap debugging support : ON
+-- Build shared library: OFF
+-- Unit testing: OFF
+-- Client code testing: OFF
+-- Blowfish cipher support: 
+-- PKCS #11 URI support: OFF
+-- With PKCS #11 provider support: OFF
+-- Server code testing: OFF
+-- Public API documentation generation
+-- Benchmarks: OFF
+-- Symbol versioning: ON
+-- Allow ABI break: OFF
+-- Release is final: 
+-- Global client config: /etc/ssh/ssh_config
+-- Global bind config: /etc/ssh/libssh_server_config
+-- ********************************************
+-- Could NOT find GnuTLS (missing: GNUTLS_LIBRARY GNUTLS_INCLUDE_DIR) (Required is at least version "3.4.6")
+-- unar or SIT_SAMPLES_DIR not found - skipping stuffit_sample_tests
+-- unar, make, NDIF2RAW_DIR or Now_Software.sit not found - skipping ndif_sample_tests
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/elsa/osa_t27/repo/build

@@ -1,0 +1,206 @@
+Consolidate compiler generated dependencies of target tjpgd_fn
+Consolidate compiler generated dependencies of target cjson
+Consolidate compiler generated dependencies of target nfs_rquota
+Consolidate compiler generated dependencies of target nfs_nfs4
+Consolidate compiler generated dependencies of target nfs_nsm
+Consolidate compiler generated dependencies of target nfs_nfs
+Consolidate compiler generated dependencies of target nfs_portmap
+Consolidate compiler generated dependencies of target nfs_mount
+Consolidate compiler generated dependencies of target miniz_fn
+Consolidate compiler generated dependencies of target nfs_nlm
+Consolidate compiler generated dependencies of target gumbo_fn
+[  0%] Built target tjpgd_fn
+[  0%] Built target nfs_nsm
+[  2%] Built target cjson
+[  5%] Built target nfs_nfs
+[  5%] Built target nfs_rquota
+[  5%] Create build_version.h file
+[  5%] Built target nfs_nfs4
+[  5%] Built target nfs_portmap
+[  5%] Built target nfs_mount
+[  7%] Built target miniz_fn
+[ 10%] Built target gumbo_fn
+[ 10%] Built target nfs_nlm
+Consolidate compiler generated dependencies of target cjson_utils
+Consolidate compiler generated dependencies of target ssh
+Consolidate compiler generated dependencies of target nfs
+[ 10%] Built target cjson_utils
+Consolidate compiler generated dependencies of target smb2
+[ 13%] Built target nfs
+[ 26%] Built target ssh
+[ 34%] Built target smb2
+Reading /home/elsa/osa_t27/repo/include/version.h
+FujiNet release version: v1.6.2-dev
+FujiNet build git version: v1.6-cd848641e
+FujiNet build git date: 2026-12-30 20:06:31
+Writing /home/elsa/osa_t27/repo/build/include/build_version.h
+[ 34%] Built target build_version
+Consolidate compiler generated dependencies of target fujinet
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/webdav/WebDAV.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/src/main.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/webdav/IndexParser.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/httpServiceParser.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/hardware/fnSystem.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/appKeyManager.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/mgHttpService.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/task/fnTask.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/fnSession.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/httpServiceApi.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/httpServiceBrowse.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/httpServiceConfigurator.cpp.o
+[ 36%] Building CXX object CMakeFiles/fujinet.dir/lib/http/fileManager.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/task/fnTaskManager.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/task/BackgroundJob.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/http/mgHttpClient.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_1020.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_1025.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_1027.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_1029.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_820.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_822.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_825.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_xdm121.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/atari_xmm801.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/epson_80.cpp.o
+[ 39%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/file_printer.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/html_printer.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/okimate_10.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/pdf_printer.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/png_printer.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/printer_emulator.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/printer-emulator/svg_plotter.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/NetworkProtocolFactory.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/Protocol.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/CLIPBOARD.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/CPM.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/GDRIVE.cpp.o
+[ 42%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/ONEDRIVE.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/Mailbox.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/mail_draft.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/GMAIL.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/Calendar.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/calendar_draft.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/GCAL.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/ICAL.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/IMAPS.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/Test.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/TCP.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/TLS.cpp.o
+[ 44%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/UDP.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/Telnet.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/FS.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/FTP.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/TNFS.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/HTTP.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/WS.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/WSS.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/mgWebSocketClient.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/SMB.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/S3.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/SSH.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/NFS.cpp.o
+[ 47%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/SFTP.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/SSHKeygen.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/SSHCopyId.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/network-protocol/SD.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/fuji/fujiHost.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/fuji/FujiMediaConfig.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/bus/bus.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/bus/DaisyChain.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/bus/FujiBusPacket.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/device/fujiDevice/fujiDevice.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/device/Cartridge/Cartridge.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/device/fujiDevice/Base64Mixin.cpp.o
+[ 50%] Building CXX object CMakeFiles/fujinet.dir/lib/device/fujiDevice/HashMixin.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/fujiDevice/QRMixin.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/fujiDevice/AppKeyMixin.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/NDevice/NDevice.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/NDevice/JSONParser.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/NDevice/NParser.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/NDevice/ImageParser.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/NDevice/HTMLParser.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/NDevice/XMLParser.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/device/NDevice/NResponseBuffer.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/modem-sniffer/modem-sniffer.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/media/media.cpp.o
+[ 52%] Building CXX object CMakeFiles/fujinet.dir/lib/media/IMDImage.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/ROMMedia.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/LegacyROMMedia.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/DiskMedia.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/BlockMedia.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/RawDisk.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/MSXDiskImage.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/IMDDisk.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/AltairDSK.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/JV1Disk.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/CoCoDSK.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/CoCoDMK.cpp.o
+[ 55%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/DragonVDK.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/CoCoCAS.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/AdamDDP.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/AdamDSK.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/LynxImage.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/Apple2MG.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/ATRMedia.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/XEXMedia.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/ATXMedia.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/HD20Media.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/DiskCopy42Media.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/MacDriveMedia.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/AppleGCRCodec.cpp.o
+[ 57%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/casReader.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/casIndex.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/disk/decbLayout.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/Atari2600Mapper.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/Atari2600ROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/Atari5200ROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/Atari7800ROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/ChannelFROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/CoCoCartROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/ColecoROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/IntellicartROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/IntellivisionROM.cpp.o
+[ 60%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/MSXROM.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/MSXROMDatabase.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/MSXROMDatabaseFile.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/PMD85ROM.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/NESROM.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/SegaMasterROM.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/StudioIIROM.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/media/rom/ZXSpectrumROM.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/encoding/base64.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/encoding/hash.cpp.o
+[ 63%] Building C object CMakeFiles/fujinet.dir/lib/qrcode/qrcode.c.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/qrcode/qrmanager.cpp.o
+[ 63%] Building CXX object CMakeFiles/fujinet.dir/lib/encrypt/crypt.cpp.o
+[ 65%] Building C object CMakeFiles/fujinet.dir/lib/compat/compat_inet.c.o
+[ 65%] Building C object CMakeFiles/fujinet.dir/lib/compat/compat_gettimeofday.c.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/bus/sio/FujiSIOPacket.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/bus/sio/sio.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/bus/sio/NetSIO.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/media/atari/diskType.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/media/atari/diskTypeAtr.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/media/atari/diskTypeAtx.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/media/atari/diskTypeXex.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/disk.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/printer.cpp.o
+[ 65%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/cassetteTrail.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/printerlist.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/cassette.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/sioFuji.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/sioNetwork.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/netstream.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/voice.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/sioClock.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/siocpm.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/pclink.cpp.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/device/sio/modem.cpp.o
+[ 68%] Building C object CMakeFiles/fujinet.dir/lib/sam/reciter.c.o
+[ 68%] Building C object CMakeFiles/fujinet.dir/lib/sam/render.c.o
+[ 68%] Building CXX object CMakeFiles/fujinet.dir/lib/sam/samlib.cpp.o
+[ 71%] Building C object CMakeFiles/fujinet.dir/lib/sam/samdebug.c.o
+[ 68%] Building C object CMakeFiles/fujinet.dir/lib/sam/sam.c.o
+[ 71%] Building C object CMakeFiles/fujinet.dir/lib/compat/strlcat.c.o
+[ 71%] Building C object CMakeFiles/fujinet.dir/lib/compat/strlcpy.c.o
+[ 71%] Linking CXX executable fujinet
+[100%] Built target fujinet
