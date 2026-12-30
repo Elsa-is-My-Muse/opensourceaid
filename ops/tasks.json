@@ -1371,6 +1371,60 @@
       ],
       "created": "2026-12-30T16:47:19Z",
       "updated": "2026-12-30T18:29:39Z"
+    },
+    {
+      "id": "osa-t24",
+      "title": "WAMR: quiet signalling NaN in interpreter f32/f64 ceil/floor/trunc/nearest (#5358)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "in_progress",
+      "priority": 1,
+      "repo": "wasm-micro-runtime/wasm-micro-runtime",
+      "issue": 5358,
+      "dedupe_key": "wasm-micro-runtime/wasm-micro-runtime#5358",
+      "deps": [],
+      "owner": "developer-1",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T20:38:19Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T18:38:19Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T18:38:19Z",
+      "updated": "2026-12-30T18:38:19Z"
+    },
+    {
+      "id": "osa-t25",
+      "title": "FreeRTOS-Plus-TCP: accept ACK+FIN in eSYN_RECEIVED instead of resetting (#1440)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "in_progress",
+      "priority": 1,
+      "repo": "FreeRTOS/FreeRTOS-Plus-TCP",
+      "issue": 1440,
+      "dedupe_key": "FreeRTOS/FreeRTOS-Plus-TCP#1440",
+      "deps": [],
+      "owner": "developer-2",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T20:38:19Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T18:38:19Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T18:38:19Z",
+      "updated": "2026-12-30T18:38:19Z"
     }
   ]
 }
