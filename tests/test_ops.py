@@ -87,7 +87,7 @@ class ValidateOpsTests(OpsTestCase):
 
     def test_validate_enforces_concurrency_cap(self):
         team = json.loads((Path(__file__).resolve().parent.parent / "ops" / "team.json").read_text(encoding="utf-8"))
-        cap = int(team["runtime"]["max_concurrent_bots"])
+        cap = int(team["concurrency_rules"]["max_active_tasks"])
         tasks = [
             {"id": f"osa-{i}", "title": "t", "kind": "development", "role": "developer-1",
              "status": "in_progress"}

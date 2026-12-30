@@ -8,13 +8,13 @@
     "default_model": "deepseek-flash[1m]",
     "review_agent": "codex",
     "review_model": "gpt-6.3-astra",
-    "max_concurrent_bots": 16,
+    "max_concurrent_bots": 4,
     "max_auto_retries": 3,
     "approval_gate": "owner",
     "upstream_actions_require_owner_approval": true
   },
   "concurrency_rules": {
-    "max_active_tasks": 16,
+    "max_active_tasks": 10,
     "one_owner_per_task": true,
     "one_task_one_branch": "osa/<task-id>",
     "dedupe_key": "lowercase(repo)#<issue-or-pr-number>",

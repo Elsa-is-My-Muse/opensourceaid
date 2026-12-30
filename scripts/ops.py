@@ -79,10 +79,10 @@ def load_team() -> dict:
 
 
 def concurrency_cap() -> int:
-    """Active-task cap, configured by runtime.max_concurrent_bots in ops/team.json."""
+    """Active-task cap from ops/team.json (concurrency_rules.max_active_tasks)."""
     try:
         team = load_json(TEAM_REL)
-        return int(team.get("runtime", {}).get("max_concurrent_bots", 10))
+        return int(team.get("concurrency_rules", {}).get("max_active_tasks", 10))
     except (OSError, ValueError, TypeError):
         return 10
 
