@@ -2,6 +2,9 @@
 window.I18N = {
   en: {
     langName: "English",
+    navRequests: "Open requests",
+    navHall: "Hall of Fame",
+    navLedger: "Ledger",
     brandTag: "Open source mutual aid",
     heroTitle: "Lend a hand — or a GPU — to open source projects that need it.",
     heroLead: "OpenSourceAid connects projects that are stuck with people who have an hour, a skill, or an idle machine. Every contribution is verified against a public link and recorded in the open.",
@@ -79,6 +82,9 @@ window.I18N = {
 
   "zh-CN": {
     langName: "简体中文",
+    navRequests: "开放中的求助",
+    navHall: "贡献者荣誉榜",
+    navLedger: "贡献总账",
     brandTag: "开源互助",
     heroTitle: "把时间、经验或少量空闲算力，送到真正卡住的开源项目手上。",
     heroLead: "OpenSourceAid 为世界各地的开源项目与帮手牵线：有人抽得出半小时、有一门专长，或有一台长期闲置的机器。每次付出都会凭公开链接查证，并摊开记账。",
@@ -156,6 +162,9 @@ window.I18N = {
 
   ja: {
     langName: "日本語",
+    navRequests: "募集中の依頼",
+    navHall: "殿堂",
+    navLedger: "貢献台帳",
     brandTag: "オープンソース相互扶助",
     heroTitle: "行き詰まったオープンソースに、ひと手間——あるいは余った GPU を。",
     heroLead: "OpenSourceAid は、行き詰まったプロジェクトと、1 時間の余裕・スキル・遊んでいるマシンを持つ人をつなぎます。すべての貢献は公開リンクで確認され、オープンに記録されます。",
@@ -233,6 +242,9 @@ window.I18N = {
 
   ko: {
     langName: "한국어",
+    navRequests: "열린 요청",
+    navHall: "명예의 전당",
+    navLedger: "기여 장부",
     brandTag: "오픈소스 상호 지원",
     heroTitle: "막힌 오픈소스 프로젝트에 손을 보태세요 — 시간, 경험, 혹은 남는 GPU 한 대라도.",
     heroLead: "OpenSourceAid는 막혀 있는 프로젝트와, 한 시간의 여유·기술·놀고 있는 장비를 가진 사람을 연결합니다. 모든 기여는 공개 링크로 검증되어 공개적으로 기록됩니다.",
@@ -310,6 +322,9 @@ window.I18N = {
 
   es: {
     langName: "Español",
+    navRequests: "Peticiones abiertas",
+    navHall: "Salón de la Fama",
+    navLedger: "Registro",
     brandTag: "Ayuda mutua en código abierto",
     heroTitle: "Echa una mano — o una GPU — a proyectos de código abierto que lo necesitan.",
     heroLead: "OpenSourceAid conecta proyectos atascados con personas que tienen una hora, una habilidad o una máquina ociosa. Cada contribución se verifica con un enlace público y se registra en abierto.",
@@ -387,6 +402,9 @@ window.I18N = {
 
   de: {
     langName: "Deutsch",
+    navRequests: "Offene Anfragen",
+    navHall: "Ruhmeshalle",
+    navLedger: "Beitragsregister",
     brandTag: "Open-Source-Hilfe auf Gegenseitigkeit",
     heroTitle: "Hilf einem Open-Source-Projekt, das feststeckt — mit Zeit, Erfahrung oder einer GPU.",
     heroLead: "OpenSourceAid verbindet festgefahrene Projekte mit Menschen, die eine Stunde, ein Können oder eine ungenutzte Maschine haben. Jede Leistung wird anhand eines öffentlichen Links geprüft und offen dokumentiert.",
@@ -464,6 +482,9 @@ window.I18N = {
 
   fr: {
     langName: "Français",
+    navRequests: "Demandes ouvertes",
+    navHall: "Panthéon",
+    navLedger: "Registre",
     brandTag: "Entraide open source",
     heroTitle: "Donnez un coup de main — ou un GPU — aux projets open source qui en ont besoin.",
     heroLead: "OpenSourceAid relie les projets bloqués aux personnes qui ont une heure, une compétence ou une machine inutilisée. Chaque contribution est vérifiée via un lien public et consignée ouvertement.",
@@ -541,6 +562,9 @@ window.I18N = {
 
   "pt-BR": {
     langName: "Português (BR)",
+    navRequests: "Pedidos abertos",
+    navHall: "Hall da Fama",
+    navLedger: "Registro",
     brandTag: "Ajuda mútua em código aberto",
     heroTitle: "Dê uma mão — ou uma GPU — a projetos de código aberto que precisam.",
     heroLead: "O OpenSourceAid conecta projetos travados a pessoas com uma hora livre, uma habilidade ou uma máquina parada. Cada contribuição é verificada por um link público e registrada abertamente.",
@@ -618,6 +642,9 @@ window.I18N = {
 
   ru: {
     langName: "Русский",
+    navRequests: "Открытые запросы",
+    navHall: "Зал славы",
+    navLedger: "Реестр вкладов",
     brandTag: "Взаимопомощь в open source",
     heroTitle: "Помогите открытому проекту, который застрял — временем, опытом или свободной GPU.",
     heroLead: "OpenSourceAid соединяет застрявшие проекты с людьми, у которых есть час времени, навык или простаивающая машина. Каждый вклад проверяется по публичной ссылке и открыто фиксируется.",

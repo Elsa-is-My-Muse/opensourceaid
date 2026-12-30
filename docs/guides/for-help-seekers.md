@@ -10,7 +10,7 @@ A good request gets answered faster. You do not need to be a maintainer or a nat
 
 ## Fill in the form
 
-Use the [project help form](../../../issues/new?template=project-help.yml). Aim for:
+Use the [project help form](../../../../issues/new?template=project-help.yml). Aim for:
 
 - **Project link** — repository URL, or a gist with a minimal reproduction.
 - **The blocker** — the exact error, failing test, missing doc, or decision you can't get past. Paste the command you ran.
@@ -36,5 +36,5 @@ Use the [project help form](../../../issues/new?template=project-help.yml). Aim 
 That happens. Try:
 
 1. Adding a smaller reproduction or a more specific question.
-2. Asking in the [community thread](../../../issues/new?template=community.yml) for advice on scoping.
+2. Asking in the [community thread](../../../../issues/new?template=community.yml) for advice on scoping.
 3. Coming back later with a new comment that adds information — edits do not bump an issue, comments do.

@@ -79,7 +79,7 @@ If a request needs compute, spell out **the job to run, a rough resource estimat
 
 *Auto-generated from `data/*.json` — as of **2026-12-30**. Do not edit by hand; run `python scripts/build.py`.*
 
-[Full contribution ledger](CONTRIBUTIONS.md) · [Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](docs/index.html)
+[Full contribution ledger](CONTRIBUTIONS.md) · [Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](https://elsa-is-my-muse.github.io/opensourceaid/)
 <!-- STATS:END -->
 
 The [contribution ledger](CONTRIBUTIONS.md), [Hall of Fame](HALL_OF_FAME.md), and [live dashboard](docs/index.html) are generated from [`data/contributions.json`](data/contributions.json) and [`data/volunteers.json`](data/volunteers.json). Nothing is counted from a claim alone: every record links to a public upstream PR, issue, or commit.

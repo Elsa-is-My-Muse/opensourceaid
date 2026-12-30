@@ -12,6 +12,7 @@
   var TEXT_MAP = {
     brandTag: "brandTag", brandTag2: "brandTag", heroTitle: "heroTitle", heroLead: "heroLead",
     ctaAsk: "ctaAsk", ctaHelp: "ctaHelp", ctaRegister: "ctaRegister", ctaGuide: "ctaGuide",
+    navRequests: "navRequests", navHall: "navHall", navLedger: "navLedger",
     lblContributors: "statContributors", lblProjects: "statProjects", lblPRs: "statPRs", lblAccepted: "statAccepted",
     howTitle: "howTitle", howSub: "howSub", seekTitle: "seekTitle", seek1: "seek1", seek2: "seek2", seek3: "seek3",
     helpTitle: "helpTitle", help1: "help1", help2: "help2", help3: "help3",

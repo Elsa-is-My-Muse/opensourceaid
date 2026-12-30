@@ -6,8 +6,8 @@
 
 ## 找点事情做
 
-- 浏览带有 **`help wanted`** 标签的 issue：打开 [help wanted 列表](../../../../issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)。
-- 按自己拿得出手的能力筛选：`needs-compute`、`docs`、`testing`、`translation`、`code-review`——或者直接看标题。
+- 浏览带有 **`help wanted`** 标签的 issue：打开 [help wanted 列表](../../../../../issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)。
+- 按自己拿得出手的能力筛选：`needs-compute`、`translation`、`contribution`——或者直接看标题。
 - 你也可以帮助任何你正在使用的公开项目；登记时附上对应的 PR 或 issue 链接即可。
 
 ## 认领你负责的部分
@@ -36,10 +36,10 @@
 
 ## 帮助之后
 
-用[贡献登记页面](../../../../issues/new?template=contribution.yml)登记结果——一个 issue 可以列出整批链接。请附上上游链接、状态（合并成功 / 维护者认可 / 仍在处理 / 关闭且未采纳）以及一句话总结。
+用[贡献登记页面](../../../../../issues/new?template=contribution.yml)登记结果——一个 issue 可以列出整批链接。请附上上游链接、状态（合并成功 / 维护者认可 / 仍在处理 / 关闭且未采纳）以及一句话总结。
 
 公开地址查证无误后，你的名字会出现在[名人堂](../../../HALL_OF_FAME.md) 和[数据面板](../../../docs/index.html)上。
 
 ## 报名加入，方便大家找到你
 
-填写[志愿者表单](../../../../issues/new?template=join-volunteer.yml)，或提交 PR 将自己加入 [`data/volunteers.json`](../../../data/volunteers.json)。请列出技能、兴趣、时区，以及你喜欢提供哪类帮助。
+填写[志愿者表单](../../../../../issues/new?template=join-volunteer.yml)，或提交 PR 将自己加入 [`data/volunteers.json`](../../../data/volunteers.json)。请列出技能、兴趣、时区，以及你喜欢提供哪类帮助。

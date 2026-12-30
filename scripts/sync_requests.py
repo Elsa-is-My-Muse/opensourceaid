@@ -22,7 +22,8 @@ MAX_EXCERPT = 180
 def clean_md(text: str) -> str:
     text = re.sub(r"<!--.*?-->", " ", text or "", flags=re.S)
     text = re.sub(r"```.*?```", " ", text, flags=re.S)
-    text = re.sub(r"[#>*_`\[\]()!-]", " ", text)
+    text = re.sub(r"^\s*(?:[-*+]|\d+\.)\s+", " ", text, flags=re.M)
+    text = re.sub(r"[#>*_`\[\]()!]", " ", text)
     return " ".join(text.split())
 
 

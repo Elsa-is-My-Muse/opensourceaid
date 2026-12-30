@@ -25,7 +25,7 @@ jobs:
             - For project help requests, a maintainer will usually reply within a few days. Keep in mind this is volunteer-run: nobody is on a clock, and no delivery is guaranteed.
             - Write in any language you are comfortable with.
 
-            Guides: [asking for help](docs/guides/for-help-seekers.md) · [lending a hand](docs/guides/for-volunteers.md) · [rules](docs/guides/contribution-rules.md)
+            Guides: [asking for help](https://github.com/Elsa-is-My-Muse/opensourceaid/blob/main/docs/guides/for-help-seekers.md) · [lending a hand](https://github.com/Elsa-is-My-Muse/opensourceaid/blob/main/docs/guides/for-volunteers.md) · [rules](https://github.com/Elsa-is-My-Muse/opensourceaid/blob/main/docs/guides/contribution-rules.md)
           pr-message: |
             Welcome, and thank you for your first pull request here!
 

@@ -22,6 +22,9 @@ jobs:
       - name: Validate data files
         run: python scripts/validate.py
 
+      - name: Check relative Markdown links
+        run: python scripts/check_links.py
+
       - name: Check generated files are up to date
         run: python scripts/build.py --check
 

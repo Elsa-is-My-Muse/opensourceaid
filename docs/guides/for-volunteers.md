@@ -4,8 +4,8 @@ You do not need to be an expert. A precise repro, a patient walkthrough, or a th
 
 ## Find something to do
 
-- Browse issues labeled **`help wanted`**: open the [help wanted list](../../../issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
-- Filter by what you can offer: `needs-compute`, `docs`, `testing`, `translation`, `code-review` — or just read titles.
+- Browse issues labeled **`help wanted`**: open the [help wanted list](../../../../issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
+- Filter by what you can offer: `needs-compute`, `translation`, `contribution` — or just read titles.
 - You can also help on any public project you already use; just link its PR or issue when you register.
 
 ## Claim your slice
@@ -34,10 +34,10 @@ If you later cannot continue, say so early. An honest handoff is much better tha
 
 ## After you help
 
-Register the result with the [contribution form](../../../issues/new?template=contribution.yml) — one issue can list a whole batch of links. Include the upstream link, the status (merged / accepted manually / open / closed), and a one-line summary.
+Register the result with the [contribution form](../../../../issues/new?template=contribution.yml) — one issue can list a whole batch of links. Include the upstream link, the status (merged / accepted manually / open / closed), and a one-line summary.
 
 Once verified against the public link, your name appears on the [Hall of Fame](../../HALL_OF_FAME.md) and the [dashboard](../../docs/index.html).
 
 ## Sign up so people can find you
 
-Fill in the [volunteer form](../../../issues/new?template=join-volunteer.yml) or open a PR adding yourself to [`data/volunteers.json`](../../data/volunteers.json). List skills, interests, timezone, and what kind of help you enjoy.
+Fill in the [volunteer form](../../../../issues/new?template=join-volunteer.yml) or open a PR adding yourself to [`data/volunteers.json`](../../data/volunteers.json). List skills, interests, timezone, and what kind of help you enjoy.

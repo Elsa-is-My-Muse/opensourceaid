@@ -45,7 +45,7 @@ For every other kind: `delivered`.
 
 ## How records enter the data
 
-1. A contribution is registered through the [contribution form](../../../issues/new?template=contribution.yml), either by the helper or by the requester.
+1. A contribution is registered through the [contribution form](../../../../issues/new?template=contribution.yml), either by the helper or by the requester.
 2. A maintainer opens the public link and confirms the status and scope.
 3. The record is added to `data/contributions.json` (via PR or by a maintainer using `scripts/add_contribution.py`).
 4. `python scripts/build.py` regenerates `README.md` stats, `CONTRIBUTIONS.md`, `HALL_OF_FAME.md`, `docs/data.json`, and the badge JSON. CI fails if generated files are stale.

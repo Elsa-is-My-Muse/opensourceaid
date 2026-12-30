@@ -1,6 +1,6 @@
 # OpenSourceAid — Contribution Ledger
 
-[Submit a project request](../../issues/new?template=project-help.yml) · [Register a contribution](../../issues/new?template=contribution.yml) · [Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](docs/index.html)
+[Submit a project request](../../issues/new?template=project-help.yml) · [Register a contribution](../../issues/new?template=contribution.yml) · [Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](https://elsa-is-my-muse.github.io/opensourceaid/)
 
 ## Verified results
 

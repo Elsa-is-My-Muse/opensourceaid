@@ -47,7 +47,7 @@ OpenSourceAid 的存在是为了让帮助**可见、可信**。这些规则确�
 
 ## 记录如何进入数据
 
-1. 由帮助者或求助者经由[贡献登记页面](../../../../issues/new?template=contribution.yml)登记贡献。
+1. 由帮助者或求助者经由[贡献登记页面](../../../../../issues/new?template=contribution.yml)登记贡献。
 2. 维护者打开公开链接，确认状态和范围。
 3. 将记录添加到 `data/contributions.json`（通过 PR，或由维护者使用 `scripts/add_contribution.py` 添加）。
 4. 运行 `python scripts/build.py` 重新生成 `README.md` 中的统计、`CONTRIBUTIONS.md`、`HALL_OF_FAME.md`、`docs/data.json` 以及徽章 JSON。一旦生成结果落后于数据，CI 会拦下。

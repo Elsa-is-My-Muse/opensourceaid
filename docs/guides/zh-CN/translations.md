@@ -30,7 +30,7 @@ OpenSourceAid 希望在任何地方都能方便使用。翻译是一等贡献，
    - 语言切换行使用各语言的本名
 4. 在翻译后的 README 中，保留品牌名“OpenSourceAid”，并让等级名称易于理解；在括号中保留英文等级名也可以。
 5. 提交 PR。如果可能，会有母语或流利的审阅者给出意见；译文读起来自然时维护者会合并。
-6. 通过[贡献登记页面](../../../../issues/new?template=contribution.yml)登记翻译——它会计为一项已核实的交付（`kind: "translation"`）。
+6. 通过[贡献登记页面](../../../../../issues/new?template=contribution.yml)登记翻译——它会计为一项已核实的交付（`kind: "translation"`）。
 
 ## 说明
 

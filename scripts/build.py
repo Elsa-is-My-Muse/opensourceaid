@@ -237,7 +237,7 @@ def render_readme_stats(stats) -> str:
         "Do not edit by hand; run `python scripts/build.py`.*"
     )
     lines.append("")
-    lines.append("[Full contribution ledger](CONTRIBUTIONS.md) · [Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](docs/index.html)")
+    lines.append("[Full contribution ledger](CONTRIBUTIONS.md) · [Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](https://elsa-is-my-muse.github.io/opensourceaid/)")
     lines.append(STATS_END)
     return "\n".join(lines)
 
@@ -250,7 +250,7 @@ def render_contributions(meta, recs, pr_records, other_records, people, stats) -
     add("")
     add("[Submit a project request](../../issues/new?template=project-help.yml) · "
         "[Register a contribution](../../issues/new?template=contribution.yml) · "
-        "[Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](docs/index.html)")
+        "[Hall of Fame](HALL_OF_FAME.md) · [Live dashboard](https://elsa-is-my-muse.github.io/opensourceaid/)")
     add("")
     add("## Verified results")
     add("")
@@ -343,7 +343,7 @@ def render_hall_of_fame(meta, people, stats) -> str:
     add("")
     add("[Submit a project request](../../issues/new?template=project-help.yml) · "
         "[Register a contribution](../../issues/new?template=contribution.yml) · "
-        "[Contribution ledger](CONTRIBUTIONS.md) · [Live dashboard](docs/index.html)")
+        "[Contribution ledger](CONTRIBUTIONS.md) · [Live dashboard](https://elsa-is-my-muse.github.io/opensourceaid/)")
     add("")
     add("Every verified contribution earns a place here. The wall is generated from `data/volunteers.json` and "
         "`data/contributions.json`, so it stays in sync with the ledger.")

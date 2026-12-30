@@ -16,7 +16,9 @@ OpenSourceAid is meant to be usable from anywhere. Translations are first-class 
 | `README.pt-BR.md` | Português (Brasil) | Complete |
 | `README.ru.md` | Русский | Complete |
 | Dashboard UI (`docs/assets/i18n.js`) | 9 languages | Community help welcome |
-| Guides in `docs/guides/` | English | Translations welcome — add `docs/guides/<lang>/` and link it here |
+| Guides in `docs/guides/` | English | Source of truth |
+| `docs/guides/zh-CN/` | 简体中文 | Complete (4 guides + index) — [open](zh-CN/README.md) |
+| Other guide languages | — | Translations welcome — add `docs/guides/<lang>/` and link it here |
 
 ## How to add or improve a translation
 
@@ -28,7 +30,7 @@ OpenSourceAid is meant to be usable from anywhere. Translations are first-class 
    - the language switcher row in native names
 4. In translated READMEs, keep the brand name “OpenSourceAid” and the tier names understandable; parenthesized English tier names are fine.
 5. Open a PR. A native or fluent reviewer will comment if possible; the maintainer merges when it reads naturally.
-6. Register the translation with the [contribution form](../../../issues/new?template=contribution.yml) — it counts as a verified delivery (`kind: "translation"`).
+6. Register the translation with the [contribution form](../../../../issues/new?template=contribution.yml) — it counts as a verified delivery (`kind: "translation"`).
 
 ## Notes
 

@@ -1,6 +1,6 @@
 # OpenSourceAid — Hall of Fame
 
-[Submit a project request](../../issues/new?template=project-help.yml) · [Register a contribution](../../issues/new?template=contribution.yml) · [Contribution ledger](CONTRIBUTIONS.md) · [Live dashboard](docs/index.html)
+[Submit a project request](../../issues/new?template=project-help.yml) · [Register a contribution](../../issues/new?template=contribution.yml) · [Contribution ledger](CONTRIBUTIONS.md) · [Live dashboard](https://elsa-is-my-muse.github.io/opensourceaid/)
 
 Every verified contribution earns a place here. The wall is generated from `data/volunteers.json` and `data/contributions.json`, so it stays in sync with the ledger.
 
