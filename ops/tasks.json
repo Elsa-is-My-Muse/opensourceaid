@@ -548,10 +548,15 @@
           "at": "2026-12-30T16:53:09Z",
           "role": "developer-3",
           "text": "round-4 fix commit 0ec2b3b: bounded 64-metric window/windowed queue, graceful drain vs failed-start disposal, proxy socket tracking/NO_PROXY, QoS0 burst policy, enqueue fence; round-5 review+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T18:12:07Z",
+          "role": "developer-3",
+          "text": "round-5 review REQUEST CHANGES (ctx_d3dc1e453cee): shared channel rollback, ack truncation, 64-metric batching limit, pre-ready QoS1/2 overflow, per-connection readiness, proxy writer serialization, double proxy WSS; dev fix dispatched"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T16:53:09Z"
+      "updated": "2026-12-30T18:12:07Z"
     },
     {
       "id": "osa-t09",
@@ -1343,17 +1348,29 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T18:47:19Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t23",
+      "artifacts": [
+        "ops/evidence/osa-t23/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T16:47:19Z",
           "role": "developer-3",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T18:25:17Z",
+          "role": "developer-3",
+          "text": "dev commit f1d13743: checkTimeouts prompt disconnect wait + test_issue1776; new test 3501ms/501ms vs base 6003/2500; 295 tests pass; reviewer+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T18:29:39Z",
+          "role": "developer-3",
+          "text": "Codex review REQUEST CHANGES (ctx_70f7345e86fb): recompute wait before sleep, lower-bound tests+PUBACK send, C11 race fixes in test harness; dev fix dispatched"
         }
       ],
       "created": "2026-12-30T16:47:19Z",
-      "updated": "2026-12-30T16:47:19Z"
+      "updated": "2026-12-30T18:29:39Z"
     }
   ]
 }
