@@ -1,0 +1,58 @@
+# Test evidence — osa-t01 — pylessard/python-can-isotp #146
+
+- Task: osa-t01 — "ISO-TP recv timeout should not expire mid-reception (#146)"
+- Developer: developer-1 (Claude, deepseek-flash[1m])
+- Upstream: https://github.com/pylessard/python-can-isotp/issues/146
+- Branch: `osa/osa-t01` commit `43c47ab` (base `762a7ff`)
+- Date: 2026-12-30
+- Environment: Windows 11, Python 3.13.7, Git Bash (no CAN hardware required; tests use the in-process TransportLayer pair)
+
+## Change summary
+
+`isotp/protocol.py` — `TransportLayerLogic.recv()`: when a blocking `recv(timeout=...)`
+times out while the reception state machine is not idle (`is_rx_active()`), keep waiting
+until the message is queued or the reception aborts, instead of returning `None` in the
+middle of an ISO-TP message. Non-blocking calls and timeouts while idle are unchanged.
+
+`test/test_transport_layer.py` — 3 new tests:
+- `test_recv_blocking_timeout_when_idle`
+- `test_recv_timeout_does_not_abort_ongoing_reception` (100-byte payload, receiver stmin=50 ms, recv timeout 50 ms)
+- `test_recv_timeout_returns_none_when_reception_aborted`
+
+## Reproduction before the fix
+
+With `isotp/protocol.py` reverted to base (test file kept):
+
+```
+$ python -m unittest test.test_transport_layer.TestTransportLayerStackAgainstStack.test_recv_timeout_does_not_abort_ongoing_reception -v
+FAIL: test_recv_timeout_does_not_abort_ongoing_reception
+AssertionError: None != bytearray(b'\x00\x01\x02...abc')
+Ran 1 test — FAILED (failures=1)
+```
+
+The receiver returned `None` at 50 ms even though the 100-byte frame was still arriving (~650 ms total).
+
+## After the fix
+
+Targeted class:
+
+```
+$ python -m unittest test.test_transport_layer -v
+Ran 17 tests in 9.677s
+OK
+```
+
+Full suite:
+
+```
+$ python -m unittest discover -s test -t .
+Ran 172 tests in 34.260s
+OK (skipped=31)
+```
+
+The 31 skips are the pre-existing hardware/socketcan/Windows tests (socketcan bind not available on this platform).
+
+## Not verified
+
+- No test on real CAN hardware or on Linux `vcan0` (not available on this Windows host); the change is in the transport-layer state logic, which these in-process tests exercise directly.
+- No `isotp.socket` (kernel ISO-TP) tests were affected; that path has its own `recv`.

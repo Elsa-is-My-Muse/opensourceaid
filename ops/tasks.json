@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "tasks": [
+    {
+      "id": "osa-0001",
+      "title": "Scout: build 100-project candidate pool",
+      "kind": "discovery",
+      "role": "scout-a",
+      "status": "done",
+      "priority": 1,
+      "repo": null,
+      "issue": null,
+      "dedupe_key": null,
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [
+        "ops/candidates.json"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T09:52:14Z",
+          "role": "scout-a",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T09:52:15Z",
+          "role": "manager",
+          "text": "100 candidates from GitHub metadata snapshot + issue search; 30 flagged deep_evaluated"
+        }
+      ],
+      "created": "2026-12-30T09:52:14Z",
+      "updated": "2026-12-30T09:52:15Z"
+    },
+    {
+      "id": "osa-0002",
+      "title": "Scout: deep-evaluate 30 candidates",
+      "kind": "evaluation",
+      "role": "scout-b",
+      "status": "done",
+      "priority": 1,
+      "repo": null,
+      "issue": null,
+      "dedupe_key": null,
+      "deps": [
+        "osa-0001"
+      ],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [
+        "ops/candidates.json"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T09:52:16Z",
+          "role": "scout-b",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T09:52:16Z",
+          "role": "manager",
+          "text": "30 repos evaluated: labelled issues, assignees, linked PRs, CONTRIBUTING/AI policy, merged-PR cadence"
+        }
+      ],
+      "created": "2026-12-30T09:52:15Z",
+      "updated": "2026-12-30T09:52:16Z"
+    },
+    {
+      "id": "osa-0003",
+      "title": "Manager: shortlist 10 tasks, start 3",
+      "kind": "ops",
+      "role": "manager",
+      "status": "done",
+      "priority": 1,
+      "repo": null,
+      "issue": null,
+      "dedupe_key": null,
+      "deps": [
+        "osa-0002"
+      ],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [
+        "ops/tasks.json"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T09:52:17Z",
+          "role": "manager",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T09:52:24Z",
+          "role": "manager",
+          "text": "Shortlist: osa-t01..osa-t10; top 3 (t01 ISO-TP, t02 smolagents, t03 MCP python-sdk) start local development"
+        }
+      ],
+      "created": "2026-12-30T09:52:16Z",
+      "updated": "2026-12-30T10:02:42Z"
+    },
+    {
+      "id": "osa-t01",
+      "title": "ISO-TP recv timeout should not expire mid-reception (#146)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "review",
+      "priority": 1,
+      "repo": "pylessard/python-can-isotp",
+      "issue": 146,
+      "dedupe_key": "pylessard/python-can-isotp#146",
+      "deps": [],
+      "owner": "reviewer",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T11:52:35Z",
+      "branch": "osa/osa-t01",
+      "artifacts": [
+        "ops/evidence/osa-t01/tests.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T09:52:35Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T10:02:41Z",
+          "role": "tester",
+          "text": "dev=developer-1; local tests pass; review dispatched to Codex (orca dispatch ctx_c21df67d290e)"
+        },
+        {
+          "at": "2026-12-30T10:02:41Z",
+          "role": "reviewer",
+          "text": "submitted for independent Codex review"
+        }
+      ],
+      "created": "2026-12-30T09:52:18Z",
+      "updated": "2026-12-30T10:02:41Z"
+    },
+    {
+      "id": "osa-t02",
+      "title": "LocalPythonExecutor must keep AssertionError.args empty for assert without message (#3535)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "review",
+      "priority": 1,
+      "repo": "huggingface/smolagents",
+      "issue": 3535,
+      "dedupe_key": "huggingface/smolagents#3535",
+      "deps": [],
+      "owner": "reviewer",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T11:52:35Z",
+      "branch": "osa/osa-t02",
+      "artifacts": [
+        "ops/evidence/osa-t02/tests.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T09:52:35Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T10:02:41Z",
+          "role": "tester",
+          "text": "dev=developer-2; local tests pass; review dispatched to Codex (orca dispatch ctx_c21df67d290e)"
+        },
+        {
+          "at": "2026-12-30T10:02:41Z",
+          "role": "reviewer",
+          "text": "submitted for independent Codex review"
+        }
+      ],
+      "created": "2026-12-30T09:52:19Z",
+      "updated": "2026-12-30T10:02:41Z"
+    },
+    {
+      "id": "osa-t03",
+      "title": "Validate tool output schema for tools beyond tools/list page 1 (#4132)",
+      "kind": "development",
+      "role": "developer-3",
+      "status": "review",
+      "priority": 1,
+      "repo": "modelcontextprotocol/python-sdk",
+      "issue": 4132,
+      "dedupe_key": "modelcontextprotocol/python-sdk#4132",
+      "deps": [],
+      "owner": "reviewer",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T11:52:35Z",
+      "branch": "osa/osa-t03",
+      "artifacts": [
+        "ops/evidence/osa-t03/tests.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T09:52:35Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T10:02:42Z",
+          "role": "tester",
+          "text": "dev=developer-3; local tests pass; review dispatched to Codex (orca dispatch ctx_c21df67d290e)"
+        },
+        {
+          "at": "2026-12-30T10:02:42Z",
+          "role": "reviewer",
+          "text": "submitted for independent Codex review"
+        }
+      ],
+      "created": "2026-12-30T09:52:19Z",
+      "updated": "2026-12-30T10:02:42Z"
+    },
+    {
+      "id": "osa-t04",
+      "title": "Unit tests for OperationLimits (#1413)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "ready",
+      "priority": 2,
+      "repo": "open62541/open62541",
+      "issue": 1413,
+      "dedupe_key": "open62541/open62541#1413",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [],
+      "notes": [],
+      "created": "2026-12-30T09:52:19Z",
+      "updated": "2026-12-30T09:52:19Z"
+    },
+    {
+      "id": "osa-t05",
+      "title": "Rework pb_decode_s()/pb_release_s() stack usage (#1272)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "ready",
+      "priority": 2,
+      "repo": "nanopb/nanopb",
+      "issue": 1272,
+      "dedupe_key": "nanopb/nanopb#1272",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [],
+      "notes": [],
+      "created": "2026-12-30T09:52:19Z",
+      "updated": "2026-12-30T09:52:19Z"
+    },
+    {
+      "id": "osa-t06",
+      "title": "RT-Thread packages daily URL/metadata check failures (#2024)",
+      "kind": "development",
+      "role": "developer-3",
+      "status": "ready",
+      "priority": 2,
+      "repo": "RT-Thread/packages",
+      "issue": 2024,
+      "dedupe_key": "RT-Thread/packages#2024",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [],
+      "notes": [],
+      "created": "2026-12-30T09:52:20Z",
+      "updated": "2026-12-30T09:52:20Z"
+    },
+    {
+      "id": "osa-t07",
+      "title": "Windows env switching requires .pio cleanup / .pio-link cwd case (#5348)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "ready",
+      "priority": 2,
+      "repo": "platformio/platformio-core",
+      "issue": 5348,
+      "dedupe_key": "platformio/platformio-core#5348",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [],
+      "notes": [],
+      "created": "2026-12-30T09:52:20Z",
+      "updated": "2026-12-30T09:52:20Z"
+    },
+    {
+      "id": "osa-t08",
+      "title": "MQTT consumer: read MQTT 5 user-properties (#11258)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "ready",
+      "priority": 2,
+      "repo": "influxdata/telegraf",
+      "issue": 11258,
+      "dedupe_key": "influxdata/telegraf#11258",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [],
+      "notes": [],
+      "created": "2026-12-30T09:52:20Z",
+      "updated": "2026-12-30T09:52:20Z"
+    },
+    {
+      "id": "osa-t09",
+      "title": "PowerMeter: list supported measurements (#1136)",
+      "kind": "development",
+      "role": "developer-3",
+      "status": "ready",
+      "priority": 2,
+      "repo": "EVerest/EVerest",
+      "issue": 1136,
+      "dedupe_key": "EVerest/EVerest#1136",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [],
+      "notes": [],
+      "created": "2026-12-30T09:52:21Z",
+      "updated": "2026-12-30T09:52:21Z"
+    },
+    {
+      "id": "osa-t10",
+      "title": "Decouple CAN C-source generator tests from full-file comparison (#782)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "ready",
+      "priority": 2,
+      "repo": "cantools/cantools",
+      "issue": 782,
+      "dedupe_key": "cantools/cantools#782",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": null,
+      "artifacts": [],
+      "notes": [],
+      "created": "2026-12-30T09:52:24Z",
+      "updated": "2026-12-30T09:52:24Z"
+    }
+  ]
+}
