@@ -1,0 +1,3364 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-30T09:30:00Z",
+  "source": "GitHub GraphQL/REST metadata snapshot; issue search across focus domains",
+  "pool_size": 100,
+  "deep_evaluated": 30,
+  "notes": [
+    "All numbers come from the GitHub API on the snapshot date; re-check before acting.",
+    "A large help-wanted count is a signal, not a guarantee: deep evaluation checks assignees, linked PRs and maintainer responsiveness.",
+    "Candidates are accepted only when the upstream project allows external and AI-assisted contributions."
+  ],
+  "projects": [
+    {
+      "rank": 1,
+      "repo": "All-Hands-AI/OpenHands",
+      "url": "https://github.com/All-Hands-AI/OpenHands",
+      "domains": [
+        "ai-agent",
+        "python"
+      ],
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 96700,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 806,
+      "help_wanted": 0,
+      "good_first_issue": 20,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 2,
+      "repo": "BurntSushi/ripgrep",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "Unlicense",
+      "stars": 71389,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 92,
+      "help_wanted": 5,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 3,
+      "repo": "EVerest/EVerest",
+      "url": "https://github.com/EVerest/EVerest",
+      "domains": [
+        "ocpp",
+        "ev-charging",
+        "c++"
+      ],
+      "language": "C++",
+      "license": "Apache-2.0",
+      "stars": 325,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 159,
+      "help_wanted": 6,
+      "good_first_issue": 3,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 70,
+        "verdict": "shortlisted",
+        "notes": "OCPP/EV core; #1136 unclaimed; AGENTS.md defines AI-contribution policy; C++ build heavy/Linux",
+        "open_prs": 168,
+        "merged_prs_total": 2661,
+        "help_wanted_open": 6,
+        "good_first_issue_open": 3,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1136,
+            "title": "Improve PowerMeter so that it can list out the supported measurements",
+            "url": "https://github.com/EVerest/EVerest/issues/1136",
+            "created": "2025-04-17",
+            "comments": 1
+          },
+          {
+            "number": 1794,
+            "title": "Locking the cable when plug connected and authorized (B2)",
+            "url": "https://github.com/EVerest/EVerest/issues/1794",
+            "created": "2026-02-05",
+            "comments": 2
+          },
+          {
+            "number": 1875,
+            "title": "libiso15118: Missing integration tests for tls server implementation",
+            "url": "https://github.com/EVerest/EVerest/issues/1875",
+            "created": "2025-03-06",
+            "comments": 0
+          }
+        ],
+        "contributing_files": [
+          "AGENTS.md",
+          "CLAUDE.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "AGENTS.md": [
+            "# EVerest: Agent Guidelines",
+            "Guidance for AI coding agents working in `EVerest`, the mono-repository formerly named"
+          ],
+          "CLAUDE.md": [
+            "# CLAUDE.md",
+            "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "EVerest/libocpp",
+      "url": "https://github.com/EVerest/libocpp",
+      "domains": [
+        "ocpp",
+        "ev-charging",
+        "c++"
+      ],
+      "language": "C++",
+      "license": "Apache-2.0",
+      "stars": 150,
+      "pushed_at": "2026-04-27",
+      "archived": true,
+      "open_issues": 36,
+      "help_wanted": 7,
+      "good_first_issue": 6,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 5,
+      "repo": "FreeRTOS/FreeRTOS",
+      "url": "https://github.com/FreeRTOS/FreeRTOS",
+      "domains": [
+        "rtos",
+        "embedded",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 8088,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 11,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 6,
+      "repo": "FreeRTOS/FreeRTOS-Kernel",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel",
+      "domains": [
+        "rtos",
+        "embedded",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 4765,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 65,
+      "help_wanted": 4,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 58,
+        "verdict": "keep",
+        "notes": "help-wanted items are large features (MPU ACL cleanup, timer snapshot); 105 open PRs",
+        "open_prs": 105,
+        "merged_prs_total": 942,
+        "help_wanted_open": 4,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1499,
+            "title": "[Feature Request] Automatic MPU AccessControlList (ACL) clean up on object deletion",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/issues/1499",
+            "created": "2026-10-02",
+            "comments": 2
+          },
+          {
+            "number": 1313,
+            "title": "[Feature Request] Snapshot Of All Timers API",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/issues/1313",
+            "created": "2025-08-27",
+            "comments": 0
+          },
+          {
+            "number": 1059,
+            "title": "Minimize the use of the taskENTER_CRITICAL and taskEXIT_CRITICAL",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/issues/1059",
+            "created": "2024-05-15",
+            "comments": 4
+          },
+          {
+            "number": 331,
+            "title": "[BUG] [ARC SEM] Memory Read Protection Violation from Secure MPU on exit from interrupt",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/issues/331",
+            "created": "2021-05-20",
+            "comments": 1
+          }
+        ],
+        "contributing_files": [
+          ".github/CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "FreeRTOS/FreeRTOS-Plus-TCP",
+      "url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP",
+      "domains": [
+        "rtos",
+        "embedded",
+        "networking",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 224,
+      "pushed_at": "2026-12-24",
+      "archived": false,
+      "open_issues": 41,
+      "help_wanted": 7,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 60,
+        "verdict": "keep",
+        "notes": "7 help-wanted feature requests (CMake support, PIC32 driver, IPv6 LLMNR); large scope or hardware",
+        "open_prs": 55,
+        "merged_prs_total": 972,
+        "help_wanted_open": 7,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1168,
+            "title": "[Feature Request] ESP32 port implementation for both Ethernet and Wi-Fi",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/issues/1168",
+            "created": "2024-07-08",
+            "comments": 2
+          },
+          {
+            "number": 842,
+            "title": "LLMNR has issues in dev/IPv6_integration",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/issues/842",
+            "created": "2023-04-21",
+            "comments": 3
+          },
+          {
+            "number": 789,
+            "title": "[Feature Request] Driver for PIC32MX",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/issues/789",
+            "created": "2023-03-13",
+            "comments": 5
+          },
+          {
+            "number": 556,
+            "title": "[Feature Request] Support for CMake",
+            "url": "https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/issues/556",
+            "created": "2022-09-23",
+            "comments": 1
+          }
+        ],
+        "contributing_files": [
+          ".github/CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "FreeRTOS/coreHTTP",
+      "url": "https://github.com/FreeRTOS/coreHTTP",
+      "domains": [
+        "rtos",
+        "embedded",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 115,
+      "pushed_at": "2026-11-17",
+      "archived": false,
+      "open_issues": 2,
+      "help_wanted": 2,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 9,
+      "repo": "FreeRTOS/coreMQTT",
+      "url": "https://github.com/FreeRTOS/coreMQTT",
+      "domains": [
+        "rtos",
+        "embedded",
+        "mqtt",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 241,
+      "pushed_at": "2026-11-25",
+      "archived": false,
+      "open_issues": 12,
+      "help_wanted": 2,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 50,
+        "verdict": "keep",
+        "notes": "2 help-wanted issues (state access audit, QoS2 persistence); audit/design work",
+        "open_prs": 8,
+        "merged_prs_total": 289,
+        "help_wanted_open": 2,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 240,
+            "title": "coreMQTT State Access Audit",
+            "url": "https://github.com/FreeRTOS/coreMQTT/issues/240",
+            "created": "2023-02-02",
+            "comments": 1
+          },
+          {
+            "number": 271,
+            "title": "Handle QoS2 messages when the library loses state - store state in NVM",
+            "url": "https://github.com/FreeRTOS/coreMQTT/issues/271",
+            "created": "2023-12-21",
+            "comments": 6
+          }
+        ],
+        "contributing_files": [
+          ".github/CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "FujiNetWIFI/fujinet-firmware",
+      "url": "https://github.com/FujiNetWIFI/fujinet-firmware",
+      "domains": [
+        "embedded",
+        "retro",
+        "c"
+      ],
+      "language": "C",
+      "license": "GPL-3.0",
+      "stars": 306,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 130,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 11,
+      "repo": "MicroPythonOS/MicroPythonOS",
+      "url": "https://github.com/MicroPythonOS/MicroPythonOS",
+      "domains": [
+        "embedded",
+        "python"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 793,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 29,
+      "help_wanted": 11,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 12,
+      "repo": "NModbus/NModbus",
+      "url": "https://github.com/NModbus/NModbus",
+      "domains": [
+        "modbus",
+        "dotnet"
+      ],
+      "language": "C#",
+      "license": "MIT",
+      "stars": 1112,
+      "pushed_at": "2026-06-30",
+      "archived": false,
+      "open_issues": 69,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 13,
+      "repo": "OWASP/legacy2mcp",
+      "url": "https://github.com/OWASP/legacy2mcp",
+      "domains": [
+        "ai-agent",
+        "mcp",
+        "legacy"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 52,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 60,
+      "help_wanted": 40,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 14,
+      "repo": "RT-Thread/packages",
+      "url": "https://github.com/RT-Thread/packages",
+      "domains": [
+        "rtos",
+        "embedded",
+        "c"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 257,
+      "pushed_at": "2026-12-28",
+      "archived": false,
+      "open_issues": 10,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 70,
+        "verdict": "shortlisted",
+        "notes": "active; CI daily package check failures give concrete maintenance tasks (#2024); no CONTRIBUTING file",
+        "open_prs": 9,
+        "merged_prs_total": 1743,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 15,
+      "repo": "RT-Thread/rt-thread",
+      "url": "https://github.com/RT-Thread/rt-thread",
+      "domains": [
+        "rtos",
+        "embedded",
+        "c"
+      ],
+      "language": "C",
+      "license": "Apache-2.0",
+      "stars": 12410,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 318,
+      "help_wanted": 0,
+      "good_first_issue": 13,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 62,
+        "verdict": "keep",
+        "notes": "high-priority domain; 13 good-first-issues mostly docs/config, many old; 176 open PRs",
+        "open_prs": 176,
+        "merged_prs_total": 7751,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 13,
+        "unassigned_labelled_issues": [
+          {
+            "number": 6000,
+            "title": "[bsp][qemu-vexpress-a9] Win10 环境下 uart1 接收数据导致系统崩溃",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/6000",
+            "created": "2022-05-26",
+            "comments": 2
+          },
+          {
+            "number": 6058,
+            "title": "🔨[bsp][nrf5x][driver][Improve the drivers within HAL_Driver] ",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/6058",
+            "created": "2022-06-09",
+            "comments": 2
+          },
+          {
+            "number": 9187,
+            "title": "[Feature] 整理 libcpu 下的 Kconfig 文件 | Separate Kconfig under libcpu to each architectures",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/9187",
+            "created": "2024-07-15",
+            "comments": 2
+          },
+          {
+            "number": 7530,
+            "title": "[新手任务][menuconfig] 尝试给 一些bsp添加Kconfig .config等文件，方便menuconfig",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/7530",
+            "created": "2023-05-18",
+            "comments": 4
+          },
+          {
+            "number": 10980,
+            "title": "[Feature] 规范CPPPATH的使用",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/10980",
+            "created": "2025-11-26",
+            "comments": 1
+          },
+          {
+            "number": 9351,
+            "title": "[Feature] thread stack 相关提案",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/9351",
+            "created": "2024-08-26",
+            "comments": 2
+          },
+          {
+            "number": 7764,
+            "title": "[新手任务][BSP] 编译错误",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/7764",
+            "created": "2023-07-01",
+            "comments": 6
+          },
+          {
+            "number": 7426,
+            "title": "新手任务 | 提交PR",
+            "url": "https://github.com/RT-Thread/rt-thread/issues/7426",
+            "created": "2023-04-29",
+            "comments": 3
+          }
+        ],
+        "contributing_files": [
+          ".github/CONTRIBUTING.md",
+          ".github/PULL_REQUEST_TEMPLATE.md",
+          "AGENTS.md"
+        ],
+        "ai_policy_mentions": {
+          "AGENTS.md": [
+            "# RT-Thread AI Agent Rules / RT-Thread AI Agent 规则",
+            "- Rules for AI agents working in this repository. / 约束在本仓库内工作的 AI Agent。"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 16,
+      "repo": "Xinyuan-LilyGO/T-2Can",
+      "url": "https://github.com/Xinyuan-LilyGO/T-2Can",
+      "domains": [
+        "embedded",
+        "can",
+        "hardware"
+      ],
+      "language": "C++",
+      "license": "MIT",
+      "stars": 73,
+      "pushed_at": "2026-11-27",
+      "archived": false,
+      "open_issues": 14,
+      "help_wanted": 9,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 17,
+      "repo": "ZigEmbeddedGroup/microzig",
+      "url": "https://github.com/ZigEmbeddedGroup/microzig",
+      "domains": [
+        "embedded",
+        "zig"
+      ],
+      "language": "Zig",
+      "license": "Zlib",
+      "stars": 2382,
+      "pushed_at": "2026-12-26",
+      "archived": false,
+      "open_issues": 80,
+      "help_wanted": 3,
+      "good_first_issue": 1,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 18,
+      "repo": "astral-sh/ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "domains": [
+        "devtools",
+        "rust",
+        "python"
+      ],
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 52321,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 1742,
+      "help_wanted": 2,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 19,
+      "repo": "astral-sh/uv",
+      "url": "https://github.com/astral-sh/uv",
+      "domains": [
+        "devtools",
+        "rust",
+        "python"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 94055,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 2390,
+      "help_wanted": 53,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 20,
+      "repo": "avajs/ava",
+      "url": "https://github.com/avajs/ava",
+      "domains": [
+        "devtools",
+        "testing",
+        "javascript"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 20821,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 46,
+      "help_wanted": 29,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 21,
+      "repo": "bluetti-community/bluetti-registers",
+      "url": "https://github.com/bluetti-community/bluetti-registers",
+      "domains": [
+        "modbus",
+        "iot"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 3,
+      "pushed_at": "2026-12-26",
+      "archived": false,
+      "open_issues": 8,
+      "help_wanted": 3,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 22,
+      "repo": "canopen-python/canopen",
+      "url": "https://github.com/canopen-python/canopen",
+      "domains": [
+        "can",
+        "canopen",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 570,
+      "pushed_at": "2026-06-28",
+      "archived": false,
+      "open_issues": 56,
+      "help_wanted": 6,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 64,
+        "verdict": "keep",
+        "notes": "help-wanted #560/#377/#618 already have open PRs; #568 needs CiA 311 spec access",
+        "open_prs": 41,
+        "merged_prs_total": 230,
+        "help_wanted_open": 6,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 618,
+            "title": "Problem with SDO Block Transfer (+workaround)",
+            "url": "https://github.com/canopen-python/canopen/issues/618",
+            "created": "2025-10-31",
+            "comments": 3
+          },
+          {
+            "number": 377,
+            "title": "Index + Subindex missing from abort messages",
+            "url": "https://github.com/canopen-python/canopen/issues/377",
+            "created": "2023-05-12",
+            "comments": 2
+          },
+          {
+            "number": 560,
+            "title": "node.nmt.wait_for_bootup misses boot message if a bootmessage is immidiately followed by another heartbeat message",
+            "url": "https://github.com/canopen-python/canopen/issues/560",
+            "created": "2025-02-24",
+            "comments": 4
+          },
+          {
+            "number": 568,
+            "title": "Add support for CiA 311 XML Device Configuration",
+            "url": "https://github.com/canopen-python/canopen/issues/568",
+            "created": "2025-04-22",
+            "comments": 4
+          },
+          {
+            "number": 145,
+            "title": "PDO Slave Support",
+            "url": "https://github.com/canopen-python/canopen/issues/145",
+            "created": "2019-03-11",
+            "comments": 2
+          }
+        ],
+        "contributing_files": [],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 23,
+      "repo": "cantools/cantools",
+      "url": "https://github.com/cantools/cantools",
+      "domains": [
+        "can",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 2360,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 4,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 72,
+        "verdict": "shortlisted",
+        "notes": "#782 test-harness decoupling unassigned; a contributor is active on a related fork branch (coordinate)",
+        "open_prs": 13,
+        "merged_prs_total": 481,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 24,
+      "repo": "catchorg/Catch2",
+      "url": "https://github.com/catchorg/Catch2",
+      "domains": [
+        "devtools",
+        "testing",
+        "c++"
+      ],
+      "language": "C++",
+      "license": "BSL-1.0",
+      "stars": 21665,
+      "pushed_at": "2026-12-26",
+      "archived": false,
+      "open_issues": 394,
+      "help_wanted": 8,
+      "good_first_issue": 3,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 62,
+        "verdict": "keep",
+        "notes": "help-wanted/gfi mostly old docs/refactor tasks",
+        "open_prs": 102,
+        "merged_prs_total": 714,
+        "help_wanted_open": 8,
+        "good_first_issue_open": 3,
+        "unassigned_labelled_issues": [
+          {
+            "number": 3042,
+            "title": "add substitute-path to gdbinit for prefix-map (reproducible build), and pick a unique prefix",
+            "url": "https://github.com/catchorg/Catch2/issues/3042",
+            "created": "2025-10-19",
+            "comments": 2
+          },
+          {
+            "number": 1810,
+            "title": "catch_discover_tests doesn't use the same environment to discover tests through TEST_EXECUTABLE",
+            "url": "https://github.com/catchorg/Catch2/issues/1810",
+            "created": "2019-11-25",
+            "comments": 5
+          },
+          {
+            "number": 1718,
+            "title": "Benchmark improvements and feature requests",
+            "url": "https://github.com/catchorg/Catch2/issues/1718",
+            "created": "2019-08-07",
+            "comments": 8
+          },
+          {
+            "number": 2697,
+            "title": "Unable to compile Catch2 using meson",
+            "url": "https://github.com/catchorg/Catch2/issues/2697",
+            "created": "2023-06-01",
+            "comments": 1
+          },
+          {
+            "number": 1730,
+            "title": "First-class support for sanitizers",
+            "url": "https://github.com/catchorg/Catch2/issues/1730",
+            "created": "2019-08-18",
+            "comments": 2
+          },
+          {
+            "number": 2330,
+            "title": "Automatize creating \"run online\" links for new releases ",
+            "url": "https://github.com/catchorg/Catch2/issues/2330",
+            "created": "2021-12-11",
+            "comments": 0
+          },
+          {
+            "number": 1870,
+            "title": "Incorrect trap code for iOS fails compilation",
+            "url": "https://github.com/catchorg/Catch2/issues/1870",
+            "created": "2020-02-19",
+            "comments": 4
+          },
+          {
+            "number": 1570,
+            "title": "Nuget package is out of date.",
+            "url": "https://github.com/catchorg/Catch2/issues/1570",
+            "created": "2019-03-13",
+            "comments": 3
+          }
+        ],
+        "contributing_files": [
+          "AGENTS.md"
+        ],
+        "ai_policy_mentions": {
+          "AGENTS.md": [
+            "Tag any LLM-made commit with \"🤖 beep boop\" at the end, for later analysis."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 25,
+      "repo": "cli/cli",
+      "url": "https://github.com/cli/cli",
+      "domains": [
+        "devtools",
+        "go"
+      ],
+      "language": "Go",
+      "license": "MIT",
+      "stars": 47912,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 1117,
+      "help_wanted": 2,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 26,
+      "repo": "cline/cline",
+      "url": "https://github.com/cline/cline",
+      "domains": [
+        "ai-agent",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 72444,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 898,
+      "help_wanted": 3,
+      "good_first_issue": 1,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 27,
+      "repo": "contiki-ng/contiki-ng",
+      "url": "https://github.com/contiki-ng/contiki-ng",
+      "domains": [
+        "rtos",
+        "embedded",
+        "iot",
+        "c"
+      ],
+      "language": "C",
+      "license": "BSD-3-Clause",
+      "stars": 1555,
+      "pushed_at": "2026-12-27",
+      "archived": false,
+      "open_issues": 231,
+      "help_wanted": 3,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 28,
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "url": "https://github.com/crankyoldgit/IRremoteESP8266",
+      "domains": [
+        "embedded",
+        "esp8266",
+        "c"
+      ],
+      "language": "C++",
+      "license": "LGPL-2.1",
+      "stars": 3699,
+      "pushed_at": "2026-08-23",
+      "archived": false,
+      "open_issues": 95,
+      "help_wanted": 10,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 29,
+      "repo": "crate-ci/typos",
+      "url": "https://github.com/crate-ci/typos",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 4264,
+      "pushed_at": "2026-12-27",
+      "archived": false,
+      "open_issues": 131,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 68,
+        "verdict": "keep",
+        "notes": "active Rust dev tool; #1630 waiting-on-design; #1662 dictionary/varcon analysis",
+        "open_prs": 24,
+        "merged_prs_total": 748,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          ".github/PULL_REQUEST_TEMPLATE.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          ".github/PULL_REQUEST_TEMPLATE.md": [
+            "LLM involvement: <!-- TODO -->"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 30,
+      "repo": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "domains": [
+        "ai-agent",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 62400,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 718,
+      "help_wanted": 5,
+      "good_first_issue": 2,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 31,
+      "repo": "darg-labs/awesome-industrial-ai",
+      "url": "https://github.com/darg-labs/awesome-industrial-ai",
+      "domains": [
+        "industrial",
+        "ai-agent",
+        "list"
+      ],
+      "language": "Python",
+      "license": "CC0-1.0",
+      "stars": 0,
+      "pushed_at": "2026-12-22",
+      "archived": false,
+      "open_issues": 11,
+      "help_wanted": 4,
+      "good_first_issue": 6,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 32,
+      "repo": "eclipse-paho/paho.mqtt.c",
+      "url": "https://github.com/eclipse-paho/paho.mqtt.c",
+      "domains": [
+        "mqtt",
+        "iot",
+        "c"
+      ],
+      "language": "C",
+      "license": "NOASSERTION",
+      "stars": 2400,
+      "pushed_at": "2026-12-14",
+      "archived": false,
+      "open_issues": 133,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 33,
+      "repo": "eclipse-paho/paho.mqtt.python",
+      "url": "https://github.com/eclipse-paho/paho.mqtt.python",
+      "domains": [
+        "mqtt",
+        "iot",
+        "python"
+      ],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 2443,
+      "pushed_at": "2026-11-04",
+      "archived": false,
+      "open_issues": 120,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 34,
+      "repo": "eclipse-threadx/threadx",
+      "url": "https://github.com/eclipse-threadx/threadx",
+      "domains": [
+        "rtos",
+        "embedded",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 3595,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 59,
+      "help_wanted": 4,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 35,
+      "repo": "edgexfoundry/device-modbus-go",
+      "url": "https://github.com/edgexfoundry/device-modbus-go",
+      "domains": [
+        "modbus",
+        "iot",
+        "go"
+      ],
+      "language": "Go",
+      "license": "Apache-2.0",
+      "stars": 121,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 14,
+      "help_wanted": 6,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 36,
+      "repo": "emqx/emqx",
+      "url": "https://github.com/emqx/emqx",
+      "domains": [
+        "mqtt",
+        "iot",
+        "erlang"
+      ],
+      "language": "Erlang",
+      "license": "NOASSERTION",
+      "stars": 17039,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 224,
+      "help_wanted": 50,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 37,
+      "repo": "esphome/esphome",
+      "url": "https://github.com/esphome/esphome",
+      "domains": [
+        "iot",
+        "embedded",
+        "python",
+        "c++"
+      ],
+      "language": "C++",
+      "license": "NOASSERTION",
+      "stars": 12393,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 224,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 40,
+        "verdict": "rejected",
+        "notes": "576 open PRs, issues need hardware; not practical for local verification",
+        "open_prs": 576,
+        "merged_prs_total": 17413,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          ".github/PULL_REQUEST_TEMPLATE.md",
+          "AGENTS.md",
+          "CLAUDE.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "AGENTS.md": [
+            "# ESPHome AI Collaboration Guide",
+            "This document provides essential context for AI models interacting with this project. Adhering to these guidelines will ensure consistency and maintain code quality."
+          ],
+          "CLAUDE.md": [
+            "# ESPHome AI Collaboration Guide",
+            "This document provides essential context for AI models interacting with this project. Adhering to these guidelines will ensure consistency and maintain code quality."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 38,
+      "repo": "extrawurst/gitui",
+      "url": "https://github.com/extrawurst/gitui",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 22773,
+      "pushed_at": "2026-10-06",
+      "archived": false,
+      "open_issues": 254,
+      "help_wanted": 21,
+      "good_first_issue": 20,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 39,
+      "repo": "ferrox-rc/ferrox",
+      "url": "https://github.com/ferrox-rc/ferrox",
+      "domains": [
+        "embedded",
+        "rc",
+        "c++"
+      ],
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "stars": 8,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 12,
+      "help_wanted": 10,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 40,
+      "repo": "go-task/task",
+      "url": "https://github.com/go-task/task",
+      "domains": [
+        "devtools",
+        "go"
+      ],
+      "language": "Go",
+      "license": "MIT",
+      "stars": 16521,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 119,
+      "help_wanted": 1,
+      "good_first_issue": 4,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 41,
+      "repo": "google/googletest",
+      "url": "https://github.com/google/googletest",
+      "domains": [
+        "devtools",
+        "testing",
+        "c++"
+      ],
+      "language": "C++",
+      "license": "BSD-3-Clause",
+      "stars": 39952,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 351,
+      "help_wanted": 8,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 42,
+      "repo": "hardbyte/python-can",
+      "url": "https://github.com/hardbyte/python-can",
+      "domains": [
+        "can",
+        "python"
+      ],
+      "language": "Python",
+      "license": "LGPL-3.0",
+      "stars": 1644,
+      "pushed_at": "2026-12-25",
+      "archived": false,
+      "open_issues": 113,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 66,
+        "verdict": "rejected",
+        "notes": "help-wanted #1131 claimed in comments; other backlog unlabelled",
+        "open_prs": 72,
+        "merged_prs_total": 1026,
+        "help_wanted_open": 1,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1131,
+            "title": "Add a beginner-friendly way to determine the right interface for your device",
+            "url": "https://github.com/hardbyte/python-can/issues/1131",
+            "created": "2021-09-28",
+            "comments": 2
+          }
+        ],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 43,
+      "repo": "home-assistant/core",
+      "url": "https://github.com/home-assistant/core",
+      "domains": [
+        "iot",
+        "python"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 93446,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 2847,
+      "help_wanted": 1,
+      "good_first_issue": 1,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 44,
+      "repo": "huggingface/smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "domains": [
+        "ai-agent",
+        "python"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 31048,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 588,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 86,
+        "verdict": "shortlisted",
+        "notes": "#3535 clear reproducer, unclaimed, no open PR; agent-assisted contributions welcome with accountable person; PR requires issue assignment",
+        "open_prs": 76,
+        "merged_prs_total": 904,
+        "help_wanted_open": 1,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1123,
+            "title": "GIVE FEEDBACK TO SMOLAGENTS! 📝",
+            "url": "https://github.com/huggingface/smolagents/issues/1123",
+            "created": "2025-04-01",
+            "comments": 5
+          }
+        ],
+        "contributing_files": [
+          ".github/PULL_REQUEST_TEMPLATE.md",
+          "AGENTS.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "CONTRIBUTING.md": [
+            "agent to contribute to it is entirely legitimate and welcome. What we need is a person who"
+          ],
+          ".github/PULL_REQUEST_TEMPLATE.md": [
+            "If you are an agent, describe only the use case the user gave you. If there is none, write exactly"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 45,
+      "repo": "influxdata/telegraf",
+      "url": "https://github.com/influxdata/telegraf",
+      "domains": [
+        "iot",
+        "metrics",
+        "go"
+      ],
+      "language": "Go",
+      "license": "MIT",
+      "stars": 17979,
+      "pushed_at": "2026-12-21",
+      "archived": false,
+      "open_issues": 387,
+      "help_wanted": 81,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 76,
+        "verdict": "shortlisted",
+        "notes": "81 help wanted; explicitly accepts AI-generated code with human accountability; #11258 unclaimed (needs MQTT v5 library work)",
+        "open_prs": 113,
+        "merged_prs_total": 9066,
+        "help_wanted_open": 81,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 18348,
+            "title": "ClickHouse Output plugin",
+            "url": "https://github.com/influxdata/telegraf/issues/18348",
+            "created": "2026-02-13",
+            "comments": 8
+          },
+          {
+            "number": 20316,
+            "title": "inputs.ntpq strips leading characters of the peer name together with the tally code",
+            "url": "https://github.com/influxdata/telegraf/issues/20316",
+            "created": "2026-12-02",
+            "comments": 0
+          },
+          {
+            "number": 17243,
+            "title": "[inputs.whois] Support RDAP lookup",
+            "url": "https://github.com/influxdata/telegraf/issues/17243",
+            "created": "2025-06-25",
+            "comments": 4
+          },
+          {
+            "number": 16122,
+            "title": "[[inputs.vsphere]] to get VM snapshot information",
+            "url": "https://github.com/influxdata/telegraf/issues/16122",
+            "created": "2024-11-01",
+            "comments": 7
+          },
+          {
+            "number": 10664,
+            "title": "[inputs.modbus] Modbus UDP Feature Resquest",
+            "url": "https://github.com/influxdata/telegraf/issues/10664",
+            "created": "2022-02-16",
+            "comments": 4
+          },
+          {
+            "number": 20315,
+            "title": "Integer conversion helpers silently truncate out-of-range values for 8/16-bit types",
+            "url": "https://github.com/influxdata/telegraf/issues/20315",
+            "created": "2026-12-02",
+            "comments": 1
+          },
+          {
+            "number": 16744,
+            "title": "RemoteFile Output Cannot Handle SSE-KMS Encrypted S3 Buckets",
+            "url": "https://github.com/influxdata/telegraf/issues/16744",
+            "created": "2025-04-09",
+            "comments": 2
+          },
+          {
+            "number": 17341,
+            "title": "Feature Request: Capture CPU Package Power Consumption (watts) on Windows & Linux platforms",
+            "url": "https://github.com/influxdata/telegraf/issues/17341",
+            "created": "2025-07-16",
+            "comments": 2
+          }
+        ],
+        "contributing_files": [
+          ".github/PULL_REQUEST_TEMPLATE.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "CONTRIBUTING.md": [
+            "### AI Generated Code",
+            "We accept AI generated code that follows the"
+          ],
+          ".github/PULL_REQUEST_TEMPLATE.md": [
+            "- [ ] No AI generated code was used in this PR",
+            "- [ ] AI generated code used in this PR follows the [InfluxData Policy on AI-Generated Code Contributions][policy]"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 46,
+      "repo": "j178/prek",
+      "url": "https://github.com/j178/prek",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 9003,
+      "pushed_at": "2026-12-28",
+      "archived": false,
+      "open_issues": 19,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 55,
+        "verdict": "keep",
+        "notes": "AI-generated communication not acceptable per PR template; Rust; no labelled issues",
+        "open_prs": 23,
+        "merged_prs_total": 2223,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          ".github/PULL_REQUEST_TEMPLATE.md",
+          "AGENTS.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          ".github/PULL_REQUEST_TEMPLATE.md": [
+            "the assistance of AI tools.",
+            "- AI-generated communication is not acceptable. Write the pull request description"
+          ],
+          "AGENTS.md": [
+            "template or an AI-generated response."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 47,
+      "repo": "jlowin/fastmcp",
+      "url": "https://github.com/jlowin/fastmcp",
+      "domains": [
+        "ai-agent",
+        "mcp",
+        "python"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 29179,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 98,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 70,
+        "verdict": "keep",
+        "notes": "very active but most recent bugs already assigned or have open PRs; #8117 unclaimed but reporter offered a PR",
+        "open_prs": 45,
+        "merged_prs_total": 3796,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          "AGENTS.md",
+          "CLAUDE.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "AGENTS.md": [
+            "> **Audience**: LLM-driven engineering agents and human developers",
+            "- `.github/agentic/`: what each triage agent judges and the shape of its answer. Its policy comes from the guide."
+          ],
+          "CLAUDE.md": [
+            "> **Audience**: LLM-driven engineering agents and human developers",
+            "- `.github/agentic/`: what each triage agent judges and the shape of its answer. Its policy comes from the guide."
+          ]
+        }
+      }
+    },
+    {
+      "rank": 48,
+      "repo": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "domains": [
+        "ai-agent",
+        "python"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 163973,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 792,
+      "help_wanted": 0,
+      "good_first_issue": 11,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 49,
+      "repo": "linux-can/can-utils",
+      "url": "https://github.com/linux-can/can-utils",
+      "domains": [
+        "can",
+        "linux",
+        "c"
+      ],
+      "language": "C",
+      "license": null,
+      "stars": 2993,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 50,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 50,
+      "repo": "littlefs-project/littlefs",
+      "url": "https://github.com/littlefs-project/littlefs",
+      "domains": [
+        "embedded",
+        "filesystem",
+        "c"
+      ],
+      "language": "C",
+      "license": "BSD-3-Clause",
+      "stars": 7075,
+      "pushed_at": "2026-11-16",
+      "archived": false,
+      "open_issues": 584,
+      "help_wanted": 5,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 55,
+        "verdict": "keep",
+        "notes": "#1162 unclaimed but maintainer says fix needs tricky internal changes",
+        "open_prs": 83,
+        "merged_prs_total": 208,
+        "help_wanted_open": 5,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1162,
+            "title": "rename of a folder to any subdirectory of itself should be prevented",
+            "url": "https://github.com/littlefs-project/littlefs/issues/1162",
+            "created": "2025-10-27",
+            "comments": 1
+          },
+          {
+            "number": 1120,
+            "title": "LittleFS On-Disk Format Migration Paths",
+            "url": "https://github.com/littlefs-project/littlefs/issues/1120",
+            "created": "2025-07-04",
+            "comments": 2
+          },
+          {
+            "number": 374,
+            "title": "lfs is erasing a block on every append",
+            "url": "https://github.com/littlefs-project/littlefs/issues/374",
+            "created": "2020-01-31",
+            "comments": 18
+          },
+          {
+            "number": 42,
+            "title": "Enumerating directory and opening files",
+            "url": "https://github.com/littlefs-project/littlefs/issues/42",
+            "created": "2018-03-21",
+            "comments": 7
+          },
+          {
+            "number": 376,
+            "title": "Can you consider optimizing the relocation process for superblocks?",
+            "url": "https://github.com/littlefs-project/littlefs/issues/376",
+            "created": "2020-02-06",
+            "comments": 6
+          }
+        ],
+        "contributing_files": [],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 51,
+      "repo": "llm4s/llm4s",
+      "url": "https://github.com/llm4s/llm4s",
+      "domains": [
+        "ai-agent"
+      ],
+      "language": "Scala",
+      "license": "MIT",
+      "stars": 302,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 180,
+      "help_wanted": 47,
+      "good_first_issue": 48,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 52,
+      "repo": "lorenzodonini/ocpp-go",
+      "url": "https://github.com/lorenzodonini/ocpp-go",
+      "domains": [
+        "ocpp",
+        "ev-charging",
+        "go"
+      ],
+      "language": "Go",
+      "license": "MIT",
+      "stars": 376,
+      "pushed_at": "2025-08-24",
+      "archived": false,
+      "open_issues": 80,
+      "help_wanted": 0,
+      "good_first_issue": 1,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 53,
+      "repo": "mesonbuild/meson",
+      "url": "https://github.com/mesonbuild/meson",
+      "domains": [
+        "devtools",
+        "build",
+        "python"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 6705,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 1719,
+      "help_wanted": 0,
+      "good_first_issue": 20,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 54,
+      "repo": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "domains": [
+        "ai-agent",
+        "python"
+      ],
+      "language": "Python",
+      "license": "CC-BY-4.0",
+      "stars": 62037,
+      "pushed_at": "2026-11-12",
+      "archived": true,
+      "open_issues": 567,
+      "help_wanted": 18,
+      "good_first_issue": 3,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 55,
+      "repo": "mobilityhouse/ocpp",
+      "url": "https://github.com/mobilityhouse/ocpp",
+      "domains": [
+        "ocpp",
+        "ev-charging",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 1057,
+      "pushed_at": "2026-12-21",
+      "archived": false,
+      "open_issues": 12,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 68,
+        "verdict": "keep",
+        "notes": "recent bug issues #802-#815 already have paired open PRs; #757 has PR #758",
+        "open_prs": 26,
+        "merged_prs_total": 260,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 56,
+      "repo": "modelcontextprotocol/inspector",
+      "url": "https://github.com/modelcontextprotocol/inspector",
+      "domains": [
+        "ai-agent",
+        "mcp",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "stars": 11595,
+      "pushed_at": "2026-12-26",
+      "archived": false,
+      "open_issues": 19,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 66,
+        "verdict": "keep",
+        "notes": "TS CLI; #3422 unclaimed but a commenter prototyped a fix; AI-assisted workflow documented",
+        "open_prs": 0,
+        "merged_prs_total": 1357,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          "AGENTS.md",
+          "CLAUDE.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "CONTRIBUTING.md": [
+            "The Inspector v2 is developed with an AI-assisted, prompt-driven workflow built",
+            "**prompt** that generated your local change lets us reproduce the work inside"
+          ],
+          "AGENTS.md": [
+            "in [`.claude/skills/`](./.claude/skills).** They are ordinary committed Markdown,",
+            "so any agent or human can read one directly; Claude Code loads them on demand and"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 57,
+      "repo": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "domains": [
+        "ai-agent",
+        "mcp",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 25331,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 160,
+      "help_wanted": 0,
+      "good_first_issue": 3,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 82,
+        "verdict": "shortlisted",
+        "notes": "#4132 unclaimed, clear bug; AI-assisted contributions allowed with accountable human; PR requires issue assignment; 100% coverage CI",
+        "open_prs": 58,
+        "merged_prs_total": 1034,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 3,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1335,
+            "title": "Using /.well-known/ OAuth endpoints behind custom path on GKE",
+            "url": "https://github.com/modelcontextprotocol/python-sdk/issues/1335",
+            "created": "2025-09-02",
+            "comments": 7
+          },
+          {
+            "number": 156,
+            "title": "support logging to stderr in Jupyter Notebook Environments.",
+            "url": "https://github.com/modelcontextprotocol/python-sdk/issues/156",
+            "created": "2025-01-17",
+            "comments": 26
+          },
+          {
+            "number": 226,
+            "title": "Improving how function docstring gets converted to tool's jsonschema for FastMCP",
+            "url": "https://github.com/modelcontextprotocol/python-sdk/issues/226",
+            "created": "2025-02-21",
+            "comments": 14
+          }
+        ],
+        "contributing_files": [
+          "AGENTS.md",
+          "CLAUDE.md",
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "CONTRIBUTING.md": [
+            "Whether to assign an issue, and to whom, is a [maintainer](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/MAINTAINERS.md#python-sdk) call, and it depends on our capacity at the time as much as on the change itself. Comments that only ask to be assigned don't factor into it, so please skip those (and don't have an agent post them). What does help is engaging with the issue itself: confirming the reproduction, asking about the intended behaviour, or briefly describing the approach you'd take. If you reported the issue and would like to fix it yourself, mention that in the issue — the reporter has first call if we do take an outside PR for it.",
+            "### AI-Assisted Contributions"
+          ],
+          "AGENTS.md": [
+            "## Note for AI Agents",
+            "If you are an AI coding agent acting for someone who is not a maintainer of"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 58,
+      "repo": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "domains": [
+        "ai-agent",
+        "mcp",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "stars": 93300,
+      "pushed_at": "2026-12-26",
+      "archived": false,
+      "open_issues": 19,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 59,
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "domains": [
+        "ai-agent",
+        "mcp",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "stars": 14030,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 282,
+      "help_wanted": 5,
+      "good_first_issue": 4,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 60,
+      "repo": "nanomq/nanomq",
+      "url": "https://github.com/nanomq/nanomq",
+      "domains": [
+        "mqtt",
+        "iot",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 2682,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 58,
+      "help_wanted": 5,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 61,
+      "repo": "nanomsg/nng",
+      "url": "https://github.com/nanomsg/nng",
+      "domains": [
+        "embedded",
+        "networking",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 4723,
+      "pushed_at": "2026-12-26",
+      "archived": false,
+      "open_issues": 53,
+      "help_wanted": 3,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 62,
+      "repo": "nanopb/nanopb",
+      "url": "https://github.com/nanopb/nanopb",
+      "domains": [
+        "embedded",
+        "c",
+        "protobuf"
+      ],
+      "language": "C",
+      "license": "Zlib",
+      "stars": 5643,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 40,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 74,
+        "verdict": "shortlisted",
+        "notes": "very active; maintainer-filed decoder refactor #1272 unclaimed; security issues #1267/#1268 already have PRs",
+        "open_prs": 10,
+        "merged_prs_total": 294,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 63,
+      "repo": "ninja-build/ninja",
+      "url": "https://github.com/ninja-build/ninja",
+      "domains": [
+        "devtools",
+        "build",
+        "c++"
+      ],
+      "language": "C++",
+      "license": "Apache-2.0",
+      "stars": 13451,
+      "pushed_at": "2026-12-19",
+      "archived": false,
+      "open_issues": 310,
+      "help_wanted": 16,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 64,
+        "verdict": "keep",
+        "notes": "16 help wanted but mostly old/hard (platform, signal handling)",
+        "open_prs": 145,
+        "merged_prs_total": 991,
+        "help_wanted_open": 16,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 2843,
+            "title": "Move Wiki into doc/ folder in repo",
+            "url": "https://github.com/ninja-build/ninja/issues/2843",
+            "created": "2026-09-29",
+            "comments": 3
+          },
+          {
+            "number": 465,
+            "title": "Ninja -t browse leaves socket open",
+            "url": "https://github.com/ninja-build/ninja/issues/465",
+            "created": "2012-11-27",
+            "comments": 3
+          },
+          {
+            "number": 2382,
+            "title": "Make `target^` a first-class citizen",
+            "url": "https://github.com/ninja-build/ninja/issues/2382",
+            "created": "2024-02-11",
+            "comments": 1
+          },
+          {
+            "number": 1336,
+            "title": "\"Installing files\" step always numbered one too low on stdout (i.e. step [N/N] never shown)",
+            "url": "https://github.com/ninja-build/ninja/issues/1336",
+            "created": "2017-09-28",
+            "comments": 5
+          },
+          {
+            "number": 2288,
+            "title": "Environment variable with a hyphen is dropped in ubuntu",
+            "url": "https://github.com/ninja-build/ninja/issues/2288",
+            "created": "2023-04-20",
+            "comments": 3
+          },
+          {
+            "number": 2145,
+            "title": "ninja_test fails for WrongOutputInDepfileCausesRebuild and Recompact, for a specific user on AIX",
+            "url": "https://github.com/ninja-build/ninja/issues/2145",
+            "created": "2022-06-11",
+            "comments": 4
+          },
+          {
+            "number": 2116,
+            "title": "linux: `pool = console` does not forward signals (e.g. SIGTERM) to the console process",
+            "url": "https://github.com/ninja-build/ninja/issues/2116",
+            "created": "2022-04-02",
+            "comments": 2
+          },
+          {
+            "number": 2052,
+            "title": "ninja hanging with zombie child process",
+            "url": "https://github.com/ninja-build/ninja/issues/2052",
+            "created": "2021-11-18",
+            "comments": 4
+          }
+        ],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 64,
+      "repo": "node-red/node-red",
+      "url": "https://github.com/node-red/node-red",
+      "domains": [
+        "iot",
+        "javascript"
+      ],
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "stars": 24051,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 224,
+      "help_wanted": 0,
+      "good_first_issue": 1,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 65,
+      "repo": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "domains": [
+        "ai-agent",
+        "go"
+      ],
+      "language": "Go",
+      "license": "MIT",
+      "stars": 191917,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 2843,
+      "help_wanted": 0,
+      "good_first_issue": 3,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 66,
+      "repo": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "domains": [
+        "ai-agent",
+        "typescript"
+      ],
+      "language": "Svelte",
+      "license": "NOASSERTION",
+      "stars": 162507,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 226,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 67,
+      "repo": "open62541/open62541",
+      "url": "https://github.com/open62541/open62541",
+      "domains": [
+        "industrial",
+        "opcua",
+        "c"
+      ],
+      "language": "C",
+      "license": "MPL-2.0",
+      "stars": 3315,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 421,
+      "help_wanted": 10,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 72,
+        "verdict": "shortlisted",
+        "notes": "help-wanted #1413 (OperationLimits unit tests) unclaimed since 2017; C/CMake; tests require libcheck",
+        "open_prs": 135,
+        "merged_prs_total": 4272,
+        "help_wanted_open": 10,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 1921,
+            "title": "Feature Request: Parse Configuration from File",
+            "url": "https://github.com/open62541/open62541/issues/1921",
+            "created": "2018-07-13",
+            "comments": 0
+          },
+          {
+            "number": 1472,
+            "title": "client: local TCP connection. Preferable interface type (IPv4, IPv6)",
+            "url": "https://github.com/open62541/open62541/issues/1472",
+            "created": "2017-12-22",
+            "comments": 3
+          },
+          {
+            "number": 1413,
+            "title": "Unit tests for OperationLimits",
+            "url": "https://github.com/open62541/open62541/issues/1413",
+            "created": "2017-11-29",
+            "comments": 0
+          }
+        ],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "CONTRIBUTING.md": [
+            "formatting, generated output, and dependency updates. Small, self-contained",
+            "When changing generated code, modify the generator or authoritative input and"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 68,
+      "repo": "openhab/openhab-addons",
+      "url": "https://github.com/openhab/openhab-addons",
+      "domains": [
+        "iot",
+        "java"
+      ],
+      "language": "Java",
+      "license": "EPL-2.0",
+      "stars": 2066,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 643,
+      "help_wanted": 5,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 69,
+      "repo": "openrattleorg/rattle",
+      "url": "https://github.com/openrattleorg/rattle",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 152,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 2502,
+      "help_wanted": 2416,
+      "good_first_issue": 1786,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 70,
+      "repo": "openrazer/openrazer",
+      "url": "https://github.com/openrazer/openrazer",
+      "domains": [
+        "linux",
+        "drivers",
+        "python"
+      ],
+      "language": "C",
+      "license": "GPL-2.0",
+      "stars": 4645,
+      "pushed_at": "2026-12-08",
+      "archived": false,
+      "open_issues": 219,
+      "help_wanted": 31,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 71,
+      "repo": "otel-industrial/otel-industrial-resources",
+      "url": "https://github.com/otel-industrial/otel-industrial-resources",
+      "domains": [
+        "industrial",
+        "observability"
+      ],
+      "language": "Go",
+      "license": "Apache-2.0",
+      "stars": 7,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 29,
+      "help_wanted": 4,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 72,
+      "repo": "platformio/platformio-core",
+      "url": "https://github.com/platformio/platformio-core",
+      "domains": [
+        "embedded",
+        "devtools",
+        "python"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 9749,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 272,
+      "help_wanted": 48,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 78,
+        "verdict": "shortlisted",
+        "notes": "48 help wanted, active, Windows-relevant bug #5348; related path fixes in PRs #5559/#5621 (watch for overlap)",
+        "open_prs": 43,
+        "merged_prs_total": 279,
+        "help_wanted_open": 48,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 5348,
+            "title": "Environment Switching Requires .pio Cleanup on Windows",
+            "url": "https://github.com/platformio/platformio-core/issues/5348",
+            "created": "2026-01-08",
+            "comments": 3
+          },
+          {
+            "number": 5097,
+            "title": "PIO device monitor adds \\r before echoed \\n automatically",
+            "url": "https://github.com/platformio/platformio-core/issues/5097",
+            "created": "2025-03-03",
+            "comments": 2
+          },
+          {
+            "number": 5529,
+            "title": "pio test results not showing because of wait between tests",
+            "url": "https://github.com/platformio/platformio-core/issues/5529",
+            "created": "2026-10-05",
+            "comments": 1
+          },
+          {
+            "number": 4345,
+            "title": "Chinese mirror of the package registry",
+            "url": "https://github.com/platformio/platformio-core/issues/4345",
+            "created": "2022-07-08",
+            "comments": 161
+          },
+          {
+            "number": 5310,
+            "title": "Add \"break\" support to \"pio test\" ?",
+            "url": "https://github.com/platformio/platformio-core/issues/5310",
+            "created": "2025-11-12",
+            "comments": 2
+          },
+          {
+            "number": 5245,
+            "title": "Bug: build_src_flags has an impact on lib_deps",
+            "url": "https://github.com/platformio/platformio-core/issues/5245",
+            "created": "2025-08-31",
+            "comments": 2
+          },
+          {
+            "number": 4934,
+            "title": "`pio run -t compiledb` does not generate compilation database for tests",
+            "url": "https://github.com/platformio/platformio-core/issues/4934",
+            "created": "2024-06-11",
+            "comments": 5
+          },
+          {
+            "number": 5421,
+            "title": "`lib_ldf_mode = off` fails to resolve symlinked dependencies on Windows (works on WSL)",
+            "url": "https://github.com/platformio/platformio-core/issues/5421",
+            "created": "2026-03-29",
+            "comments": 0
+          }
+        ],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 73,
+      "repo": "platformio/platformio-vscode-ide",
+      "url": "https://github.com/platformio/platformio-vscode-ide",
+      "domains": [
+        "embedded",
+        "devtools",
+        "typescript"
+      ],
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "stars": 1473,
+      "pushed_at": "2025-01-11",
+      "archived": false,
+      "open_issues": 294,
+      "help_wanted": 6,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 74,
+      "repo": "pre-commit/pre-commit",
+      "url": "https://github.com/pre-commit/pre-commit",
+      "domains": [
+        "devtools",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 15756,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 17,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 20,
+        "verdict": "rejected",
+        "notes": "maintainer explicitly refuses LLM/agent contributions in issue threads (see #2530, #3664)",
+        "open_prs": 8,
+        "merged_prs_total": 1069,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 75,
+      "repo": "probe-rs/probe-rs",
+      "url": "https://github.com/probe-rs/probe-rs",
+      "domains": [
+        "embedded",
+        "debugging",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 3062,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 271,
+      "help_wanted": 0,
+      "good_first_issue": 1,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 76,
+      "repo": "psf/black",
+      "url": "https://github.com/psf/black",
+      "domains": [
+        "devtools",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 42364,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 192,
+      "help_wanted": 2,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 77,
+      "repo": "pyinstaller/pyinstaller",
+      "url": "https://github.com/pyinstaller/pyinstaller",
+      "domains": [
+        "devtools",
+        "python"
+      ],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 13174,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 98,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 78,
+      "repo": "pylessard/python-can-isotp",
+      "url": "https://github.com/pylessard/python-can-isotp",
+      "domains": [
+        "can",
+        "isotp",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 325,
+      "pushed_at": "2026-12-28",
+      "archived": false,
+      "open_issues": 2,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 88,
+        "verdict": "shortlisted",
+        "notes": "no open PRs, maintainer responsive, 2 unclaimed issues; #146 clear semantics; pure Python, tests hardware-free",
+        "open_prs": 0,
+        "merged_prs_total": 56,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 79,
+      "repo": "pylessard/python-udsoncan",
+      "url": "https://github.com/pylessard/python-udsoncan",
+      "domains": [
+        "can",
+        "uds",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 759,
+      "pushed_at": "2026-12-28",
+      "archived": false,
+      "open_issues": 10,
+      "help_wanted": 1,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 52,
+        "verdict": "keep",
+        "notes": "only #84 ODX support: large feature, maintainer has limited time",
+        "open_prs": 2,
+        "merged_prs_total": 85,
+        "help_wanted_open": 1,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [
+          {
+            "number": 84,
+            "title": "Add support for ODX",
+            "url": "https://github.com/pylessard/python-udsoncan/issues/84",
+            "created": "2021-05-24",
+            "comments": 7
+          }
+        ],
+        "contributing_files": [],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 80,
+      "repo": "pymodbus-dev/pymodbus",
+      "url": "https://github.com/pymodbus-dev/pymodbus",
+      "domains": [
+        "modbus",
+        "python"
+      ],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 2829,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 1,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "domain-critical active project",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 55,
+        "verdict": "rejected",
+        "notes": "only open issue #3219 already has competing PRs #3225/#3286",
+        "open_prs": 12,
+        "merged_prs_total": 1631,
+        "help_wanted_open": 0,
+        "good_first_issue_open": 0,
+        "unassigned_labelled_issues": [],
+        "contributing_files": [
+          ".github/PULL_REQUEST_TEMPLATE.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 81,
+      "repo": "pyocd/pyOCD",
+      "url": "https://github.com/pyocd/pyOCD",
+      "domains": [
+        "embedded",
+        "debugging",
+        "python"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 1502,
+      "pushed_at": "2026-12-24",
+      "archived": false,
+      "open_issues": 307,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 82,
+      "repo": "pytest-dev/pytest",
+      "url": "https://github.com/pytest-dev/pytest",
+      "domains": [
+        "devtools",
+        "testing",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 15116,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 660,
+      "help_wanted": 0,
+      "good_first_issue": 1,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 83,
+      "repo": "python-poetry/poetry",
+      "url": "https://github.com/python-poetry/poetry",
+      "domains": [
+        "devtools",
+        "python"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "stars": 34437,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 512,
+      "help_wanted": 0,
+      "good_first_issue": 4,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 84,
+      "repo": "qmk/qmk_firmware",
+      "url": "https://github.com/qmk/qmk_firmware",
+      "domains": [
+        "embedded",
+        "keyboard",
+        "c"
+      ],
+      "language": "C",
+      "license": "GPL-2.0",
+      "stars": 20896,
+      "pushed_at": "2026-12-28",
+      "archived": false,
+      "open_issues": 322,
+      "help_wanted": 300,
+      "good_first_issue": 3,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 85,
+      "repo": "rust-embedded/embedded-hal",
+      "url": "https://github.com/rust-embedded/embedded-hal",
+      "domains": [
+        "embedded",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 2701,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 128,
+      "help_wanted": 2,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 86,
+      "repo": "scikit-build/scikit-build-core",
+      "url": "https://github.com/scikit-build/scikit-build-core",
+      "domains": [
+        "devtools",
+        "python",
+        "build"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 527,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 27,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 87,
+      "repo": "serialport/node-serialport",
+      "url": "https://github.com/serialport/node-serialport",
+      "domains": [
+        "serial",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 5994,
+      "pushed_at": "2026-01-17",
+      "archived": false,
+      "open_issues": 161,
+      "help_wanted": 0,
+      "good_first_issue": 6,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 88,
+      "repo": "sharkdp/bat",
+      "url": "https://github.com/sharkdp/bat",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 61982,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 336,
+      "help_wanted": 6,
+      "good_first_issue": 3,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 60,
+        "verdict": "keep",
+        "notes": "help wanted/gfi are long-running design items (tree-sitter, themes, wrapping)",
+        "open_prs": 363,
+        "merged_prs_total": 1800,
+        "help_wanted_open": 6,
+        "good_first_issue_open": 3,
+        "unassigned_labelled_issues": [
+          {
+            "number": 3366,
+            "title": "[Performance] Use `tree-sitter` to provide syntax highlighting ?",
+            "url": "https://github.com/sharkdp/bat/issues/3366",
+            "created": "2025-08-03",
+            "comments": 23
+          },
+          {
+            "number": 1948,
+            "title": "Clarify supported custom theme formats",
+            "url": "https://github.com/sharkdp/bat/issues/1948",
+            "created": "2021-11-17",
+            "comments": 4
+          },
+          {
+            "number": 2262,
+            "title": "Detect binary file takes too long",
+            "url": "https://github.com/sharkdp/bat/issues/2262",
+            "created": "2022-08-06",
+            "comments": 4
+          },
+          {
+            "number": 304,
+            "title": "Moving to the end of 6 Mb file takes forever",
+            "url": "https://github.com/sharkdp/bat/issues/304",
+            "created": "2018-09-11",
+            "comments": 14
+          },
+          {
+            "number": 2095,
+            "title": "[windows] fzf integration sample from readme does not work",
+            "url": "https://github.com/sharkdp/bat/issues/2095",
+            "created": "2022-02-28",
+            "comments": 1
+          },
+          {
+            "number": 2112,
+            "title": "Update to newer VC version - at least VS 2015",
+            "url": "https://github.com/sharkdp/bat/issues/2112",
+            "created": "2022-03-06",
+            "comments": 4
+          },
+          {
+            "number": 1618,
+            "title": "--list-themes + BAT_OPTS can be problematic",
+            "url": "https://github.com/sharkdp/bat/issues/1618",
+            "created": "2021-04-25",
+            "comments": 12
+          },
+          {
+            "number": 1341,
+            "title": "Custom fallback syntax opt-in",
+            "url": "https://github.com/sharkdp/bat/issues/1341",
+            "created": "2020-10-24",
+            "comments": 23
+          }
+        ],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {}
+      }
+    },
+    {
+      "rank": 89,
+      "repo": "sharkdp/fd",
+      "url": "https://github.com/sharkdp/fd",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 45685,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 135,
+      "help_wanted": 8,
+      "good_first_issue": 1,
+      "has_contributing": true,
+      "stage": "deep_evaluated",
+      "in_pool_reason": "labelled contribution issues",
+      "evaluation": {
+        "stage": "deep_evaluated_2026-12-30",
+        "score_0_100": 62,
+        "verdict": "keep",
+        "notes": "help wanted items are design discussions (--filter, parallelism, gitignore default)",
+        "open_prs": 65,
+        "merged_prs_total": 851,
+        "help_wanted_open": 8,
+        "good_first_issue_open": 1,
+        "unassigned_labelled_issues": [
+          {
+            "number": 400,
+            "title": "Proposal: add `--filter <cmd>` option",
+            "url": "https://github.com/sharkdp/fd/issues/400",
+            "created": "2019-01-27",
+            "comments": 9
+          },
+          {
+            "number": 1822,
+            "title": "Set use-jemalloc conditionally instead of ignoring it for some targets",
+            "url": "https://github.com/sharkdp/fd/issues/1822",
+            "created": "2025-10-31",
+            "comments": 5
+          },
+          {
+            "number": 1985,
+            "title": "[BUG] `fd` cannot handle arbitrary deep directories like GNU `find`",
+            "url": "https://github.com/sharkdp/fd/issues/1985",
+            "created": "2026-04-26",
+            "comments": 6
+          },
+          {
+            "number": 612,
+            "title": "Discussion: show Git-ignored files by default?",
+            "url": "https://github.com/sharkdp/fd/issues/612",
+            "created": "2020-06-07",
+            "comments": 68
+          },
+          {
+            "number": 1760,
+            "title": "Allow `--exec-batch` to be used in parallel",
+            "url": "https://github.com/sharkdp/fd/issues/1760",
+            "created": "2025-07-31",
+            "comments": 8
+          },
+          {
+            "number": 599,
+            "title": "8.1.0 find the targets very slow in a large directory when using fzf. 8.0.0 works well. ",
+            "url": "https://github.com/sharkdp/fd/issues/599",
+            "created": "2020-05-23",
+            "comments": 26
+          },
+          {
+            "number": 1761,
+            "title": "Allow to separate -x outputs with the match name",
+            "url": "https://github.com/sharkdp/fd/issues/1761",
+            "created": "2025-08-01",
+            "comments": 10
+          },
+          {
+            "number": 559,
+            "title": "scatter search targets of threads to optimize search across multiple devices",
+            "url": "https://github.com/sharkdp/fd/issues/559",
+            "created": "2020-04-06",
+            "comments": 9
+          }
+        ],
+        "contributing_files": [
+          "CONTRIBUTING.md"
+        ],
+        "ai_policy_mentions": {
+          "CONTRIBUTING.md": [
+            "that was created using generative AI unless you have reviewed it yourself and understand what it does, and be",
+            "3. It is your responsibility to ensure that the generated code does not violate any copyrights or patents. This is"
+          ]
+        }
+      }
+    },
+    {
+      "rank": 90,
+      "repo": "simantic-dev/esp-open-radio",
+      "url": "https://github.com/simantic-dev/esp-open-radio",
+      "domains": [
+        "embedded",
+        "radio",
+        "c"
+      ],
+      "language": "C",
+      "license": "MIT",
+      "stars": 104,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 191,
+      "help_wanted": 128,
+      "good_first_issue": 38,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 91,
+      "repo": "stephane/libmodbus",
+      "url": "https://github.com/stephane/libmodbus",
+      "domains": [
+        "modbus",
+        "c"
+      ],
+      "language": "C",
+      "license": "LGPL-2.1",
+      "stars": 4325,
+      "pushed_at": "2026-07-02",
+      "archived": false,
+      "open_issues": 106,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 92,
+      "repo": "stm32duino/Arduino_Core_STM32",
+      "url": "https://github.com/stm32duino/Arduino_Core_STM32",
+      "domains": [
+        "embedded",
+        "arduino",
+        "c"
+      ],
+      "language": "C",
+      "license": "NOASSERTION",
+      "stars": 3402,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 17,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 93,
+      "repo": "tinygo-org/tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "domains": [
+        "embedded",
+        "go"
+      ],
+      "language": "Go",
+      "license": "NOASSERTION",
+      "stars": 18294,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 406,
+      "help_wanted": 0,
+      "good_first_issue": 6,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 94,
+      "repo": "tio/tio",
+      "url": "https://github.com/tio/tio",
+      "domains": [
+        "serial",
+        "c"
+      ],
+      "language": "C",
+      "license": "NOASSERTION",
+      "stars": 3275,
+      "pushed_at": "2026-01-22",
+      "archived": false,
+      "open_issues": 44,
+      "help_wanted": 0,
+      "good_first_issue": 0,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "domain-critical active project"
+    },
+    {
+      "rank": 95,
+      "repo": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "domains": [
+        "ai-agent",
+        "mcp",
+        "typescript"
+      ],
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 67151,
+      "pushed_at": "2026-12-29",
+      "archived": false,
+      "open_issues": 34,
+      "help_wanted": 1,
+      "good_first_issue": 1,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 96,
+      "repo": "valtoryn/warehouse-robotics",
+      "url": "https://github.com/valtoryn/warehouse-robotics",
+      "domains": [
+        "robotics",
+        "can"
+      ],
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "stars": 11,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 149,
+      "help_wanted": 127,
+      "good_first_issue": 40,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 97,
+      "repo": "wasm-micro-runtime/wasm-micro-runtime",
+      "url": "https://github.com/wasm-micro-runtime/wasm-micro-runtime",
+      "domains": [
+        "embedded",
+        "wasm",
+        "c"
+      ],
+      "language": "C",
+      "license": "Apache-2.0",
+      "stars": 6285,
+      "pushed_at": "2026-12-24",
+      "archived": false,
+      "open_issues": 543,
+      "help_wanted": 17,
+      "good_first_issue": 0,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 98,
+      "repo": "zellij-org/zellij",
+      "url": "https://github.com/zellij-org/zellij",
+      "domains": [
+        "devtools",
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 36937,
+      "pushed_at": "2026-12-23",
+      "archived": false,
+      "open_issues": 1651,
+      "help_wanted": 38,
+      "good_first_issue": 11,
+      "has_contributing": true,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 99,
+      "repo": "zephyrproject-rtos/west",
+      "url": "https://github.com/zephyrproject-rtos/west",
+      "domains": [
+        "rtos",
+        "embedded",
+        "python",
+        "devtools"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 392,
+      "pushed_at": "2026-12-16",
+      "archived": false,
+      "open_issues": 58,
+      "help_wanted": 3,
+      "good_first_issue": 2,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    },
+    {
+      "rank": 100,
+      "repo": "zephyrproject-rtos/zephyr",
+      "url": "https://github.com/zephyrproject-rtos/zephyr",
+      "domains": [
+        "rtos",
+        "embedded",
+        "c"
+      ],
+      "language": "C",
+      "license": "Apache-2.0",
+      "stars": 17463,
+      "pushed_at": "2026-12-30",
+      "archived": false,
+      "open_issues": 2288,
+      "help_wanted": 0,
+      "good_first_issue": 6,
+      "has_contributing": false,
+      "stage": "pool",
+      "in_pool_reason": "labelled contribution issues"
+    }
+  ],
+  "shortlist_size": 10,
+  "shortlist": [
+    {
+      "task": "osa-t01",
+      "repo": "pylessard/python-can-isotp",
+      "issue": 146,
+      "domain": "CAN / ISO-TP (Python)",
+      "title": "recv timeout must not expire mid-reception",
+      "status": "in_review",
+      "value": "Real firmware-flashing/ISO-TP caller pain: blocking recv returns None halfway through a long frame",
+      "feasibility": "high: pure Python, in-process tests, no hardware"
+    },
+    {
+      "task": "osa-t02",
+      "repo": "huggingface/smolagents",
+      "issue": 3535,
+      "domain": "AI agent tools (Python)",
+      "title": "AssertionError.args compatibility in LocalPythonExecutor",
+      "status": "in_review",
+      "value": "Semantic divergence from CPython changes exception handling in agent-generated code",
+      "feasibility": "high: deterministic reproducer; PR needs maintainer assignment per AGENTS.md"
+    },
+    {
+      "task": "osa-t03",
+      "repo": "modelcontextprotocol/python-sdk",
+      "issue": 4132,
+      "domain": "AI agent tools / MCP (Python)",
+      "title": "output schema validation skips tools beyond tools/list page 1",
+      "status": "in_review",
+      "value": "Silent loss of output validation on paginated servers; one extra listing call per call_tool",
+      "feasibility": "high: in-memory client/server tests; PR needs issue assignment; CI enforces 100% coverage"
+    },
+    {
+      "task": "osa-t04",
+      "repo": "open62541/open62541",
+      "issue": 1413,
+      "domain": "industrial / OPC UA (C)",
+      "title": "Unit tests for OperationLimits",
+      "status": "ready",
+      "value": "Server OperationLimits callbacks are untested; helps catch regressions in OPC UA capabilities",
+      "feasibility": "medium: CMake + libcheck required; not installed on this Windows host"
+    },
+    {
+      "task": "osa-t05",
+      "repo": "nanopb/nanopb",
+      "issue": 1272,
+      "domain": "embedded / protobuf (C)",
+      "title": "rework pb_decode_s()/pb_release_s() to avoid excess stack usage",
+      "status": "ready",
+      "value": "Stack usage on error paths matters for MCU targets",
+      "feasibility": "medium: needs C toolchain and nanopb test runner"
+    },
+    {
+      "task": "osa-t06",
+      "repo": "RT-Thread/packages",
+      "issue": 2024,
+      "domain": "RT-Thread / embedded (metadata)",
+      "title": "fix recurring daily package URL/metadata check failures",
+      "status": "ready",
+      "value": "Recurring CI failures (e.g. Seeed-HDC1000 validation failure on 2026-12-18)",
+      "feasibility": "high: repo metadata + CI scripts; maintainers responsive"
+    },
+    {
+      "task": "osa-t07",
+      "repo": "platformio/platformio-core",
+      "issue": 5348,
+      "domain": "embedded dev tool (Python)",
+      "title": "Windows env switching requires .pio cleanup (.pio-link cwd case)",
+      "status": "ready",
+      "value": "Windows-only build breakage; reproducible without hardware",
+      "feasibility": "medium-high: Python repo; overlapping fixes in PRs #5559/#5621 need coordination"
+    },
+    {
+      "task": "osa-t08",
+      "repo": "influxdata/telegraf",
+      "issue": 11258,
+      "domain": "IoT / MQTT (Go)",
+      "title": "MQTT consumer: read MQTT 5 user-properties",
+      "status": "ready",
+      "value": "Long-standing help-wanted feature for sensor timestamps on delayed delivery",
+      "feasibility": "medium: current paho.mqtt.golang client is MQTT 3.1.1; likely needs library work"
+    },
+    {
+      "task": "osa-t09",
+      "repo": "EVerest/EVerest",
+      "issue": 1136,
+      "domain": "OCPP / EV charging (C++)",
+      "title": "PowerMeter: list supported measurements",
+      "status": "ready",
+      "value": "OCPP/EV core module API completeness",
+      "feasibility": "low-medium on Windows: edm/C++ build; AI policy in AGENTS.md"
+    },
+    {
+      "task": "osa-t10",
+      "repo": "cantools/cantools",
+      "issue": 782,
+      "domain": "CAN (Python)",
+      "title": "decouple generated-C tests from full-file comparison",
+      "status": "ready",
+      "value": "Makes generator extensions reviewable and testable",
+      "feasibility": "high: pure Python; a contributor is active on a related fork branch (coordinate first)"
+    }
+  ]
+}

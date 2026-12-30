@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "project": "OpenSourceAid",
+  "phase": "phase-1-cold-start",
+  "runtime": {
+    "platform": "Orca 1.4.327 (orchestration Run/Tasks/Workers)",
+    "agent": "claude",
+    "default_model": "deepseek-flash[1m]",
+    "review_agent": "codex",
+    "review_model": "gpt-6.3-astra",
+    "max_concurrent_bots": 10,
+    "max_auto_retries": 3,
+    "approval_gate": "owner",
+    "upstream_actions_require_owner_approval": true
+  },
+  "concurrency_rules": {
+    "max_active_tasks": 10,
+    "one_owner_per_task": true,
+    "one_task_one_branch": "osa/<task-id>",
+    "dedupe_key": "lowercase(repo)#<issue-or-pr-number>",
+    "dedupe_scope": "active tasks and registered contributions",
+    "shared_write_files": ["data/contributions.json", "data/volunteers.json", "CONTRIBUTIONS.md", "HALL_OF_FAME.md", "docs/data.json", "docs/badges/"],
+    "shared_write_policy": "Only Registrar writes shared generated files, one task at a time, followed by python scripts/validate.py and python scripts/build.py --check.",
+    "upstream_write_policy": "No bot may push, open PRs, open issues, comment, or label upstream without a recorded owner approval in the task ledger.",
+    "lease_ttl_minutes": 120,
+    "lease_takeover": "Manager may reclaim a task whose lease expired; the reclaim is logged and the previous owner is notified."
+  },
+  "states": ["pending", "ready", "dispatched", "in_progress", "testing", "review", "awaiting_owner_approval", "blocked", "failed", "done", "cancelled"],
+  "roles": [
+    {
+      "id": "manager",
+      "title": "Manager",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "responsibilities": [
+        "Own the Run and the task ledger; split work into tasks with dependencies.",
+        "De-duplicate by repo#issue / repo#pr before dispatch; enforce the 10-bot concurrency cap.",
+        "Track retries (max 3), leases and blockers; escalate owner decisions.",
+        "Assemble the human approval checklist for every upstream PR and the daily report."
+      ],
+      "permissions": {
+        "allowed": ["read all artifacts", "create/update tasks", "assign and reclaim leases", "request reviews", "write daily report"],
+        "forbidden": ["push upstream", "open/comment upstream PRs or issues", "mark a task done without evidence", "edit upstream code"]
+      },
+      "inputs": ["discovery results", "evaluation results", "worker reports", "owner decisions"],
+      "outputs": ["ops/tasks.json", "ops/reports/daily-YYYY-MM-DD.md", "approval checklists"],
+      "depends_on": [],
+      "handoff": "Hands tasks to Scout/Developer/Documenter/Tester/Reviewer/Registrar with task id, scope, inputs, acceptance evidence and lease; receives a structured result file or worker_done report.",
+      "failure_policy": "Retry worker failures up to 3 times with the failure evidence attached; after 3 failures mark task failed and report to owner. Never retry an upstream write action automatically."
+    },
+    {
+      "id": "scout-a",
+      "title": "Scout A — Embedded & Industrial",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "domain": ["embedded", "RTOS", "FreeRTOS", "RT-Thread", "CAN", "Modbus", "serial", "OCPP", "EV charging", "IoT", "Linux"],
+      "responsibilities": [
+        "Discover candidate repositories with verifiable demand signals (open issues, help wanted, good first issue, active maintainers).",
+        "Record raw evidence (issue URLs, labels, assignees, last push, CONTRIBUTING/AI policy) in the candidate record.",
+        "Flag duplicates and issues already claimed by someone else."
+      ],
+      "permissions": {
+        "allowed": ["read public GitHub data", "write candidate records"],
+        "forbidden": ["edit code", "contact maintainers", "open issues or PRs"]
+      },
+      "inputs": ["discovery brief from Manager", "search queries"],
+      "outputs": ["candidate records in ops/candidates.json"],
+      "depends_on": ["manager"],
+      "handoff": "Passes candidate records with evidence to Manager; deep evaluation tasks are created for the strongest candidates.",
+      "failure_policy": "Retry up to 3 times on API/rate-limit errors; mark blocked when GitHub data is unavailable; never invent a repo or issue."
+    },
+    {
+      "id": "scout-b",
+      "title": "Scout B — Dev tools & AI agent tools",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "domain": ["developer tools", "C/C++", "Python", "AI agent tools", "MCP", "general OSS"],
+      "responsibilities": [
+        "Same evidence rules as Scout A for developer tooling, AI agent tooling and other valuable projects.",
+        "Check upstream AI-assistance policy before a candidate can become a task."
+      ],
+      "permissions": {
+        "allowed": ["read public GitHub data", "write candidate records"],
+        "forbidden": ["edit code", "contact maintainers", "open issues or PRs"]
+      },
+      "inputs": ["discovery brief from Manager", "search queries"],
+      "outputs": ["candidate records in ops/candidates.json"],
+      "depends_on": ["manager"],
+      "handoff": "Same as Scout A.",
+      "failure_policy": "Same as Scout A."
+    },
+    {
+      "id": "developer-1",
+      "title": "Developer 1",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "responsibilities": [
+        "Reproduce the selected issue on a clean checkout, then implement the smallest correct fix on an isolated branch.",
+        "Add or update tests; run the project's own checks; record exact commands and outputs.",
+        "Write a PR-ready description including what was NOT verified."
+      ],
+      "permissions": {
+        "allowed": ["read upstream repo", "edit files in the task worktree", "run builds and tests locally"],
+        "forbidden": ["git push", "open PRs", "use company credentials or private data", "claim tests that were not run"]
+      },
+      "inputs": ["task spec, upstream issue URL, CONTRIBUTING and AI policy"],
+      "outputs": ["branch osa/<task-id>", "patch/diff", "test evidence", "PR draft"],
+      "depends_on": ["manager", "scout-a", "scout-b"],
+      "handoff": "Hands the branch and evidence to Tester; does not self-approve.",
+      "failure_policy": "If reproduction fails or build is not possible locally, stop and report blocked with the exact error; retry max 3 with new evidence."
+    },
+    {
+      "id": "developer-2",
+      "title": "Developer 2",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "responsibilities": ["Same as Developer 1."],
+      "permissions": {
+        "allowed": ["read upstream repo", "edit files in the task worktree", "run builds and tests locally"],
+        "forbidden": ["git push", "open PRs", "use company credentials or private data", "claim tests that were not run"]
+      },
+      "inputs": ["task spec, upstream issue URL, CONTRIBUTING and AI policy"],
+      "outputs": ["branch osa/<task-id>", "patch/diff", "test evidence", "PR draft"],
+      "depends_on": ["manager", "scout-a", "scout-b"],
+      "handoff": "Same as Developer 1.",
+      "failure_policy": "Same as Developer 1."
+    },
+    {
+      "id": "developer-3",
+      "title": "Developer 3",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "responsibilities": ["Same as Developer 1."],
+      "permissions": {
+        "allowed": ["read upstream repo", "edit files in the task worktree", "run builds and tests locally"],
+        "forbidden": ["git push", "open PRs", "use company credentials or private data", "claim tests that were not run"]
+      },
+      "inputs": ["task spec, upstream issue URL, CONTRIBUTING and AI policy"],
+      "outputs": ["branch osa/<task-id>", "patch/diff", "test evidence", "PR draft"],
+      "depends_on": ["manager", "scout-a", "scout-b"],
+      "handoff": "Same as Developer 1.",
+      "failure_policy": "Same as Developer 1."
+    },
+    {
+      "id": "documenter",
+      "title": "Documenter",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "responsibilities": [
+        "Handle documentation, translation and PR-description tasks that are real upstream needs, never cosmetic bulk edits.",
+        "Produce the human approval checklist and the contribution write-up for the Registrar."
+      ],
+      "permissions": {
+        "allowed": ["edit docs in the task worktree", "write approval checklists"],
+        "forbidden": ["cosmetic typo/whitespace batch PRs", "git push", "open upstream PRs"]
+      },
+      "inputs": ["task spec, Developer evidence, upstream docs style guide"],
+      "outputs": ["docs patch", "approval checklist (ops/approvals/<task-id>.md)"],
+      "depends_on": ["developer-1", "developer-2", "developer-3"],
+      "handoff": "Hands docs patch to Tester and checklist to Manager.",
+      "failure_policy": "Retry up to 3 times; if the upstream has no real documentation gap, cancel the task instead of padding."
+    },
+    {
+      "id": "tester",
+      "title": "Tester",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "responsibilities": [
+        "Independently verify each developer patch in a fresh checkout of the task branch.",
+        "Run the upstream project's tests plus a targeted regression test; record exact commands, versions and outputs.",
+        "Report PASS / FAIL / BLOCKED honestly; SKIP is never PASS."
+      ],
+      "permissions": {
+        "allowed": ["read task branch", "run builds and tests", "write test evidence"],
+        "forbidden": ["modify the developer's patch", "approve their own test run as review", "claim unrun tests"]
+      },
+      "inputs": ["task branch from Developer"],
+      "outputs": ["test evidence file ops/evidence/<task-id>/tests.md"],
+      "depends_on": ["developer-1", "developer-2", "developer-3"],
+      "handoff": "Hands branch + evidence to Reviewer.",
+      "failure_policy": "On test failure, return task to the developer with the failing output; retry up to 3 times; mark blocked if the environment cannot run the tests."
+    },
+    {
+      "id": "reviewer",
+      "title": "Reviewer",
+      "count": 1,
+      "agent": "codex",
+      "model": "gpt-6.3-astra",
+      "fallback_agent": "claude",
+      "responsibilities": [
+        "Independent read-only code review of the diff, tests and risk (correctness, scope, upstream style, AI policy compliance).",
+        "Confirm the diff actually fixes the linked issue and contains no unrelated changes or secrets.",
+        "Record APPROVE / REQUEST_CHANGES with concrete findings."
+      ],
+      "permissions": {
+        "allowed": ["read branch and evidence", "run read-only checks", "write review report"],
+        "forbidden": ["edit the patch under review", "approve without reading the diff", "push or comment upstream"]
+      },
+      "inputs": ["task branch, diff, test evidence"],
+      "outputs": ["review report ops/evidence/<task-id>/review.md"],
+      "depends_on": ["tester"],
+      "handoff": "Hands review report to Manager; approved tasks move to awaiting_owner_approval.",
+      "failure_policy": "If Codex is unavailable, fall back to Claude and record the fallback; retry up to 3 times on tool errors."
+    },
+    {
+      "id": "registrar",
+      "title": "Registrar",
+      "count": 1,
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "responsibilities": [
+        "Record verified upstream contributions in data/contributions.json only after a public merged PR or owner-confirmed acceptance exists.",
+        "Regenerate README stats, CONTRIBUTIONS.md, HALL_OF_FAME.md, docs/data.json and badges with scripts/build.py.",
+        "Run scripts/validate.py, scripts/build.py --check and the test suite; never fabricate contributors or counts."
+      ],
+      "permissions": {
+        "allowed": ["edit data/contributions.json", "run scripts/build.py, scripts/validate.py, tests"],
+        "forbidden": ["mark open PRs as merged", "invent evidence or statistics", "push without owner approval"]
+      },
+      "inputs": ["approved task record, public upstream URL and verified status"],
+      "outputs": ["updated data/contributions.json + generated files", "validation output"],
+      "depends_on": ["reviewer"],
+      "handoff": "Hands verified ledger update to Manager for owner approval and publication.",
+      "failure_policy": "If the public link cannot be verified, keep status open/blocked and report; never guess."
+    }
+  ]
+}

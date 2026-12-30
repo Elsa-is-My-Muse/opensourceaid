@@ -1,0 +1,10 @@
+osa-t01 was amended in place again (read-only for you): pylessard/python-can-isotp branch osa/osa-t01 is now at dfaed7b (base 762a7ff). osa-t02 (b8bcebd) and osa-t03 (ed80d14) are unchanged and already approved.
+
+Changes since d35b180:
+1. Error-handler deadlock: TransportLayer._receives_in_background() now returns self.started and threading.current_thread() is not self.main_thread. A recv(block=True, timeout=...) issued on the processing thread (e.g. in an error_handler for ConsecutiveFrameTimeoutError) no longer extends its wait, so it times out normally and the processing thread continues. Test: test_recv_from_error_handler_does_not_deadlock (40 ms CF timeout, handler calls recv(block=True, timeout=0.01), bounded wait, returns None, next transfer delivered). Fails on d35b180.
+2. Negative blocking timeouts: recv() now raises ValueError("'timeout' must be a non-negative number") when block=True and timeout < 0, before any dequeue, matching queue.Queue.get; non-blocking and zero timeout unchanged. Test: test_negative_blocking_timeout_raises_and_keeps_queued_frame (empty and populated queue; queued frame remains available). Fails on d35b180.
+3. Tests: back-to-back test now waits with the bounded _wait_active(layer) for B's start after A is delivered; added test_two_expired_readers_share_one_completed_message using real frames and two real expired readers (exactly one gets A, the other None, B stays for the next read); the staged two-reader test is kept as an extra deterministic check.
+
+Verification: python -m unittest test.test_transport_layer -> 27 tests OK (3 consecutive runs); full discovery 182 tests OK (31 platform skips). Details: G:\test\opensourceaid\ops\evidence\osa-t01\resolution.md.
+
+Please review 762a7ff..dfaed7b, update G:\test\opensourceaid\ops\evidence\osa-t01\review.md with the new verdict, and reply with it.

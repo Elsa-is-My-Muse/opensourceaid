@@ -4,22 +4,24 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **2 upstream projects**: **2 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **4 upstream projects**: **4 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 2 | 1 | 0 | 1 | 0 |
+| 4 | 1 | 0 | 3 | 0 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 2 | 1 | 0 | 1 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 4 | 1 | 0 | 3 | 0 | 0 |
 
 ## Pull request records
 
 | Date | Contributor | Project | Upstream link | Status | What was done |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-udsoncan | [link](https://github.com/pylessard/python-udsoncan/pull/323) | Open | Treat only response code 0x00 as positive and reject a 0x00 code inside a negative response. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-can-isotp | [link](https://github.com/pylessard/python-can-isotp/pull/168) | Open | Make blocking ISO-TP recv() wait for an in-progress multi-frame reception instead of timing out mid-message. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pegainfer-project/pegainfer | [link](https://github.com/pegainfer-project/pegainfer/pull/1385) | Open | Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | liuguowei4/LocalDoc | [link](https://github.com/liuguowei4/LocalDoc/pull/19) | Merged | Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list). |
 

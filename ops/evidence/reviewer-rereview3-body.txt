@@ -1,0 +1,8 @@
+osa-t01 was amended again in place (read-only for you; do not modify upstream repos): pylessard/python-can-isotp branch osa/osa-t01 is now at 10dc1d7 (base 762a7ff). osa-t02 (b8bcebd) and osa-t03 (ed80d14) are unchanged and you already approved them.
+
+What changed for osa-t01 since 63fcff4:
+- Queued payloads are tagged with the reception that produced them: multi-frame completion enqueues (payload, rx_reception_count) and single frames enqueue (payload, None), with rx_queue and the _rx_receptions deque updated together under _rx_lock. clear_rx_queue clears both.
+- recv() pops the tag when it dequeues normally (blocking/non-blocking) and, after an expired timeout during reception N, waits until that reception ends or is replaced and then takes the queued payload only if its tag is N (_take_rx_frame_of). So a completed A followed immediately by B returns A then B; an interrupting single frame (tag None) leaves its payload for the next read; a replacement First Frame leaves B for the next read.
+- Tests: spawn_reader() captures result or exception; tests assert the data key and re-raise reader errors; manual-mode test runs under bounded joins without touching the private helper. New tests: test_back_to_back_completions_return_both_messages and test_interrupting_single_frame_is_left_for_next_read. Both fail on 63fcff4 and pass on 10dc1d7. Full suite: 176 tests OK (31 platform skips); TestRecvTimeoutSingleLayer 5/5 repeat runs OK.
+
+Details: G:\test\opensourceaid\ops\evidence\osa-t01\resolution.md. Please re-review 762a7ff..10dc1d7, update G:\test\opensourceaid\ops\evidence\osa-t01\review.md with the new verdict, and reply with it.
