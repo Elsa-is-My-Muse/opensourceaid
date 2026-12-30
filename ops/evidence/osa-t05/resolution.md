@@ -1,62 +1,89 @@
 # osa-t05 — resolution of Codex review findings
 
-Upstream: nanopb/nanopb #1272 · branch `osa/osa-t05` · amended commit `a82610c` (base `87bc907`)
+Upstream: nanopb/nanopb #1272 · branch `osa/osa-t05` · amended commit `cfc6186` (base `87bc907`)
 
-## Round 1 findings (first review)
+## Round 1 findings (first review, on `28c8ef1`)
 
-### 1. High — nested release freed unrelated fields of the outer message at depth zero
+1. **High — nested release freed unrelated fields of the outer message at depth zero.** Fixed:
+   `pb_release_on_decode_error()` raises a positive depth baseline before `pb_walk()` (so the walk returns at
+   the destination boundary instead of continuing into the parent). Regression:
+   `test_NestedDelimitedNoinitError()` (`RepeatedMessage.tail = "B"` populated before the callback field; a
+   handled inner failure must keep `tail`, the field tag and the allocator state intact).
+2. **High — limited nesting budget prevented cleanup and leaked allocations.** Fixed: the helper checks
+   `pb_walk()`'s boolean result and falls back to standalone `pb_release_s()` when the active state cannot
+   finish the release. Regression: `test_NestedDelimitedNoinitLimitedDepth()` (walk `max_depth = 1`,
+   destination preloaded with 2 allocations -> zero leaks); plus a local `-DPB_MESSAGE_NESTING_MAX=1` probe
+   (`28c8ef1`: 2 allocations left; fixed: 0).
+3. **Medium — tests could not detect those regressions.** Fixed: callback records results/tags; parent state
+   and allocator counts are asserted.
 
-Fixed. `pb_release_on_decode_error()` now raises the walk depth baseline by one before running the
-release walk (`state->depth += 1`, then `-= 1` after), mirroring `pb_decode_walk_reuse()`. With a
-positive baseline, `pb_walk()` returns at the destination boundary instead of continuing into the
-parent message's fields. The helper also saves and restores `state->iter.pdata` (the
-`iter.submsg_desc`) in addition to `iter.pData` and `state->flags`, so the parent iterator is intact
-after a nested, handled failure.
+## Round 2 findings (second review, static, on `a82610c`)
 
-Regression: `test_NestedDelimitedNoinitError()` in `tests/mem_release/mem_release.c` (with
-`optional string tail = 3 [(nanopb).type = FT_POINTER]` added to `RepeatedMessage`): outer message
-`08 01 1A 01 42 12 01 10` populates `tail = "B"` before the callback field; the callback runs a
-delimited + `PB_DECODE_NOINIT` decode that fails on the length prefix and returns `true` (handled).
-Asserts: outer decode succeeds, `tail == "B"`, `subs` field tag is unchanged before/after the inner
-call, the destination's earlier `dynamic_str` was released, only the outer `tail` allocation remains,
-and releasing the outer message brings the allocator count to zero. Failed on `28c8ef1` at the
-`tag_after` check (and `tail` was lost).
+### 1. High — standalone fallback could release an uninitialized destination
 
-### 2. High — limited nesting budget prevented cleanup and leaked allocations
+When `PB_DECODE_CTX_FLAG_NOINIT` is not set and the defaults walk fails (e.g. nesting limit reached before
+entering the destination), no field has been initialized and the decode body is skipped. The fallback
+`pb_release_s()` could then hand an untouched pointer to the allocator. The top-level path already skips
+release in that situation.
 
-Fixed. The helper checks the boolean result of `pb_walk()`. If the active walk state could not finish
-the release (e.g. `max_depth` reached at the raised baseline, or insufficient stack budget), it falls
-back to standalone `pb_release_s(ctx, msgdesc, dest_struct, struct_size)`, which releases the
-destination with its own independent depth/stack budget. Partially released fields are NULL (release
-walk frees and nulls pointer fields), so the fallback completes the remaining cleanup.
+Fixed: `pb_decode_walk_reuse()` tracks `initialized` (under `#if !PB_NO_MALLOC`); when the defaults walk
+fails it clears `initialized` and skips `pb_release_on_decode_error()`, restoring the caller's state as
+before. Release still runs after a failed decode body and for NOINIT.
 
-Regression: `test_NestedDelimitedNoinitLimitedDepth()` decodes a delimited `SubMessage` with
-`dynamic_submsg[0].dynamic_str = "A"` (2 allocations), then runs the same nested-failure callback with
-the outer walk state's `max_depth` temporarily limited to 1 (emulating `PB_MESSAGE_NESTING_MAX=1`).
-Asserts inner decode fails, outer decode fails, `dest.dynamic_submsg == NULL`/count 0 and allocator
-count 0. Additional local probe compiled with `-DPB_MESSAGE_NESTING_MAX=1`: before (`28c8ef1`)
-`allocs=2, dest_count=1` (leak, exit 1); after (`a82610c`) `allocs=0, dest_count=0` (exit 0).
+Regression: `test_NestedDecodeDefaultsFailureNoRelease()` — ordinary nested decode with `max_depth = 1`
+(defaults fail), destination holds a sentinel heap allocation; asserts the inner decode fails, the callback
+ran, the sentinel is still allocated and unchanged, then frees it. Fails on `a82610c`
+(`get_alloc_count() == 1`).
 
-### 3. Medium — test could not detect a return to standalone release; TEST inside callback
+### 2. Medium — unknown-field callback lost its synthetic tag/type
 
-Fixed. The callback no longer uses `TEST`; it records `inner_result`, `tag_before`, `tag_after` and
-its return value in a context struct and the outer test asserts on them. The tests check parent state
-(`tail` preserved) and allocate later in the parent, so a release walk that enters the parent is
-detected. The limited-depth test covers the standalone fallback path (reuse cannot complete).
+A `ctx->field_callback` handling an unknown field uses a synthetic iterator (tag/type set, `index ==
+field_count`). The frame-restore path reloaded that index as end-of-message, clearing tag/type, and the
+helper only restored `pData`/`submsg_desc`.
 
-## Verification (commit `a82610c`)
+Fixed: the helper saves and restores the whole `pb_field_iter_t` snapshot (`pb_field_iter_t orig_iter =
+state->iter; ... state->iter = orig_iter;`).
+
+Regression: `test_NestedDecodeUnknownFieldCallback()` — outer message `08 01 22 02 10 0A` has unknown field
+4 handled by `ctx->field_callback`; the callback runs a failing nested delimited NOINIT decode and asserts
+`tag` (4) and `type` are unchanged before/after while the destination is released.
+(Gated by `#if !PB_NO_CONTEXT_FIELD_CALLBACK`.)
+
+### 3. Medium — double depth increment forced avoidable fallback
+
+`pb_decode_walk_reuse()` already raised the starting depth; the helper added another level, so at
+`max_depth = 2` a reuse-path release could not enter the destination and fell back to the separate stack
+buffer.
+
+Fixed: the helper raises the depth baseline only when `state->depth == 0` (restoring it to 0 afterwards).
+On the reuse path (`depth >= 1`) the baseline is left unchanged, matching the decode walk's budget; on the
+`pb_decode_s()` delimited-failure path from a root callback (depth 0) the boundary baseline is still set.
+
+Regression: `test_NestedDecodeBodyErrorLimitedDepth()` — nested body error after a string allocation at
+`max_depth = 2`; destination released, zero allocations.
+
+### 4. Low — limited-depth test assertion order; callback-executed check
+
+Fixed: `test_NestedDelimitedNoinitLimitedDepth()` checks `inner_result` after the outer decode and asserts
+`tag_before`/callback execution. (A test allocator that distinguishes reuse from standalone by callback
+identity was not added; the reuse path is covered by the depth-zero/tag/tail assertions, the fallback path
+by the limited-depth allocation assertions.)
+
+## Verification (commit `cfc6186`)
 
 ```
-# Windows/MinGW GCC 6.3, temporary local SConstruct tool tweak (reverted, not in commit)
-scons ... build/mem_release build/decode_unittests build/common_unittests build/alltypes \
-  build/alltypes_pointer build/alltypes_callback build/oneof build/oneof_callback build/callbacks \
-  build/extensions build/fixed_count build/stackusage build/io_errors_pointers \
-  build/recursive_proto build/regression
-# exit 0, 93 [ OK ] checks
+# 15 scons targets on Windows/MinGW GCC 6.3 (temporary local SConstruct tool tweak, reverted, not committed):
+# mem_release decode_unittests common_unittests alltypes alltypes_pointer alltypes_callback
+# oneof oneof_callback callbacks extensions fixed_count stackusage io_errors_pointers
+# recursive_proto regression
+exit 0, 93 [ OK ] checks
 
-# PB_MESSAGE_NESTING_MAX=1 probe (tests/../mem_release.pb.c + src/*.c, gcc -DPB_MESSAGE_NESTING_MAX=1)
-old 28c8ef1: inner=0 outer_ok=0 dest_count=1 allocs=2   (FAIL)
-new a82610c: inner=0 outer_ok=0 dest_count=0 allocs=0   (PASS)
+# -DPB_MESSAGE_NESTING_MAX=1 probe (gcc, src/*.c + generated mem_release.pb.c)
+old 28c8ef1: inner=0 outer_ok=0 dest_count=1 allocs=2   FAIL
+new cfc6186: inner=0 outer_ok=0 dest_count=0 allocs=0   PASS
+
+# compile-only checks with -Wall -Werror
+PB_NO_MALLOC=1: OK    PB_NO_FUNCTION_POINTERS=1: OK    default: OK
 ```
 
-Full fuzztest/codestyle targets were not run (runtime / analyzer availability on this host).
+Full fuzztest/codestyle targets were not run (runtime/analyzer availability on this host).

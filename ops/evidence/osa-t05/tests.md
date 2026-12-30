@@ -88,3 +88,18 @@ the active state cannot finish the release. `RepeatedMessage` gains `optional st
 survives a handled inner failure, plus a limited-depth test (walk_state max_depth=1) asserting zero
 leaks. Re-verified: 15 scons targets exit 0 (93 [ OK ] checks); a `-DPB_MESSAGE_NESTING_MAX=1`
 probe leaks 2 allocations on `28c8ef1` and passes (0 allocations) on `a82610c`.
+
+## Review round 2 (Codex REQUEST_CHANGES, static) and fix — commit `cfc6186`
+
+Second review (ops/evidence/osa-t05/review.md) found: (1) standalone fallback could release an
+uninitialized destination when defaults fail at a tight nesting limit; (2) unknown-field ctx callbacks
+lost synthetic tag/type because only pData/submsg_desc were restored; (3) the helper double-incremented
+depth on the reuse path, forcing avoidable fallback at max_depth=2; (4) limited-depth test asserted
+inner_result before the callback ran.
+
+Fixes in `cfc6186`: reuse tracks `initialized` and skips release when defaults fail; helper saves/restores
+the whole `pb_field_iter_t` snapshot; depth baseline is raised only when depth == 0; tests updated and
+extended with `test_NestedDecodeDefaultsFailureNoRelease` (sentinel not released), 
+`test_NestedDecodeBodyErrorLimitedDepth` (max_depth=2) and `test_NestedDecodeUnknownFieldCallback`.
+Re-verified: 15 scons targets exit 0 (93 [OK] checks); 2 new tests fail on `a82610c`; nesting=1 probe
+passes; compile checks PB_NO_MALLOC / PB_NO_FUNCTION_POINTERS / default OK.

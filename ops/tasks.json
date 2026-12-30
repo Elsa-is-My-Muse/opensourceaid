@@ -350,10 +350,25 @@
           "at": "2026-12-30T11:35:42Z",
           "role": "reviewer",
           "text": "Codex round 1: REQUEST_CHANGES (depth-zero parent release, nesting-budget leak, weak test); fixed in a82610c; awaiting re-review"
+        },
+        {
+          "at": "2026-12-30T11:38:03Z",
+          "role": "reviewer",
+          "text": "Codex round-1 re-review dispatch ctx_f3d2984a0b35 failed with providerSafetyStopped (no result); retried once via worker-start --retry-of -> dispatch ctx_0ce3397a2e8e (attempt 2/3)"
+        },
+        {
+          "at": "2026-12-30T11:40:29Z",
+          "role": "reviewer",
+          "text": "Codex retry ctx_0ce3397a2e8e also hit providerSafetyStopped during its own probe generation; started concise diff-only Codex review dispatch ctx_ed8c52feda4e (task_7a18bb0f4c35)"
+        },
+        {
+          "at": "2026-12-30T11:47:31Z",
+          "role": "reviewer",
+          "text": "Codex round 2 (static diff-only review): REQUEST_CHANGES (defaults-failure uninit release, unknown-field iterator, double depth increment, test order); fixed in cfc6186 with 3 new tests; awaiting re-review"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T11:35:42Z"
+      "updated": "2026-12-30T11:47:31Z"
     },
     {
       "id": "osa-t06",

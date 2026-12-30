@@ -1,0 +1,11 @@
+osa-t05 was amended again in place (read-only; do not modify repositories): nanopb/nanopb branch osa/osa-t05 is now at cfc6186 (base 87bc907).
+
+Changes since a82610c, addressing your second review:
+1. pb_decode_walk_reuse() tracks an `initialized` flag (under #if !PB_NO_MALLOC). If the defaults walk fails (NOINIT not set), the flag is cleared and pb_release_on_decode_error() is skipped so an uninitialized destination is not passed to pb_release_s(). Release still runs for failed decode body and for NOINIT. New test: test_NestedDecodeDefaultsFailureNoRelease() (ordinary nested decode with walk_state max_depth=1, sentinel heap allocation in destination; checks inner failure, callback execution, sentinel untouched and still allocated, then frees it).
+2. pb_release_on_decode_error() now saves/restores the whole pb_field_iter_t snapshot instead of only pData and submsg_desc, preserving synthetic unknown-field iterators across cleanup. New test: test_NestedDecodeUnknownFieldCallback() (outer bytes 08 01 22 02 10 0A, ctx->field_callback handles unknown field 4, runs a failing nested delimited NOINIT decode, checks tag 4 and type unchanged before/after, destination released).
+3. Depth baseline is raised by the helper only when state->depth == 0 (restored to 0 after), so the reuse path (already at depth >= 1) does not consume an extra level. New test: test_NestedDecodeBodyErrorLimitedDepth() (nested body error after a string allocation at max_depth=2, zero allocations after).
+4. test_NestedDelimitedNoinitLimitedDepth() now checks inner_result after the outer decode and asserts the callback ran (tag_before). The optional allocator-based reuse/standalone distinction was not added.
+
+Verification: 15 scons targets exit 0 (93 [OK] checks) on Windows MinGW; sentinel test fails on a82610c; -DPB_MESSAGE_NESTING_MAX=1 probe passes; compile checks with PB_NO_MALLOC=1, PB_NO_FUNCTION_POINTERS=1 and default all OK. Details in G:\test\opensourceaid\ops\evidence\osa-t05\resolution.md.
+
+This is a diff-only static review: please do not write or compile probe programs. Review `git -C G:/test/work/upstream/nanopb diff 87bc907..cfc6186` (and the 3 changed files) by reading, then update G:\test\opensourceaid\ops\evidence\osa-t05\review.md with the verdict (APPROVE or REQUEST_CHANGES with findings) and reply with it.

@@ -1,39 +1,43 @@
-# osa-t05 | nanopb #1272
+# osa-t05 | nanopb #1272 | second review
 
-**Verdict — REQUEST_CHANGES**  
-Reviewed `87bc907..28c8ef1` on `osa/osa-t05`.
+**Verdict — REQUEST_CHANGES**
+
+Reviewed `87bc907..a82610c` on `osa/osa-t05`.
 
 ## Findings
 
-### 1. High — Nested release frees unrelated fields of the outer message
+### 1. High — Standalone fallback can release a destination before initialization
 
-`src/pb_decode.c:2098-2108,2253` and `src/pb_common.c:727-733,788`
+`src/pb_decode.c:2190-2208,2226-2231,2119` · `src/pb_common.c:593-598` · `include/nanopb/pb_decode.h:180-184`
 
-The prefix-error path calls the helper directly at depth zero for a root callback. The existing reuse path increments depth at `src/pb_decode.c:2177` and balances it at line 2225. This matters because the walker only stops on return to its starting stack position when depth is positive. At depth zero it invokes the release callback again on the parent field and continues through the parent. Restoring `pData`, flags and the decode callback afterwards cannot undo those frees or restore the iterator position.
+With `max_depth = 1`, a root callback calling ordinary `pb_decode()` without NOINIT raises depth to 1 at line 2188. The defaults walk then fails before entering the destination. No fields have been initialized and the decode body is skipped. The helper retries release at depth 2, fails the same check and now calls `pb_release_s()` with a fresh walk. That walk can pass an untouched pointer such as `SubMessage.dynamic_str` to the allocator. The caller is only required to initialize callback fields. The base revision's release attempt stopped at the same depth check as initialization.
 
-I reproduced silent data loss with default settings. In a temporary copy of the test proto I added `optional string tail = 3 [(nanopb).type = FT_POINTER];` to `RepeatedMessage`. Decode `08 01 1A 01 42 12 01 10` so that field 3 is populated before the callback for field 2. Have the callback attempt the delimited NOINIT decode, restore the flags and return true after consuming the invalid prefix. Both versions return outer success. The base preserves `tail = "B"` and field tag 2. The patch returns a null tail and the callback observes tag 1. Tracing also showed the release callback processing the parent at depth zero even when the field callback propagated failure.
+Skip release when setting defaults fails, as the top-level path already does at lines 2138-2141. Restore the caller's state on that exit. Keep cleanup for a failed decode after initialization and for NOINIT. Add a limited-depth test with a known sentinel in the destination and verify that the allocator never receives it.
 
-Ensure the reused walk stops at the callback boundary on every entry path. Add a regression that checks the parent field and allocation survive a handled inner failure. Account for the existing depth adjustment in the ordinary reuse path.
+### 2. Medium — Reuse changes the field seen by an unknown-field callback
 
-### 2. High — A limited nesting budget can prevent cleanup and leak allocations
+`src/pb_decode.c:1863-1876,2091-2111,2264` · `src/pb_common.c:130-145,671-680`
 
-`src/pb_decode.c:2101-2105,2253`, `src/pb_common.c:593-598` and `include/nanopb/pb_decode.h:198-200`
+An unknown field handled through `ctx->field_callback` has a synthetic tag and type with `index == field_count`. When a nested delimited NOINIT prefix fails, the new release walk pops its frame and reloads that index as the end of the message. This clears the callback's tag and type. The helper restores only `pData` and `submsg_desc` from the iterator, so the callback observes tag 0 after the nested call. The prior standalone release left its field intact. The new tag assertions exercise a regular descriptor-backed field that the walker can reconstruct.
 
-The helper spends an extra nesting level entering the destination and ignores a failed `pb_walk()`. A destination previously decoded within the configured depth limit can therefore exceed that limit during cleanup. This violates the documented automatic release on decode failure.
+Preserve the synthetic iterator across cleanup or handle that case separately. Verify that a context callback still sees its unknown tag and type after handling the failed inner decode.
 
-I reproduced this using the unchanged test schema with `-DPB_MESSAGE_NESTING_MAX=1`. First decode the delimited `SubMessage` bytes `05 1A 03 0A 01 41` to allocate a repeated child and its string. Then decode `RepeatedMessage` bytes `08 01 12 01 10` with the patch's callback behavior, including returning false. Both inner and outer decodes fail as expected. The base clears `dynamic_submsg` and leaves zero allocations. The patch leaves the pointer live and two allocations outstanding even after releasing the outer message. A separate release of the inner destination frees both.
+### 3. Medium — Ordinary nested decode errors consume an extra level and force avoidable fallback
 
-Preserve the destination's independent release budget or use standalone cleanup when reuse cannot complete safely. Cover the limited-depth case as well as the default case. Raising the starting depth alone would make this limit easier to hit.
+`src/pb_decode.c:2098,2119,2188,2219-2236` · `src/pb_common.c:593-598,727-733`
 
-### 3. Medium — The added test cannot detect a return to standalone release
+`pb_decode_walk_reuse()` already raised the starting depth. With a root callback and `max_depth = 2`, a flat destination can enter the decode walk at depth 1 and return there on a body error. Release would fit at that same depth. The second increment makes the helper start at 2, so it falls back to the separate stack buffer even when the active stack has ample space. This regresses the ordinary reuse path for the stack-usage issue under review.
 
-`tests/mem_release/mem_release.c:10-13,364-376,403-407`
+Apply the boundary adjustment once. For example, restore the caller's depth before invoking the helper, or raise it only when the starting depth is zero. Exercise a nested body error after an allocation at this limit.
 
-I ran the amended test against both decoders and both passed. The test verifies final cleanup, but always propagates failure, has no later parent allocation and never checks which walk performed the release. Also, `TEST` returns false on failure inside a callback whose expected result is already false. Record the inner result and parent state for assertions in the outer test. A targeted allocator or walk trace can verify reuse without relying on a platform-specific stack byte count.
+### 4. Low — The limited-depth assertion runs before the callback
 
-## Scope and verification
+`tests/mem_release/mem_release.c:388,452,468-477`
 
-- Read issue #1272 and the full two-file diff. The patch addresses the available open-substream path. The additional close-substream release mentioned in #1265 is absent from this base. Instrumentation confirmed that nested cleanup uses the active state on the patch and a separate state on the base. The helper preserves the decode flags, clears them during release and uses the existing callback/context checks. The ordinary reuse path restores the decode callback after defaults. The depth and ownership problems above block approval.
-- Built a temporary Git archive using MinGW GCC 6.3 and SCons with the MinGW tool selection confined to the copy. `mem_release`, `decode_unittests`, `common_unittests` and `stackusage` passed. The general stack test reported 1,272 bytes for encode and 1,436 for decode. It does not measure the nested failure path. A separate `PB_NO_DEFAULT_ALLOCATOR=1` run of `mem_release` passed.
-- Compiled `src/pb_decode.c` separately with `PB_NO_MALLOC=1` and `PB_NO_FUNCTION_POINTERS=1` using `-Wall -Werror`. These were compile-only checks. I did not run the full suite, fuzzing or style analyzers. The targeted comparisons used the same generated fixtures and compiler options for both revisions.
-- `git diff --check` passed. The changes follow local conventions. `CONTRIBUTING.md` welcomes pull requests and requests purpose and reproduction details where needed. I found no assignment prerequisite or AI-specific rule in the repository guidance. The upstream working tree remained clean.
+Line 473 checks the zero initializer. The callback runs on line 474 and returns a hard-coded false regardless of the inner result. Move the inner-result check after the outer decode and check callback execution, for example with the recorded tags. The pointer and allocation checks still detect the earlier leak. Neither new test distinguishes successful reuse from unconditional standalone release. A test allocator could record the active walk callback during a free to verify which path ran.
+
+## Verification
+
+- Read the upstream issue, commit stat, complete diff, walker entry and unwind logic, decode and release callbacks, and both new test fixtures. Compared the ordinary failure path with the base revision. `git diff --check 87bc907..a82610c` passed. This was a static review. No programs were compiled or tests run.
+- The earlier depth-zero case is fixed for the declared callback field. The positive baseline makes the walk return before visiting the parent. The handled-error test checks both callback tags, the preserved tail string and the live allocation count at `tests/mem_release/mem_release.c:428-438`.
+- The earlier NOINIT leak is fixed for the depth-one example. A failed entry triggers standalone release starting at depth zero, sufficient for the destination and its one child. The test checks the count, pointer and both allocations at `tests/mem_release/mem_release.c:460-477`. It limits the active walk only. The standalone walk uses the build's configured maximum.
