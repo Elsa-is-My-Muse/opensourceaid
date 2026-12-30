@@ -494,7 +494,7 @@
       "title": "MQTT consumer: read MQTT 5 user-properties (#11258)",
       "kind": "development",
       "role": "developer-2",
-      "status": "testing",
+      "status": "in_progress",
       "priority": 2,
       "repo": "influxdata/telegraf",
       "issue": 11258,
@@ -528,10 +528,15 @@
           "at": "2026-12-30T15:10:26Z",
           "role": "developer-3",
           "text": "fix commit a3eee35 (ctx_c557db940704): all 7 review findings addressed (ack recovery, shutdown, subscription readiness, session filters, retry classification, keepalive, 3.1.1); short tests/lint pass; round-2 tester+reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T15:16:09Z",
+          "role": "developer-3",
+          "text": "round-2 Codex REQUEST CHANGES (ctx_2b6ca93d4ad7): 2 high (run isolation/callback fencing, stalled write deadlines), 4 medium, 2 low; tester round2 PASS; dev fix dispatched"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T15:10:26Z"
+      "updated": "2026-12-30T15:16:09Z"
     },
     {
       "id": "osa-t09",
@@ -972,6 +977,87 @@
       "created": "2026-12-30T13:08:44Z",
       "updated": "2026-12-30T14:10:19Z",
       "pr_url": "https://github.com/cduck/drawsvg/pull/160"
+    },
+    {
+      "id": "osa-t17",
+      "title": "ThreadX: tx_timer_deactivate wrong remaining time for timers in expired list (#947)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "in_progress",
+      "priority": 1,
+      "repo": "eclipse-threadx/threadx",
+      "issue": 947,
+      "dedupe_key": "eclipse-threadx/threadx#947",
+      "deps": [],
+      "owner": "developer-1",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T17:21:04Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T15:21:04Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T15:21:03Z",
+      "updated": "2026-12-30T15:21:04Z"
+    },
+    {
+      "id": "osa-t18",
+      "title": "paho.mqtt.c: reject wildcard characters (+/#) in PUBLISH topic names (#1677)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "in_progress",
+      "priority": 1,
+      "repo": "eclipse-paho/paho.mqtt.c",
+      "issue": 1677,
+      "dedupe_key": "eclipse-paho/paho.mqtt.c#1677",
+      "deps": [],
+      "owner": "developer-2",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T17:21:04Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T15:21:04Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T15:21:03Z",
+      "updated": "2026-12-30T15:21:04Z"
+    },
+    {
+      "id": "osa-t19",
+      "title": "IRremoteESP8266: DAIKIN128 IRac convertMode maps Dry to Cool (#2309)",
+      "kind": "development",
+      "role": "developer-3",
+      "status": "in_progress",
+      "priority": 2,
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "issue": 2309,
+      "dedupe_key": "crankyoldgit/IRremoteESP8266#2309",
+      "deps": [],
+      "owner": "developer-3",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T17:21:04Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T15:21:04Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T15:21:04Z",
+      "updated": "2026-12-30T15:21:04Z"
     }
   ]
 }
