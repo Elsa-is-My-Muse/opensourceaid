@@ -4,24 +4,24 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **2 upstream projects**: **2 pull requests** (**0 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **2 upstream projects**: **2 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 2 | 0 | 0 | 2 | 0 |
+| 2 | 1 | 0 | 1 | 0 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Newcomer | 2 | 0 | 0 | 2 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 2 | 1 | 0 | 1 | 0 | 0 |
 
 ## Pull request records
 
 | Date | Contributor | Project | Upstream link | Status | What was done |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pegainfer-project/pegainfer | [link](https://github.com/pegainfer-project/pegainfer/pull/1385) | Open | Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries. |
-| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | liuguowei4/LocalDoc | [link](https://github.com/liuguowei4/LocalDoc/pull/19) | Open | Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list). |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | liuguowei4/LocalDoc | [link](https://github.com/liuguowei4/LocalDoc/pull/19) | Merged | Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list). |
 
 ## Other deliveries
 
