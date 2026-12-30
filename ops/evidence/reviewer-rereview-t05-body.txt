@@ -1,0 +1,13 @@
+New review task (read-only; do not modify upstream repos): osa-t05 in nanopb/nanopb, issue #1272 ("Rework pb_decode_s() calling pb_release_s() to avoid excess stack usage").
+
+Repo: G:\test\work\upstream\nanopb (branch osa/osa-t05, commit 28c8ef1, base 87bc907 = current upstream master).
+Diff: git -C G:/test/work/upstream/nanopb diff 87bc907..osa/osa-t05
+Issue: https://github.com/nanopb/nanopb/issues/1272
+
+Summary of the patch:
+- src/pb_decode.c: added pb_release_on_decode_error(ctx, msgdesc, dest_struct, struct_size) under #if !PB_NO_MALLOC. If ctx->walk_state is an active decode walk state for this ctx (callback == pb_decode_walk_cb and ctx matches), it runs the release walk on that existing pb_walk_state_t (save/restore pData/flags exactly as the old pb_decode_walk_reuse failure block did); otherwise it falls back to pb_release_s(). pb_decode_s()'s delimited + PB_DECODE_NOINIT open-substream failure path (cfacb28) and pb_decode_walk_reuse()'s failure block both call the helper.
+- tests/mem_release/mem_release.c: added test_NestedDelimitedNoinitError + nested_delimited_noinit_fail_cb (outer RepeatedMessage callback field calls pb_decode with DELIMITED|NOINIT on a truncated length prefix while outer walk state is active; checks failure, released dynamic_str, alloc count 0).
+
+Testing notes: the SCons suite on Windows needs temporary local tweaks (mingw toolset in tests/SConstruct, which was reverted and is not in the diff; venv at G:/test/work/venvs/nanopb has scons/protobuf/grpcio-tools; generator/protoc is a Python drop-in). On this host, running scons with PYTHON=<venv python>, CC=gcc, CXX=g++, NODEFARGS=1, NOVALGRIND=1, CFLAGS="-std=gnu11 -O1 -Wno-error=implicit-function-declaration " and restricted PATH (to skip codestyle analyzers) passed these targets: mem_release, decode_unittests, common_unittests, alltypes, alltypes_pointer, alltypes_callback, oneof, oneof_callback, callbacks, extensions, fixed_count, stackusage, io_errors_pointers, recursive_proto, regression. Full suite incl. fuzztest/codestyle was not run. See G:\test\opensourceaid\ops\evidence\osa-t05\tests.md for exact commands.
+
+Please review the diff for correctness (state save/restore, callback re-entrancy, PB_NO_MALLOC / PB_NO_FUNCTION_POINTERS builds, nested callback + PB_DECODE_NOINIT edge cases, interplay with defaults/release flags), whether it actually satisfies #1272's request, test quality, and upstream style. Write your report to G:\test\opensourceaid\ops\evidence\osa-t05\review.md with a verdict (APPROVE or REQUEST_CHANGES with findings), and reply with the verdict.

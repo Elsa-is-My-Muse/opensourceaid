@@ -316,21 +316,39 @@
       "title": "Rework pb_decode_s()/pb_release_s() stack usage (#1272)",
       "kind": "development",
       "role": "developer-2",
-      "status": "ready",
+      "status": "review",
       "priority": 2,
       "repo": "nanopb/nanopb",
       "issue": 1272,
       "dedupe_key": "nanopb/nanopb#1272",
       "deps": [],
-      "owner": null,
+      "owner": "reviewer",
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": null,
-      "branch": null,
-      "artifacts": [],
-      "notes": [],
+      "lease_expires_at": "2026-12-30T13:22:05Z",
+      "branch": "osa/osa-t05",
+      "artifacts": [
+        "ops/evidence/osa-t05/tests.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T11:22:05Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T11:25:48Z",
+          "role": "tester",
+          "text": "dev=developer-2; targeted scons suite exit 0 on Windows/MinGW (15 targets incl. mem_release with new nested test); full fuzztest/codestyle skipped"
+        },
+        {
+          "at": "2026-12-30T11:25:48Z",
+          "role": "reviewer",
+          "text": "submitted for independent Codex review"
+        }
+      ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T09:52:19Z"
+      "updated": "2026-12-30T11:25:48Z"
     },
     {
       "id": "osa-t06",
