@@ -2,6 +2,28 @@
   "version": 1,
   "records": [
     {
+      "id": "2026-12-30-python-udsoncan-323",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "pylessard/python-udsoncan",
+      "url": "https://github.com/pylessard/python-udsoncan/pull/323",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Treat only response code 0x00 as positive and reject a 0x00 code inside a negative response."
+    },
+    {
+      "id": "2026-12-30-python-can-isotp-168",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "pylessard/python-can-isotp",
+      "url": "https://github.com/pylessard/python-can-isotp/pull/168",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Make blocking ISO-TP recv() wait for an in-progress multi-frame reception instead of timing out mid-message."
+    },
+    {
       "id": "2026-12-30-pegainfer-1385",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

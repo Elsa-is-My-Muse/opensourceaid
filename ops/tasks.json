@@ -112,16 +112,16 @@
       "title": "ISO-TP recv timeout should not expire mid-reception (#146)",
       "kind": "development",
       "role": "developer-1",
-      "status": "awaiting_owner_approval",
+      "status": "done",
       "priority": 1,
       "repo": "pylessard/python-can-isotp",
       "issue": 146,
       "dedupe_key": "pylessard/python-can-isotp#146",
       "deps": [],
-      "owner": "manager",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T11:52:35Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t01",
       "artifacts": [
         "ops/evidence/osa-t01/tests.md"
@@ -166,10 +166,16 @@
           "at": "2026-12-30T10:38:01Z",
           "role": "manager",
           "text": "Codex round 5: APPROVE (ops/evidence/osa-t01/review.md); only a nonblocking test-scheduling note remains; submission awaits owner approval"
+        },
+        {
+          "at": "2026-12-30T11:04:03Z",
+          "role": "manager",
+          "text": "submitted upstream PR #168 (open); registered in data/contributions.json as open; awaiting maintainer review"
         }
       ],
       "created": "2026-12-30T09:52:18Z",
-      "updated": "2026-12-30T10:38:01Z"
+      "updated": "2026-12-30T11:04:03Z",
+      "pr_url": "https://github.com/pylessard/python-can-isotp/pull/168"
     },
     {
       "id": "osa-t02",
@@ -215,10 +221,15 @@
           "at": "2026-12-30T10:22:50Z",
           "role": "manager",
           "text": "Codex re-review: APPROVE (ops/evidence/osa-t02/review.md); submission blocked on maintainer assignment"
+        },
+        {
+          "at": "2026-12-30T11:04:04Z",
+          "role": "manager",
+          "text": "PR held per smolagents CONTRIBUTING (issue must be validated and assigned before PR); posted interest comment https://github.com/huggingface/smolagents/issues/3535#issuecomment-8218788356; branch b8bcebd ready"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T10:22:50Z"
+      "updated": "2026-12-30T11:04:04Z"
     },
     {
       "id": "osa-t03",
@@ -269,10 +280,15 @@
           "at": "2026-12-30T10:22:50Z",
           "role": "manager",
           "text": "Codex re-review: APPROVE (ops/evidence/osa-t03/review.md); submission blocked on issue assignment"
+        },
+        {
+          "at": "2026-12-30T11:04:04Z",
+          "role": "manager",
+          "text": "not submitted: python-sdk CONTRIBUTING requires issue assignment or 'help wanted' label and forbids agent assignment-only comments; owner must engage personally; branch ed80d14 ready"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T10:22:50Z"
+      "updated": "2026-12-30T11:04:04Z"
     },
     {
       "id": "osa-t04",
@@ -442,16 +458,16 @@
       "title": "UDS Response code classification: unknown negative codes treated positive (#321) and 0x00 accepted in negative response (#322)",
       "kind": "development",
       "role": "developer-1",
-      "status": "awaiting_owner_approval",
+      "status": "done",
       "priority": 2,
       "repo": "pylessard/python-udsoncan",
       "issue": 321,
       "dedupe_key": "pylessard/python-udsoncan#321",
       "deps": [],
-      "owner": "manager",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T12:47:20Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t11",
       "artifacts": [
         "ops/evidence/osa-t11/tests.md"
@@ -476,10 +492,16 @@
           "at": "2026-12-30T10:53:19Z",
           "role": "manager",
           "text": "Codex review: APPROVE on 589acb1 (952 passed / 8 skipped; optional notes only: clarify ResponseCode.is_negative comment, optional clear_dtc regression test); dedupe check before submit: reporter sbondorf has no PR for #321/#322 yet"
+        },
+        {
+          "at": "2026-12-30T11:04:04Z",
+          "role": "manager",
+          "text": "submitted upstream PR #323 (open); registered in data/contributions.json as open; awaiting maintainer review"
         }
       ],
       "created": "2026-12-30T10:47:20Z",
-      "updated": "2026-12-30T10:53:19Z"
+      "updated": "2026-12-30T11:04:04Z",
+      "pr_url": "https://github.com/pylessard/python-udsoncan/pull/323"
     }
   ]
 }
