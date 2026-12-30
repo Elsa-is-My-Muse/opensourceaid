@@ -1,6 +1,6 @@
 # osa-t01 — resolution of Codex review findings
 
-Upstream: pylessard/python-can-isotp #146 · branch `osa/osa-t01` · amended commit `d35b180` (base `762a7ff`)
+Upstream: pylessard/python-can-isotp #146 · branch `osa/osa-t01` · amended commit `dfaed7b` (base `762a7ff`)
 
 ## Round 1 findings (first review)
 
@@ -68,3 +68,38 @@ Ran 179 tests in 38.151s — OK (skipped=31: pre-existing Windows/socketcan skip
 Against `10dc1d7`: the clear race test fails (clearer is not serialized), the two-reader test errors
 (`_rx_cond` missing on old lock model), and the timeout-decision test fails (returns B's payload from the
 expired read). Line endings: CRLF preserved; `git diff --check` clean with `core.whitespace=cr-at-eol`.
+
+
+## Round 4 findings (fourth review)
+
+1. **High — a timed read called from the transport's own error callback deadlocked.** Fixed:
+   `TransportLayer._receives_in_background()` now returns `self.started and threading.current_thread() is not self.main_thread`.
+   A `recv(block=True, timeout=...)` issued on the processing thread (for example inside an `error_handler`
+   for `ConsecutiveFrameTimeoutError`, which fires before `_stop_receiving()`) no longer extends its wait; it
+   times out normally and the processing thread continues.
+   Test: `test_recv_from_error_handler_does_not_deadlock` — 40 ms CF timeout, handler calls
+   `recv(block=True, timeout=0.01)`, bounded wait for the callback to finish, result `None`, and the next
+   transfer is still delivered. Fails on `d35b180` (callback still blocked after 2 s).
+2. **Medium — negative blocking timeouts consumed queued frames.** Fixed: `recv()` raises
+   `ValueError("'timeout' must be a non-negative number")` when `block=True` and `timeout < 0`, before any
+   dequeue, matching `queue.Queue.get`. Non-blocking and zero timeout behavior unchanged.
+   Test: `test_negative_blocking_timeout_raises_and_keeps_queued_frame` (empty and populated queue; frame
+   remains available afterward). Fails on `d35b180` (no `ValueError`).
+3. **Low — back-to-back test assumed B had already started; two-reader coverage used private state.**
+   Fixed: the back-to-back test now waits with `_wait_active(layer)` (bounded) for B's start after A is
+   delivered. Added `test_two_expired_readers_share_one_completed_message`: two real expired readers on the
+   same started layer, real A and B frames, exactly one reader receives A, the other `None`, B stays for the
+   next read. The staged two-reader test is kept as an additional deterministic interleaving check.
+
+## Verification (commit `dfaed7b`)
+
+```
+$ python -m unittest test.test_transport_layer -v
+Ran 27 tests in 10.729s — OK   (3 consecutive full runs OK)
+
+$ python -m unittest discover -s test -t .
+Ran 182 tests in 35.355s — OK (skipped=31: pre-existing Windows/socketcan skips)
+```
+
+Against `d35b180`: the error-handler deadlock test and the negative-timeout test fail as expected. Line
+endings: CRLF preserved; `git diff --check` clean with `core.whitespace=cr-at-eol`.

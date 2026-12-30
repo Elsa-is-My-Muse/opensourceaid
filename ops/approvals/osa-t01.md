@@ -7,10 +7,10 @@
 | Upstream repo | pylessard/python-can-isotp |
 | Upstream issue | https://github.com/pylessard/python-can-isotp/issues/146 |
 | Task | osa-t01 — `recv()` timeout must not expire in the middle of an ISO-TP reception |
-| Branch / commit | `osa/osa-t01` at `d35b180` (base `762a7ff`), local clone `G:\test\work\upstream\python-can-isotp` |
-| Diff scope | `isotp/protocol.py` (+99/-19), `test/test_transport_layer.py` (+365) — 2 files, 464 insertions / 19 deletions |
+| Branch / commit | `osa/osa-t01` at `dfaed7b` (base `762a7ff`), local clone `G:\test\work\upstream\python-can-isotp` |
+| Diff scope | `isotp/protocol.py` and `test/test_transport_layer.py` — 2 files, 557 insertions / 19 deletions |
 | Developer | developer-1 (Claude, deepseek-flash[1m]) |
-| Independent review | Codex `gpt-6.3-astra`: round 1 and round 2 REQUEST_CHANGES, all findings fixed; rounds 1–3: REQUEST_CHANGES (all findings addressed); round 4 re-review dispatched — see `ops/evidence/osa-t01/review.md` |
+| Independent review | Codex `gpt-6.3-astra`: round 1 and round 2 REQUEST_CHANGES, all findings fixed; rounds 1–4: REQUEST_CHANGES (all findings addressed); round 5 re-review dispatched — see `ops/evidence/osa-t01/review.md` |
 | Test evidence | `ops/evidence/osa-t01/tests.md`, `ops/evidence/osa-t01/resolution.md` |
 
 ## Proposed PR
@@ -26,9 +26,9 @@
 
 ## Verification summary
 
-- `python -m unittest test.test_transport_layer -v`: 24 tests OK (3 consecutive full runs).
-- `python -m unittest discover -s test -t .`: 179 tests OK (skipped=31: pre-existing Windows/socketcan skips).
-- New regression tests fail against the previous amended commits (`10dc1d7`, `63fcff4`) and against base `762a7ff`.
+- `python -m unittest test.test_transport_layer -v`: 27 tests OK (3 consecutive full runs).
+- `python -m unittest discover -s test -t .`: 182 tests OK (skipped=31: pre-existing Windows/socketcan skips).
+- New regression tests fail against the previous amended commits (`d35b180`, `10dc1d7`, `63fcff4`) and against base `762a7ff`.
 - Line endings: CRLF preserved on both sides; `git diff --check` clean with `core.whitespace=cr-at-eol`.
 
 ## AI / contribution policy check

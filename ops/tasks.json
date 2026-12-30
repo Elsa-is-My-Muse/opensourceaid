@@ -156,10 +156,15 @@
           "at": "2026-12-30T10:29:42Z",
           "role": "reviewer",
           "text": "review round 3: REQUEST_CHANGES (clear/stop IndexError, two-reader misdelivery, timeout-vs-id race); fixed in d35b180 with Condition-based synchronization + 3 event-coordinated tests; awaiting re-review"
+        },
+        {
+          "at": "2026-12-30T10:35:34Z",
+          "role": "reviewer",
+          "text": "review round 4: REQUEST_CHANGES (error-handler deadlock, negative timeout, test timing); fixed in dfaed7b + 3 tests; round-5 re-review requested"
         }
       ],
       "created": "2026-12-30T09:52:18Z",
-      "updated": "2026-12-30T10:29:42Z"
+      "updated": "2026-12-30T10:35:34Z"
     },
     {
       "id": "osa-t02",

@@ -84,3 +84,12 @@ regression tests (`test_clear_during_dequeue_is_serialized`,
 `test_two_readers_do_not_deliver_a_later_payload_to_the_expired_reader`,
 `test_timeout_decision_and_reception_id_are_atomic`). Re-verified: `test.test_transport_layer` 24 tests OK
 (3 repeats), full suite 179 tests OK (skipped=31).
+
+## Review round 5 (commit `dfaed7b`)
+
+Fourth review (ops/evidence/osa-t01/review.md) requested changes: error-handler recv deadlock on the
+processing thread, negative blocking timeout consuming queued data, and a timing assumption in the
+back-to-back test. Amended commit `dfaed7b`: `_receives_in_background()` excludes `self.main_thread`;
+`recv()` raises `ValueError` for `block=True, timeout<0` before dequeue; back-to-back test waits for B's
+start; added error-handler deadlock test, negative-timeout test, and a real-frame two-expired-readers test.
+Re-verified: `test.test_transport_layer` 27 tests OK (3 repeats), full suite 182 tests OK (skipped=31).
