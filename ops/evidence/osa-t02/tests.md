@@ -74,3 +74,10 @@ the issue is currently unassigned, so the owner must ask for assignment before s
   extras (torch, transformers, etc.) are not installed in the minimal venv.
 - `CodeAgent.run()` end-to-end with a real model was not exercised; the deterministic fixed-model path
   from the issue reduces to `evaluate_python_code`, covered by the new tests.
+
+## Review round 2 (commit `b8bcebd`)
+
+Codex review (ops/evidence/osa-t02/review.md) requested changes; see resolution.md. Amended commit
+`b8bcebd`: diagnostic lookup restricted to the exact built-in `AssertionError` with empty args; regression
+test added for an exception whose `__getattr__` raises. Re-verified: assert tests 9 passed; full file
+429 passed, 3 pre-existing failures, 3 skipped; ruff clean.

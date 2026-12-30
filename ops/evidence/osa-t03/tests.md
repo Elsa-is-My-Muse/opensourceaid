@@ -51,7 +51,24 @@ $ uv run --frozen ruff check src/mcp/client/session.py tests/client/test_output_
 All checks passed!
 ```
 
-Full suite: see the final "Full suite result" note appended after `scripts/test` completed.
+## Full suite result
+
+`sh scripts/test` (coverage run with `-n auto`) on the branch:
+
+```
+Results (181.02s):
+         1 failed
+      8579 passed
+        23 skipped
+         1 xfailed
+```
+
+The single failure is `tests/client/test_transport_stream_cleanup.py::test_sse_client_closes_all_streams_on_connection_error`:
+the test expects a connection error on a free loopback port, but this Windows host answers `http://127.0.0.1:<port>/sse`
+with `502 Bad Gateway` (a local proxy/firewall intercepts loopback). Re-running with `src/mcp/client/session.py` checked
+out from the base commit `528341b` fails identically, so it is a pre-existing environment failure unrelated to this patch.
+Because pytest exited non-zero, the coverage report / `strict-no-cover` steps after pytest in `scripts/test` did not run.
+Targeted coverage of the new branches is exercised by the three new tests (page found, listing exhausted, page cap).
 
 ## Upstream policy note
 
@@ -63,3 +80,9 @@ owner must coordinate assignment before submitting. Coverage gate is 100% (branc
 ## Not verified
 
 - Full suite result recorded separately below once `scripts/test` finished (needs 100% coverage check).
+
+## Review round 2 (commit `ed80d14`)
+
+Codex review (ops/evidence/osa-t03/review.md) requested changes; see resolution.md. Amended commit
+`ed80d14`: page-cap exhaustion raises `RuntimeError`, cursor cycles detected, docs updated, tests
+strengthened (19 tests in file; 150 related client tests; pyright 0 errors; ruff clean).

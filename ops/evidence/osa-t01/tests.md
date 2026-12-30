@@ -56,3 +56,19 @@ The 31 skips are the pre-existing hardware/socketcan/Windows tests (socketcan bi
 
 - No test on real CAN hardware or on Linux `vcan0` (not available on this Windows host); the change is in the transport-layer state logic, which these in-process tests exercise directly.
 - No `isotp.socket` (kernel ISO-TP) tests were affected; that path has its own `recv`.
+
+## Review round 2 (commit `63fcff4`)
+
+Codex review (ops/evidence/osa-t01/review.md) requested changes; see resolution.md. Amended commit
+`63fcff4`: extension only on a started threaded layer, tied to the originating reception via
+`rx_reception_count`, replacement transfers left for the next read, manual-mode and replacement tests
+added. Re-verified: `test.test_transport_layer` 19 tests OK; full suite 174 tests OK (skipped=31).
+
+## Review round 3 (commit `10dc1d7`)
+
+Second amended review (ops/evidence/osa-t01/review.md) still requested changes (completed A followed by B
+returned `None, A, B`; interrupting single frame satisfied the expired read; tests could mask reader
+errors). Amended commit `10dc1d7`: payloads are tagged with their originating reception
+(`_rx_receptions` + `_rx_lock`), the expired read consumes only a payload tagged with the reception it
+waited for, and tests use a `spawn_reader()` helper with bounded joins. Re-verified:
+`test.test_transport_layer` 21 tests OK (repeat runs 5/5 and 3/3), full suite 176 tests OK (skipped=31).

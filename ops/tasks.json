@@ -141,23 +141,33 @@
           "at": "2026-12-30T10:02:41Z",
           "role": "reviewer",
           "text": "submitted for independent Codex review"
+        },
+        {
+          "at": "2026-12-30T10:15:48Z",
+          "role": "reviewer",
+          "text": "review round 1: REQUEST_CHANGES; fixed in 63fcff4 (manual mode, replacement transfer, bounded tests); awaiting re-review"
+        },
+        {
+          "at": "2026-12-30T10:22:50Z",
+          "role": "reviewer",
+          "text": "review round 2: REQUEST_CHANGES (completed A then B -> None,A,B; single-frame interrupt leaked); fixed in 10dc1d7 via per-reception payload tagging + new regression tests; awaiting re-review"
         }
       ],
       "created": "2026-12-30T09:52:18Z",
-      "updated": "2026-12-30T10:02:41Z"
+      "updated": "2026-12-30T10:22:50Z"
     },
     {
       "id": "osa-t02",
       "title": "LocalPythonExecutor must keep AssertionError.args empty for assert without message (#3535)",
       "kind": "development",
       "role": "developer-2",
-      "status": "review",
+      "status": "awaiting_owner_approval",
       "priority": 1,
       "repo": "huggingface/smolagents",
       "issue": 3535,
       "dedupe_key": "huggingface/smolagents#3535",
       "deps": [],
-      "owner": "reviewer",
+      "owner": "manager",
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T11:52:35Z",
@@ -180,23 +190,33 @@
           "at": "2026-12-30T10:02:41Z",
           "role": "reviewer",
           "text": "submitted for independent Codex review"
+        },
+        {
+          "at": "2026-12-30T10:15:48Z",
+          "role": "reviewer",
+          "text": "review round 1: REQUEST_CHANGES; fixed in b8bcebd (getattr guard + regression test); awaiting re-review"
+        },
+        {
+          "at": "2026-12-30T10:22:50Z",
+          "role": "manager",
+          "text": "Codex re-review: APPROVE (ops/evidence/osa-t02/review.md); submission blocked on maintainer assignment"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T10:02:41Z"
+      "updated": "2026-12-30T10:22:50Z"
     },
     {
       "id": "osa-t03",
       "title": "Validate tool output schema for tools beyond tools/list page 1 (#4132)",
       "kind": "development",
       "role": "developer-3",
-      "status": "review",
+      "status": "awaiting_owner_approval",
       "priority": 1,
       "repo": "modelcontextprotocol/python-sdk",
       "issue": 4132,
       "dedupe_key": "modelcontextprotocol/python-sdk#4132",
       "deps": [],
-      "owner": "reviewer",
+      "owner": "manager",
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T11:52:35Z",
@@ -219,10 +239,25 @@
           "at": "2026-12-30T10:02:42Z",
           "role": "reviewer",
           "text": "submitted for independent Codex review"
+        },
+        {
+          "at": "2026-12-30T10:05:57Z",
+          "role": "reviewer",
+          "text": "full suite: 8579 passed, 1 pre-existing loopback-502 SSE test failure (fails on base too), 23 skipped, 1 xfailed; evidence updated"
+        },
+        {
+          "at": "2026-12-30T10:15:48Z",
+          "role": "reviewer",
+          "text": "review round 1: REQUEST_CHANGES; fixed in ed80d14 (cap failure, cursor cycles, docs, tests); awaiting re-review"
+        },
+        {
+          "at": "2026-12-30T10:22:50Z",
+          "role": "manager",
+          "text": "Codex re-review: APPROVE (ops/evidence/osa-t03/review.md); submission blocked on issue assignment"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T10:02:42Z"
+      "updated": "2026-12-30T10:22:50Z"
     },
     {
       "id": "osa-t04",
