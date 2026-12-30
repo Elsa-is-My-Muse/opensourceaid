@@ -518,17 +518,27 @@
           "at": "2026-12-30T14:39:03Z",
           "role": "developer-3",
           "text": "dev=developer-3; commit 993e852; short tests + fake v5 broker tests pass, gofmt/vet/golangci-lint clean; tester dispatched"
+        },
+        {
+          "at": "2026-12-30T14:52:25Z",
+          "role": "developer-3",
+          "text": "Codex review REQUEST CHANGES (ctx_cbf8484d8a85): rejected delivery ack blocking; shutdown semaphore; subscription readiness; resumed-session filters; retry classification; keepalive/3.1.1 lows; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T15:10:26Z",
+          "role": "developer-3",
+          "text": "fix commit a3eee35 (ctx_c557db940704): all 7 review findings addressed (ack recovery, shutdown, subscription readiness, session filters, retry classification, keepalive, 3.1.1); short tests/lint pass; round-2 tester+reviewer dispatched"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T14:39:03Z"
+      "updated": "2026-12-30T15:10:26Z"
     },
     {
       "id": "osa-t09",
       "title": "PowerMeter: list supported measurements (#1136)",
       "kind": "development",
       "role": "developer-3",
-      "status": "ready",
+      "status": "cancelled",
       "priority": 2,
       "repo": "EVerest/EVerest",
       "issue": 1136,
@@ -540,28 +550,40 @@
       "lease_expires_at": null,
       "branch": null,
       "artifacts": [],
-      "notes": [],
+      "notes": [
+        {
+          "at": "2026-12-30T14:42:50Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T14:47:13Z",
+          "role": "manager",
+          "text": "stopped at pre-flight: open competing PR EVerest/EVerest#2936 by mlitre already implements #1136 (Fixes #1136, assigned); not duplicated"
+        }
+      ],
       "created": "2026-12-30T09:52:21Z",
-      "updated": "2026-12-30T09:52:21Z"
+      "updated": "2026-12-30T14:47:13Z"
     },
     {
       "id": "osa-t10",
       "title": "Decouple CAN C-source generator tests from full-file comparison (#782)",
       "kind": "development",
       "role": "developer-1",
-      "status": "testing",
+      "status": "done",
       "priority": 2,
       "repo": "cantools/cantools",
       "issue": 782,
       "dedupe_key": "cantools/cantools#782",
       "deps": [],
-      "owner": "developer-2",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T16:16:03Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t10",
       "artifacts": [
-        "ops/evidence/osa-t10/dev-report.md"
+        "ops/evidence/osa-t10/dev-report.md",
+        "ops/evidence/osa-t10/dev-report.md,ops/evidence/osa-t10/tests.md,ops/evidence/osa-t10/review.md,ops/evidence/osa-t10/review-round2.md,ops/evidence/osa-t10/tests-round2.md,ops/evidence/osa-t10/review-round3.md,ops/evidence/osa-t10/tests-round3.md,ops/approvals/osa-t10.md"
       ],
       "notes": [
         {
@@ -573,10 +595,31 @@
           "at": "2026-12-30T14:34:31Z",
           "role": "developer-2",
           "text": "dev commit fd45af2; tests/test_command_line.py structural C-source assertions; pytest 898 passed 27 skipped, ruff clean; reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T14:47:26Z",
+          "role": "developer-2",
+          "text": "fix commit 8082299 (ctx_1850af8ea9ca) addresses all 6 review findings; 63 subset/899 full pytest, ruff clean; round-2 tester+reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T14:52:02Z",
+          "role": "developer-2",
+          "text": "round-2 Codex REQUEST CHANGES (ctx_449255adc470): 3 medium + low gaps; dev fix follow-up dispatched"
+        },
+        {
+          "at": "2026-12-30T15:10:12Z",
+          "role": "developer-2",
+          "text": "Codex round3 APPROVE on aa919c1; PR #1042 opened; registered 2026-12-30-cantools-1042"
+        },
+        {
+          "at": "2026-12-30T15:10:12Z",
+          "role": "manager",
+          "text": "submitted https://github.com/cantools/cantools/pull/1042"
         }
       ],
       "created": "2026-12-30T09:52:24Z",
-      "updated": "2026-12-30T14:34:31Z"
+      "updated": "2026-12-30T15:10:12Z",
+      "pr_url": "https://github.com/cantools/cantools/pull/1042"
     },
     {
       "id": "osa-t11",
@@ -633,16 +676,16 @@
       "title": "Classic ELB: cookie stickiness policies (floci #12888)",
       "kind": "development",
       "role": "developer-1",
-      "status": "testing",
+      "status": "cancelled",
       "priority": 1,
       "repo": "floci-io/floci",
       "issue": 12888,
       "dedupe_key": "floci-io/floci#12888",
       "deps": [],
-      "owner": "developer-1",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T14:47:51Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t12",
       "artifacts": [
         "ops/evidence/osa-t12/dev-report.md"
@@ -667,10 +710,20 @@
           "at": "2026-12-30T14:29:40Z",
           "role": "developer-1",
           "text": "dev fix commit 8699e68 (ctx_a0ba053777c6): omitted PolicyNames 400 preserves listener; XML-forbidden cookie chars rejected; persistence/HTTPS/SSL/replacement tests added; Service 51/51, Integration 23/23, Isolation 2/2; round-2 tester+reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T15:01:24Z",
+          "role": "developer-1",
+          "text": "focus fix 43d4550: PolicyNames scalar-member parsing; XML-cleaned error boundary; parsed describe assertions; tests 52/23/2, checkstyle/docs/partition pass; round-3 tester+reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T15:05:14Z",
+          "role": "manager",
+          "text": "stopped before submission: competing draft PR floci-io/floci#13086 by matheusandre1 (opened 2026-12-30T14:48Z, Closes #12888) implements the same five Classic ELB stickiness actions; Codex round3 APPROVE on 43d4550 and 77 tests pass, patch retained for reference only; not duplicated upstream"
         }
       ],
       "created": "2026-12-30T12:47:50Z",
-      "updated": "2026-12-30T14:29:40Z"
+      "updated": "2026-12-30T15:05:14Z"
     },
     {
       "id": "osa-t13",

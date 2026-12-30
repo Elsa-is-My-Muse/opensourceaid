@@ -9,13 +9,13 @@
   "stats": {
     "contributors": 1,
     "volunteers_registered": 0,
-    "projects": 9,
-    "records_total": 9,
-    "pr_total": 9,
+    "projects": 10,
+    "records_total": 10,
+    "pr_total": 10,
     "merged": 1,
     "accepted_manually": 0,
     "accepted": 1,
-    "open": 8,
+    "open": 9,
     "closed_unaccepted": 0,
     "other_total": 0,
     "as_of": "2026-12-30"
@@ -52,8 +52,8 @@
       "accepted": 1,
       "merged": 1,
       "accepted_manually": 0,
-      "pr_total": 9,
-      "pr_open": 8,
+      "pr_total": 10,
+      "pr_open": 9,
       "other": 0,
       "skills": [],
       "interests": [],
@@ -179,6 +179,19 @@
       "status_label": "Open",
       "date": "2026-12-30",
       "summary": "Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats."
+    },
+    {
+      "id": "2026-12-30-cantools-1042",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "cantools/cantools",
+      "url": "https://github.com/cantools/cantools/pull/1042",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Decouple generate_c_source tests from full-file snapshots using structural assertions over generated C, macros, structs, functions and fuzzer build."
     }
   ]
 }

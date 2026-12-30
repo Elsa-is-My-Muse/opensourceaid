@@ -97,3 +97,43 @@ All Maven commands used `G:/test/work/tools/apache-maven-3.10.0/bin/mvn` with `M
 ### Still not verified
 
 Same gaps as above: full `mvn test` suite, AWS SDK compatibility suite, native build, Docker tests, and a real storage-file restart (the persistence round trip uses `JacksonConfig.jsonMapper()`, the storage JSON mapper, rather than a new `ClassicLoadBalancer` service instance over a persistent file). The default-locale `checkstyle:check` still reports the same 161 pre-existing ImportOrder false positives across unrelated files; English-locale checkstyle is clean.
+
+## Round-2 review fixes (third commit)
+
+Review: `G:/test/opensourceaid/ops/evidence/osa-t12/review-round2.md` returned REQUEST CHANGES; independent round-2 tests: `G:/test/opensourceaid/ops/evidence/osa-t12/tests-round2.md`.
+
+- New commit: `43d455050b13ee4144c8f0efd65d2e1addff5b76` on `osa/osa-t12`, on top of `8699e68c54f37d67960032f4baf8d3c180bbb265` (history not amended).
+- Message: `fix(elb): reject malformed listener policy lists and sanitize error XML`
+- Author/committer: `Elsa-is-My-Muse <chenkanghao001@outlook.com>` (no AI attribution trailers).
+
+### Changes in the round-2 fix commit
+
+| File | Change |
+|------|--------|
+| `src/main/java/io/floci/aws/services/elb/ElbClassicQueryHandler.java` | Replaced `listSupplied` + `AwsQueryLists.values` with `policyNamesParam`: presence and extraction now use the scalar-member rules. The bare `PolicyNames=` marker (empty value) and numbered members with empty values (`PolicyNames.member.1=` / `PolicyNames.1=`) yield an explicit empty list (clear). Numbered nonempty values, including whitespace `" "`, reach policy lookup unchanged (so `%20` yields 400 `PolicyNotFound` and leaves the listener intact). Malformed nonempty forms (bare nonempty `PolicyNames=name`, nested member fields such as `PolicyNames.member.1.Name=...`, other `PolicyNames.*` keys, or bare marker mixed with numbered members) return 400 `ValidationError` before mutation. `xmlError` now passes the message through `XmlBuilder.cleaned`, so echoed forbidden characters (e.g. U+0001 in `CookieExpirationPeriod` or unknown policy names) are replaced by U+FFFD and the error XML stays parseable with its error code. |
+| `src/test/java/io/floci/aws/services/elb/ElbClassicIntegrationTest.java` | Added request-level assertions for `PolicyNames.member.1=" "` (400 `PolicyNotFound`), bare nonempty `PolicyNames=sticky-app` (400 `ValidationError`), and nested `PolicyNames.member.1.Name=sticky-app` (400 `ValidationError`), each followed by an XML-path check that the listener still enables `sticky-app`. Added parsed checks for the two post-rejection describe responses (listener policy, both policy collections, both policy descriptions). Added error-boundary tests with U+0001 in `CookieExpirationPeriod` (`ValidationError`) and in unknown policy names for both describe and set (`PolicyNotFound`), asserting the error body parses via the XML path, contains no U+0001, and that the listener association survives the failed set. Added `assertListenerPolicyIs` helper. |
+| `src/test/java/io/floci/aws/services/elb/ElbClassicServiceTest.java` | Added `setListenerPoliciesTreatsAWhitespaceNameAsUnknownAndKeepsTheEnabledOne` (400 `PolicyNotFound`, association preserved). |
+| `docs/services/elb-classic.md` | Documented explicit-empty clearing via `PolicyNames=` or empty numbered members and rejection of malformed nonempty forms. |
+
+### Commands run and outcomes (round-2 fixes)
+
+All Maven commands used `G:/test/work/tools/apache-maven-3.10.0/bin/mvn` with `MAVEN_OPTS="-Duser.language=en -Duser.country=US"`.
+
+1. `mvn -B checkstyle:check test -Dtest=ElbClassicServiceTest -DfailIfNoTests=false`
+   - Result: BUILD SUCCESS. Checkstyle: 0 violations. Tests run: 52, Failures: 0, Errors: 0, Skipped: 0.
+2. `mvn -B test -Dtest=ElbClassicIntegrationTest -DfailIfNoTests=false`
+   - Result: BUILD SUCCESS. Tests run: 23, Failures: 0, Errors: 0, Skipped: 0.
+3. `mvn -B test -Dtest=ElbClassicAccountIsolationTest -DfailIfNoTests=false`
+   - Result: BUILD SUCCESS. Tests run: 2, Failures: 0, Errors: 0, Skipped: 0.
+4. `python tools/docs/regen_action_docs.py --strict`
+   - Result: exit 0, no warnings.
+5. `python tools/docs/check_service_matrix.py --strict`
+   - Result: exit 0, no warnings.
+6. `python tools/partition/partition_literals.py --check`
+   - Result: exit 0, "partition literals match baseline.tsv (150 gated occurrence(s) remaining)".
+
+Focused total after round-2 fixes: 77 tests (52 service + 23 integration + 2 account isolation), all passing.
+
+### Still not verified
+
+Same gaps as above: full `mvn test` suite, AWS SDK compatibility suite, native build, Docker tests, and a real storage-file restart.

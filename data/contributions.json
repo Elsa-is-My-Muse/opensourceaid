@@ -99,6 +99,17 @@
       "status": "open",
       "date": "2026-12-30",
       "summary": "Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats."
+    },
+    {
+      "id": "2026-12-30-cantools-1042",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "cantools/cantools",
+      "url": "https://github.com/cantools/cantools/pull/1042",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Decouple generate_c_source tests from full-file snapshots using structural assertions over generated C, macros, structs, functions and fuzzer build."
     }
   ]
 }
