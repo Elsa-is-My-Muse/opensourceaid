@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T06:23:52Z",
+  "generated_at": "2026-12-30T07:08:04Z",
   "requests": [
     {
       "number": 3,
@@ -12,7 +12,7 @@
       ],
       "created_at": "2026-12-30T06:23:33Z",
       "updated_at": "2026-12-30T06:23:33Z",
-      "excerpt": "SAMPLE — replace with a real project before publishing. Fictional project: example org/ledger notes . This post demonstrates the fields and the level of detail that gets answered…"
+      "excerpt": "SAMPLE — replace with a real project before publishing. Fictional project: example-org/ledger-notes . This post demonstrates the fields and the level of detail that gets answered…"
     }
   ]
 }
