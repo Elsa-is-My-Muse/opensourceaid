@@ -1,0 +1,67 @@
+== green run: 2026-12-30T15:33:03Z ==
+485:    case stdAc::opmode_t::kDry: return kDaikinDry;
+512:    case kDaikinDry: return stdAc::opmode_t::kDry;
+2240:    case stdAc::opmode_t::kDry:   return kDaikin176Dry;
+2253:    case kDaikin176Dry:  return stdAc::opmode_t::kDry;
+2620:    case stdAc::opmode_t::kDry: return kDaikin128Dry;
+2633:    case kDaikin128Dry: return stdAc::opmode_t::kDry;
+3517:    case stdAc::opmode_t::kDry: return kDaikin64Dry;
+3531:    case kDaikin64Dry:  return stdAc::opmode_t::kDry;
+--- make ir_Daikin_test IRac_test ---
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -I../src -I. -c ../src/ir_Daikin.cpp
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a ir_Daikin_test.o gtest.a gmock.a -o ir_Daikin_test
+g++ -isystem ../lib/googletest/googletest/include -isystem ../lib/googletest/googlemock/include -DUNIT_TEST -D_IR_LOCALE_=en-AU -g -Wall -Wextra -Werror -pthread -std=gnu++11 -lpthread IRutils.o IRtimer.o IRsend.o IRrecv.o IRac.o ir_GlobalCache.o IRtext.o ir_Airton.o ir_Airwell.o ir_Aiwa.o ir_Amcor.o ir_Argo.o ir_Arris.o ir_BluestarHeavy.o ir_Bosch.o ir_Bose.o ir_Carrier.o ir_ClimaButler.o ir_Coolix.o ir_Corona.o ir_Daikin.o ir_Delonghi.o ir_Denon.o ir_Dish.o ir_Doshisha.o ir_Ecoclim.o ir_Electra.o ir_EliteScreens.o ir_Epson.o ir_Eurom.o ir_Fujitsu.o ir_GICable.o ir_Goodweather.o ir_Gorenje.o ir_Gree.o ir_Haier.o ir_Hitachi.o ir_Inax.o ir_JVC.o ir_Kelon.o ir_Kelvinator.o ir_LG.o ir_Lasertag.o ir_Lego.o ir_Lutron.o ir_MWM.o ir_Magiquest.o ir_Metz.o ir_Midea.o ir_MilesTag2.o ir_Mirage.o ir_Mitsubishi.o ir_MitsubishiHeavy.o ir_Multibrackets.o ir_NEC.o ir_Neoclima.o ir_Nikai.o ir_Panasonic.o ir_Pioneer.o ir_Pronto.o ir_RC5_RC6.o ir_RCMM.o ir_Rhoss.o ir_Samsung.o ir_Sanyo.o ir_Sharp.o ir_Sherwood.o ir_Sony.o ir_Symphony.o ir_Tcl.o ir_Technibel.o ir_Teco.o ir_Teknopoint.o ir_Toshiba.o ir_Toto.o ir_Transcold.o ir_Trotec.o ir_Truma.o ir_Vestel.o ir_Voltas.o ir_Whirlpool.o ir_Whynter.o ir_Wowwee.o ir_Xmp.o ir_York.o ir_Zepeal.o gtest_main.a gmock_main.a IRac_test.o gtest.a gmock.a -o IRac_test
+make: Leaving directory '/home/elsa/osa-t19-build/test'
+--- ./test/ir_Daikin_test --gtest_filter=TestDaikin128Class.* ---
+[ RUN      ] TestDaikin128Class.OperatingMode
+[       OK ] TestDaikin128Class.OperatingMode (0 ms)
+[ RUN      ] TestDaikin128Class.convertMode
+[       OK ] TestDaikin128Class.convertMode (0 ms)
+[ RUN      ] TestDaikin128Class.Quiet
+[       OK ] TestDaikin128Class.Quiet (0 ms)
+[ RUN      ] TestDaikin128Class.Powerful
+[       OK ] TestDaikin128Class.Powerful (0 ms)
+[ RUN      ] TestDaikin128Class.Temperature
+[       OK ] TestDaikin128Class.Temperature (0 ms)
+[ RUN      ] TestDaikin128Class.HumanReadable
+[       OK ] TestDaikin128Class.HumanReadable (0 ms)
+[ RUN      ] TestDaikin128Class.Clock
+[       OK ] TestDaikin128Class.Clock (0 ms)
+[ RUN      ] TestDaikin128Class.Timers
+[       OK ] TestDaikin128Class.Timers (0 ms)
+[ RUN      ] TestDaikin128Class.ReconstructKnownState
+[       OK ] TestDaikin128Class.ReconstructKnownState (0 ms)
+[ RUN      ] TestDaikin128Class.Issue1754_HeatMode
+[       OK ] TestDaikin128Class.Issue1754_HeatMode (0 ms)
+[----------] 16 tests from TestDaikin128Class (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 16 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 16 tests.
+ir_Daikin_test(TestDaikin128Class.*) exit=0
+--- ./test/IRac_test --gtest_filter=TestIRac.Daikin128* ---
+Running main() from ../lib/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TestIRac.Daikin128*
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from TestIRac
+[ RUN      ] TestIRac.Daikin128
+[       OK ] TestIRac.Daikin128 (0 ms)
+[ RUN      ] TestIRac.Daikin128DryMode
+[       OK ] TestIRac.Daikin128DryMode (0 ms)
+[----------] 2 tests from TestIRac (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 2 tests.
+IRac_test(TestIRac.Daikin128*) exit=0
+--- full ./test/ir_Daikin_test ---
+[----------] Global test environment tear-down
+[==========] 149 tests from 21 test suites ran. (10 ms total)
+[  PASSED  ] 149 tests.
+full ir_Daikin_test exit=0
+--- full ./test/IRac_test ---
+[----------] Global test environment tear-down
+[==========] 87 tests from 1 test suite ran. (16 ms total)
+[  PASSED  ] 87 tests.
+full IRac_test exit=0

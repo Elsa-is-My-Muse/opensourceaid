@@ -79,6 +79,17 @@
       "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
     },
     {
+      "id": "2026-12-30-irremoteesp8266-2320",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2320",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Fix IRDaikin128::convertMode() mapping Dry to the DAIKIN128 Dry constant with GoogleTest coverage."
+    },
+    {
       "id": "2026-12-30-drawsvg-160",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

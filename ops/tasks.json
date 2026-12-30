@@ -494,7 +494,7 @@
       "title": "MQTT consumer: read MQTT 5 user-properties (#11258)",
       "kind": "development",
       "role": "developer-2",
-      "status": "in_progress",
+      "status": "testing",
       "priority": 2,
       "repo": "influxdata/telegraf",
       "issue": 11258,
@@ -533,10 +533,15 @@
           "at": "2026-12-30T15:16:09Z",
           "role": "developer-3",
           "text": "round-2 Codex REQUEST CHANGES (ctx_2b6ca93d4ad7): 2 high (run isolation/callback fencing, stalled write deadlines), 4 medium, 2 low; tester round2 PASS; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T15:43:35Z",
+          "role": "developer-3",
+          "text": "round-2 fix commit 411f73c (ctx_5031a9140be8): run isolation/fencing, interruptible transport, per-generation recovery, deadline classification, SUBACK validation, retired tracking maps, attempt cancel, async ack cause; round-3 review+tests dispatched"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T15:16:09Z"
+      "updated": "2026-12-30T15:43:35Z"
     },
     {
       "id": "osa-t09",
@@ -1020,44 +1025,81 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T17:21:04Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t18",
+      "artifacts": [
+        "ops/evidence/osa-t18/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T15:21:04Z",
           "role": "developer-2",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T15:38:56Z",
+          "role": "developer-2",
+          "text": "dev commit 3f1247a1: wildcard PUBLISH topic validation (packet parser/serializer + client API), tests pass in WSL; ECA human prerequisite; reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T15:43:24Z",
+          "role": "developer-2",
+          "text": "Codex review REQUEST CHANGES (ctx_182340a09264): restored persisted wildcard command handling, test harness attribution, parallel test IDs, serializer alias/# tests, remove AI co-author trailer; dev fix dispatched"
         }
       ],
       "created": "2026-12-30T15:21:03Z",
-      "updated": "2026-12-30T15:21:04Z"
+      "updated": "2026-12-30T15:43:24Z"
     },
     {
       "id": "osa-t19",
       "title": "IRremoteESP8266: DAIKIN128 IRac convertMode maps Dry to Cool (#2309)",
       "kind": "development",
       "role": "developer-3",
-      "status": "in_progress",
+      "status": "done",
       "priority": 2,
       "repo": "crankyoldgit/IRremoteESP8266",
       "issue": 2309,
       "dedupe_key": "crankyoldgit/IRremoteESP8266#2309",
       "deps": [],
-      "owner": "developer-3",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T17:21:04Z",
-      "branch": null,
-      "artifacts": [],
+      "lease_expires_at": null,
+      "branch": "osa/osa-t19",
+      "artifacts": [
+        "ops/evidence/osa-t19/dev-report.md",
+        "ops/evidence/osa-t19/dev-report.md,ops/evidence/osa-t19/review.md",
+        "ops/evidence/osa-t19/dev-report.md,ops/evidence/osa-t19/review.md,ops/evidence/osa-t19/tests.md,ops/approvals/osa-t19.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T15:21:04Z",
           "role": "developer-3",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T15:34:29Z",
+          "role": "developer-3",
+          "text": "dev commit d7f56515; dry->kDaikin128Dry; ir_Daikin_test 149/149, IRac_test 87/87, cpplint clean; reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T15:38:56Z",
+          "role": "developer-3",
+          "text": "Codex APPROVE d7f56515; ir_Daikin_test 149/149, IRac_test 87/87; tester dispatched"
+        },
+        {
+          "at": "2026-12-30T15:44:19Z",
+          "role": "developer-3",
+          "text": "Codex APPROVE d7f56515; tests PASS; PR #2320 opened; registered 2026-12-30-irremoteesp8266-2320"
+        },
+        {
+          "at": "2026-12-30T15:44:19Z",
+          "role": "manager",
+          "text": "submitted https://github.com/crankyoldgit/IRremoteESP8266/pull/2320"
         }
       ],
       "created": "2026-12-30T15:21:04Z",
-      "updated": "2026-12-30T15:21:04Z"
+      "updated": "2026-12-30T15:44:19Z",
+      "pr_url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2320"
     }
   ]
 }

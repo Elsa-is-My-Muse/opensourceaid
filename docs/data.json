@@ -9,13 +9,13 @@
   "stats": {
     "contributors": 1,
     "volunteers_registered": 0,
-    "projects": 10,
-    "records_total": 10,
-    "pr_total": 10,
+    "projects": 11,
+    "records_total": 11,
+    "pr_total": 11,
     "merged": 1,
     "accepted_manually": 0,
     "accepted": 1,
-    "open": 9,
+    "open": 10,
     "closed_unaccepted": 0,
     "other_total": 0,
     "as_of": "2026-12-30"
@@ -52,8 +52,8 @@
       "accepted": 1,
       "merged": 1,
       "accepted_manually": 0,
-      "pr_total": 10,
-      "pr_open": 9,
+      "pr_total": 11,
+      "pr_open": 10,
       "other": 0,
       "skills": [],
       "interests": [],
@@ -153,6 +153,19 @@
       "status_label": "Merged",
       "date": "2026-12-30",
       "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
+    },
+    {
+      "id": "2026-12-30-irremoteesp8266-2320",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2320",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Fix IRDaikin128::convertMode() mapping Dry to the DAIKIN128 Dry constant with GoogleTest coverage."
     },
     {
       "id": "2026-12-30-drawsvg-160",
