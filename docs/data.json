@@ -9,13 +9,13 @@
   "stats": {
     "contributors": 1,
     "volunteers_registered": 0,
-    "projects": 6,
-    "records_total": 6,
-    "pr_total": 6,
+    "projects": 7,
+    "records_total": 7,
+    "pr_total": 7,
     "merged": 1,
     "accepted_manually": 0,
     "accepted": 1,
-    "open": 5,
+    "open": 6,
     "closed_unaccepted": 0,
     "other_total": 0,
     "as_of": "2026-12-30"
@@ -52,8 +52,8 @@
       "accepted": 1,
       "merged": 1,
       "accepted_manually": 0,
-      "pr_total": 6,
-      "pr_open": 5,
+      "pr_total": 7,
+      "pr_open": 6,
       "other": 0,
       "skills": [],
       "interests": [],
@@ -140,6 +140,19 @@
       "status_label": "Merged",
       "date": "2026-12-30",
       "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
+    },
+    {
+      "id": "2026-12-30-devrescue-65",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "brunnojob/devrescue",
+      "url": "https://github.com/brunnojob/devrescue/pull/65",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats."
     }
   ]
 }

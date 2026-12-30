@@ -1,0 +1,10 @@
+osa-t13 was amended in place (read-only; do not modify repositories): brunnojob/devrescue branch osa/osa-t13 is now at 5eae092b (base d5e752ba).
+
+Changes addressing your review:
+1. Token rules now use lookarounds based on the allowed token alphabet so hyphen-ending Google-style keys (and sk-/xoxb- style tokens) are masked even when followed by '/' or end of string. Added a synthetic unit case and a CLI path fixture with a hyphen-ending fake Google-style key asserting the unflagged report contains it and every flagged export removes it.
+2. Quoted single- and double-quoted password/token values are handled whole before unquoted alternatives, both for assignment forms and CLI arguments, with a fallback for unterminated quotes; tests cover synthetic multiword values with punctuation, a following harmless field, and idempotency of a second redaction pass.
+3. Tests strengthened: Markdown asserts the placeholder / absence of the local part; SARIF asserts both findings remain with rule IDs typescript and go-build.
+
+Verification: npm test 69 tests (67 pass, 0 fail, 2 pre-existing Windows symlink skips); redact-specific tests 5/5; npm run demo and npm pack --dry-run OK; fixture scan 0/19 changed; git diff --check clean. Details: G:\test\opensourceaid\ops\evidence\osa-t13\tests.md.
+
+Diff-only static review: please do not write or compile probes. Review git -C G:/test/work/upstream/devrescue diff d5e752ba..osa/osa-t13, update G:\test\opensourceaid\ops\evidence\osa-t13\review.md with the verdict, and reply with it.

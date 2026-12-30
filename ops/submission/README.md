@@ -14,6 +14,7 @@ explicit approval. Each approved task has a branch in a local clone; the hub rep
 | osa-t11 | pylessard/python-udsoncan #321/#322 | `G:\test\work\upstream\udsoncan` | `osa/osa-t11` @ `589acb1` | `2af93f3` | `ops/approvals/osa-t11.md` |
 | osa-t05 | nanopb/nanopb #1272 | `G:\test\work\upstream\nanopb` | `osa/osa-t05` @ `cfc6186` | `87bc907` | `ops/approvals/osa-t05.md` (submitted: PR #1278) |
 | osa-t04 | open62541/open62541 #1413 | `G:\test\work\upstream\open62541` | `osa/osa-t04` @ `1d7e16d` | `3f45395` | `ops/approvals/osa-t04.md` (submitted: PR #8912) |
+| osa-t13 | brunnojob/devrescue #35 | `G:\test\work\upstream\devrescue` | `osa/osa-t13` @ `482672ab` | `01701f48` | `ops/approvals/osa-t13.md` (submitted: PR #65) |
 
 ## Pre-submission checks (repeat right before submitting)
 

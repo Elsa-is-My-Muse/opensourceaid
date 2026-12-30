@@ -4,17 +4,17 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **6 upstream projects**: **6 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **7 upstream projects**: **7 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 6 | 1 | 0 | 5 | 0 |
+| 7 | 1 | 0 | 6 | 0 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 6 | 1 | 0 | 5 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 7 | 1 | 0 | 6 | 0 | 0 |
 
 ## Pull request records
 
@@ -26,6 +26,7 @@ As of **2026-12-30**, verified records from **1 contributors** cover **6 upstrea
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | open62541/open62541 | [link](https://github.com/open62541/open62541/pull/8912) | Open | Add unit tests for OperationLimits nodes and maxNodesPerMethodCall boundary handling. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | nanopb/nanopb | [link](https://github.com/nanopb/nanopb/pull/1278) | Open | Reuse the active decode walk state when releasing allocations on nested decode errors, avoiding an extra walk stack buffer. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | liuguowei4/LocalDoc | [link](https://github.com/liuguowei4/LocalDoc/pull/19) | Merged | Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list). |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | brunnojob/devrescue | [link](https://github.com/brunnojob/devrescue/pull/65) | Open | Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats. |
 
 ## Other deliveries
 

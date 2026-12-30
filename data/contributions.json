@@ -66,6 +66,17 @@
       "status": "merged",
       "date": "2026-12-30",
       "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
+    },
+    {
+      "id": "2026-12-30-devrescue-65",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "brunnojob/devrescue",
+      "url": "https://github.com/brunnojob/devrescue/pull/65",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats."
     }
   ]
 }

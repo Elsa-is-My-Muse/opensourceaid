@@ -590,6 +590,130 @@
       "created": "2026-12-30T10:47:20Z",
       "updated": "2026-12-30T11:04:04Z",
       "pr_url": "https://github.com/pylessard/python-udsoncan/pull/323"
+    },
+    {
+      "id": "osa-t12",
+      "title": "Classic ELB: cookie stickiness policies (floci #12888)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "in_progress",
+      "priority": 1,
+      "repo": "floci-io/floci",
+      "issue": 12888,
+      "dedupe_key": "floci-io/floci#12888",
+      "deps": [],
+      "owner": "developer-1",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T14:47:51Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T12:47:51Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T12:47:50Z",
+      "updated": "2026-12-30T12:47:51Z"
+    },
+    {
+      "id": "osa-t13",
+      "title": "devrescue CLI: add --redact flag for tokens/keys/emails (devrescue #35)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "done",
+      "priority": 1,
+      "repo": "brunnojob/devrescue",
+      "issue": 35,
+      "dedupe_key": "brunnojob/devrescue#35",
+      "deps": [],
+      "owner": null,
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": null,
+      "branch": "osa/osa-t13",
+      "artifacts": [
+        "ops/evidence/osa-t13/dev-report.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T12:50:00Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T12:54:11Z",
+          "role": "tester",
+          "text": "dev=developer-2; commit 4ebfc71; npm test 66/68 pass, 2 pre-existing Windows symlink skips"
+        },
+        {
+          "at": "2026-12-30T12:54:43Z",
+          "role": "reviewer",
+          "text": "independent tester verification done: fresh clone npm test 66/68 pass (2 pre-existing skips), redact tests 4/4, clean-log output identical; sent for Codex review"
+        },
+        {
+          "at": "2026-12-30T12:56:53Z",
+          "role": "reviewer",
+          "text": "Codex round 1: REQUEST_CHANGES (Google key trailing-hyphen boundary; quoted values; test assertions); sent back to developer for fixes"
+        },
+        {
+          "at": "2026-12-30T13:00:52Z",
+          "role": "reviewer",
+          "text": "round 1 fixes in 5eae092b; tester re-verified 67 pass / 2 pre-existing skips, redact tests 5/5; sent for Codex re-review"
+        },
+        {
+          "at": "2026-12-30T13:02:22Z",
+          "role": "reviewer",
+          "text": "Codex round 2: REQUEST_CHANGES (leading-hyphen lookbehind loses matches; unterminated/escaped quotes); sent back to developer"
+        },
+        {
+          "at": "2026-12-30T13:05:03Z",
+          "role": "reviewer",
+          "text": "round 2 fixes in 402c8418; tester re-verified 68 pass / 2 skipped, redact 6/6, diff-check clean; sent for Codex round 3"
+        },
+        {
+          "at": "2026-12-30T13:07:17Z",
+          "role": "manager",
+          "text": "Codex round 3: APPROVE on 402c8418; rebased onto upstream main 01701f48 (commit 482672ab, tests 92 pass/2 skipped); PR https://github.com/brunnojob/devrescue/pull/65 opened; registered"
+        },
+        {
+          "at": "2026-12-30T13:07:17Z",
+          "role": "manager",
+          "text": "submitted upstream PR #65 (open); awaiting maintainer review"
+        }
+      ],
+      "created": "2026-12-30T12:49:59Z",
+      "updated": "2026-12-30T13:07:17Z",
+      "pr_url": "https://github.com/brunnojob/devrescue/pull/65"
+    },
+    {
+      "id": "osa-t14",
+      "title": "fluss-rust: writes no longer batched after cancelled flush (#5935)",
+      "kind": "development",
+      "role": "developer-3",
+      "status": "in_progress",
+      "priority": 1,
+      "repo": "apache/fluss",
+      "issue": 5935,
+      "dedupe_key": "apache/fluss#5935",
+      "deps": [],
+      "owner": "developer-3",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T14:51:02Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T12:51:02Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T12:51:02Z",
+      "updated": "2026-12-30T12:51:02Z"
     }
   ]
 }

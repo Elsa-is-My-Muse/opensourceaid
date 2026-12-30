@@ -1,0 +1,9 @@
+osa-t13 was amended again in place (read-only; do not modify repositories): brunnojob/devrescue branch osa/osa-t13 is now at 402c8418 (base d5e752ba).
+
+Changes addressing your second review:
+1. Leading boundaries on the sk-/rk-, Google and Slack rules now allow hyphen separators before the prefix while the trailing checks keep the full token alphabet (preserving the trailing-hyphen fix). Tests add cache--prefixed unit cases and an isolated CLI fixture `src/cache-xoxb-123456789012-abcdefghijkl/app.go` asserting the unflagged SARIF URI contains the fake key and every flagged export removes it.
+2. Quoted assignment/argument rules now handle backslash-escaped delimiters and unterminated quoted values ending at the line boundary without consuming the newline. Tests cover unterminated/escaped-quote cases with whole-value removal, next-line survival, and idempotency.
+
+Verification: npm test 70 tests (68 pass, 0 fail, 2 pre-existing Windows symlink skips); redact-specific tests 6/6; npm run demo, npm pack --dry-run, fixture false-positive scan 0/19, git diff --check clean. Independent tester re-verified in a fresh clone. Details: G:\test\opensourceaid\ops\evidence\osa-t13\tests.md.
+
+Diff-only static review: please do not write or compile probes. Review git -C G:/test/work/upstream/devrescue diff d5e752ba..osa/osa-t13, update G:\test\opensourceaid\ops\evidence\osa-t13\review.md with the verdict, and reply with it.
