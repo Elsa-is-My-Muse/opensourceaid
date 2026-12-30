@@ -1,59 +1,70 @@
 # osa-t01 — resolution of Codex review findings
 
-Upstream: pylessard/python-can-isotp #146 · branch `osa/osa-t01` · amended commit `10dc1d7` (base `762a7ff`)
+Upstream: pylessard/python-can-isotp #146 · branch `osa/osa-t01` · amended commit `d35b180` (base `762a7ff`)
 
 ## Round 1 findings (first review)
 
 1. **High — finite timeout could block forever in manual mode.** Fixed: `TransportLayerLogic._receives_in_background()`
    returns `False`; `TransportLayer` returns `self.started`. Only a started threaded layer extends the wait.
-2. **Medium — wait could follow a replacement transfer.** Fixed: payloads are now tagged with the reception that
-   produced them (see round 2), so an interrupted reception never consumes another transfer's payload.
+2. **Medium — wait could follow a replacement transfer.** Fixed via per-reception payload tagging (see round 2/3).
 3. **Medium — abort test never exercised the extended wait; no bounded cleanup.** Fixed: reader threads with
-   bounded joins; the abort test waits past the timeout, asserts the reader is still alive, aborts, and asserts
-   `None` is returned. Reader exceptions are captured and re-raised on the test thread.
+   bounded joins; abort test waits past the timeout and asserts the reader is still alive.
 
 ## Round 2 findings (amended review)
 
-1. **High — a completed A followed immediately by B returned `None, A, B`.** Fixed: every queued payload is
-   recorded with the reception id that produced it (`_rx_receptions` deque, updated under `_rx_lock` together
-   with `rx_queue.put`). Multi-frame completion enqueues `(payload, rx_reception_count)`; single frames enqueue
-   `(payload, None)`. When the timeout expires during reception `N`, `recv()` waits until that reception is no
-   longer active or has been replaced, then takes the front payload **only if its tag is `N`**
-   (`_take_rx_frame_of`). A completed A is therefore returned even when B has already started or completed; B
-   stays queued for the next read.
-2. **Medium — an interrupting single frame satisfied the expired read.** Fixed by the same tagging: the
-   interrupting single frame is tagged `None`, so the wait for reception `N` returns `None` and the single-frame
-   payload stays for the next read.
-3. **Low — tests could miss a reader failure or hang in manual mode.** Fixed: `spawn_reader()` captures
-   exceptions and results; tests assert the `data` key exists and re-raise reader errors; the manual-mode test
-   runs each `recv()` in a bounded-join thread (no private-helper dependency, no unbounded direct call).
+1. **High — a completed A followed immediately by B returned `None, A, B`.** Fixed: payloads carry the id of the
+   reception that produced them and the expired read consumes only its own reception's payload (see round 3 for
+   the synchronization).
+2. **Medium — an interrupting single frame satisfied the expired read.** Fixed: single frames are tagged `None`,
+   so the wait for reception `N` returns `None` and leaves the single-frame payload for the next read.
+3. **Low — tests could miss a reader failure or hang in manual mode.** Fixed: `spawn_reader()` captures result
+   or exception; tests assert the `data` key and re-raise reader errors; manual-mode test uses bounded joins.
 
-## Regression tests added
+## Round 3 findings (third review)
 
-- `test_back_to_back_completions_return_both_messages` — A's final CF and B's First Frame are sent back-to-back
-  while the reader is in the extended wait; reads must return A then B with no errors.
-- `test_interrupting_single_frame_is_left_for_next_read` — a single frame aborts A; the expired read returns
-  `None`, `ReceptionInterruptedWithSingleFrameError` is raised, and the single frame is returned by the next read.
-- `test_recv_timeout_does_not_follow_replacement_transfer` — replacement First Frame + CFs: expired read returns
-  `None`, the replacement is returned by the next read.
-- `test_recv_timeout_in_manual_mode_stays_finite` — `TransportLayerLogic` and unstarted `TransportLayer`,
-  `timeout=0` and `0.01`, bounded join.
-- Stack tests: success (`recv` returns the full payload after a short timeout) and abort (reader alive after
-  timeout, then `None`) both use `spawn_reader` with bounded joins.
+1. **High — a concurrent clear/stop could make `recv()` raise `IndexError`.** Fixed: all accesses to
+   `rx_queue` and `_rx_receptions` happen under one `threading.Condition` (`_rx_cond`, RLock-based): the normal
+   dequeue removes the payload and its tag in the same critical section, `_enqueue_rx_frame()` appends both and
+   notifies, and `clear_rx_queue()` drains both under the same lock. A blocking wait uses
+   `Condition.wait()` / `wait(timeout)`, so the lock is released while waiting (no producer blocking on a held lock).
+2. **High — two readers could deliver B to the expired reader for A.** Fixed: a normal read removes payload and
+   tag atomically under `_rx_cond`; the expired reader only consumes the front payload when the front tag equals
+   the reception id it waited for. Once another reader has taken A (payload and tag together), the front tag is
+   B's (or the queue is empty), so the expired reader returns `None` and B stays queued.
+3. **Medium — the timeout decision and reception ID were separate reads.** Fixed: the active check, the capture
+   of `rx_reception_count` and the wait loop all run inside the same `_rx_cond` critical section, and reception
+   state transitions publish under the same lock and notify: `_start_reception_after_first_frame_if_valid()`
+   (start, FrameTooLong cancel), `_stop_receiving()` (abort/completion idle transition and single-frame
+   interrupt), and `_enqueue_rx_frame()` (completion). A replacement cannot slip between the active check and
+   the id capture.
 
-## Verification (commit `10dc1d7`)
+## Regression tests added in round 3 (all event-coordinated)
+
+- `test_clear_during_dequeue_is_serialized` — a `PausingQueue` pauses the reader after the payload is removed;
+  a concurrent `clear_rx_queue()` must wait for the lock (no half-removed payload/tag pair), then the reader
+  returns the payload and the clear completes without `IndexError`. Fails on `10dc1d7` (clear completes while
+  the reader is between payload and tag).
+- `test_two_readers_do_not_deliver_a_later_payload_to_the_expired_reader` — while reader A waits for reception A,
+  A completes, B starts and completes, and a second reader takes A under the same lock; reader A must return
+  `None` and B must remain for the next read.
+- `test_timeout_decision_and_reception_id_are_atomic` — the reader is paused inside `is_rx_active()` right at
+  the timeout decision via a thread-specific instance hook; B's First Frame is delivered while paused and B's
+  CF after resume. The expired read must return `None` (B is not adopted) and the next read returns B. Fails
+  on `10dc1d7` (returns B's payload from the expired read).
+
+Earlier round-1/2 tests remain: back-to-back completions, interrupting single frame, replacement transfer,
+manual mode bounded (`timeout=0` and `0.01`), abort, and success tests.
+
+## Verification (commit `d35b180`)
 
 ```
 $ python -m unittest test.test_transport_layer -v
-Ran 21 tests in 10.241s — OK
+Ran 24 tests in 10.558s — OK   (3 consecutive full runs OK)
 
 $ python -m unittest discover -s test -t .
-Ran 176 tests in 34.761s — OK (skipped=31: pre-existing Windows/socketcan skips)
+Ran 179 tests in 38.151s — OK (skipped=31: pre-existing Windows/socketcan skips)
 ```
 
-Repeat runs: `TestRecvTimeoutSingleLayer` passed 5/5 times; the two threaded stack tests passed 3/3 times.
-Against the previous amended commit (`63fcff4`) both new regression tests fail as expected:
-`test_back_to_back_completions_return_both_messages` returns `None` instead of A, and
-`test_interrupting_single_frame_is_left_for_next_read` returns the single frame from the expired read.
-
-Line endings: CRLF on both base and branch; `git diff --check` clean with `core.whitespace=cr-at-eol`.
+Against `10dc1d7`: the clear race test fails (clearer is not serialized), the two-reader test errors
+(`_rx_cond` missing on old lock model), and the timeout-decision test fails (returns B's payload from the
+expired read). Line endings: CRLF preserved; `git diff --check` clean with `core.whitespace=cr-at-eol`.

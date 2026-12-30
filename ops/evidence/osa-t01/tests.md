@@ -72,3 +72,15 @@ errors). Amended commit `10dc1d7`: payloads are tagged with their originating re
 (`_rx_receptions` + `_rx_lock`), the expired read consumes only a payload tagged with the reception it
 waited for, and tests use a `spawn_reader()` helper with bounded joins. Re-verified:
 `test.test_transport_layer` 21 tests OK (repeat runs 5/5 and 3/3), full suite 176 tests OK (skipped=31).
+
+## Review round 4 (commit `d35b180`)
+
+Third review (ops/evidence/osa-t01/review.md) requested changes on three concurrency interleavings
+(clear/stop during dequeue -> IndexError; two readers misdelivering B to the expired reader for A;
+timeout-decision vs reception-id race). Amended commit `d35b180`: all rx_queue/_rx_receptions access and
+reception state transitions now happen under one `threading.Condition` (RLock) with `wait()` releasing the
+lock while blocking; payload and tag are always added/removed together. Added three event-coordinated
+regression tests (`test_clear_during_dequeue_is_serialized`,
+`test_two_readers_do_not_deliver_a_later_payload_to_the_expired_reader`,
+`test_timeout_decision_and_reception_id_are_atomic`). Re-verified: `test.test_transport_layer` 24 tests OK
+(3 repeats), full suite 179 tests OK (skipped=31).

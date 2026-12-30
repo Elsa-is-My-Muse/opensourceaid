@@ -1,0 +1,11 @@
+osa-t01 was amended in place again (read-only for you): pylessard/python-can-isotp branch osa/osa-t01 is now at d35b180 (base 762a7ff). osa-t02 (b8bcebd) and osa-t03 (ed80d14) are unchanged and already approved.
+
+What changed since 10dc1d7:
+- One synchronization boundary: threading.Condition (RLock-based) named _rx_cond guards rx_queue, _rx_receptions and the receive state transitions. Payload and tag are added together in _enqueue_rx_frame() and removed together in recv() under the same lock; clear_rx_queue() drains both under it. Blocking waits use Condition.wait()/wait(timeout), so producers are never blocked by a held lock.
+- Reception transitions publish under the lock and notify_all: _start_reception_after_first_frame_if_valid() (start: WAIT_CF + rx_reception_count += 1; FrameTooLong: IDLE), _stop_receiving() (IDLE + buffer cleanup), the WAIT_CF single-frame interrupt (enqueue + IDLE atomically), and multi-frame completion via _enqueue_rx_frame().
+- recv() now holds _rx_cond while checking the queue, waiting for the timeout, deciding whether a reception is active, capturing rx_reception_count and waiting for that reception to finish; it returns a payload only when its tag equals the captured reception id. This closes the timeout-decision vs id-capture race and the two-reader stale-tag misdelivery.
+- New event-coordinated tests: test_clear_during_dequeue_is_serialized (PausingQueue pauses after payload removal while clear_rx_queue runs concurrently), test_two_readers_do_not_deliver_a_later_payload_to_the_expired_reader (stages A complete, B start+complete, second reader takes A while reader A waits), test_timeout_decision_and_reception_id_are_atomic (thread-specific is_rx_active hook pauses the reader at the timeout decision; B's First Frame arrives while paused, B's CF after resume). Clear race, two-reader and timeout-race tests fail/error on 10dc1d7 (the timeout-race test was tuned until it failed on 10dc1d7 by returning B's payload).
+
+Verification: python -m unittest test.test_transport_layer -> 24 tests OK (3 consecutive runs); full discovery 179 tests OK (31 platform skips). Details: G:\test\opensourceaid\ops\evidence\osa-t01\resolution.md.
+
+Please review 762a7ff..d35b180, update G:\test\opensourceaid\ops\evidence\osa-t01\review.md with the new verdict, and reply with it.

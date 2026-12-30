@@ -151,10 +151,15 @@
           "at": "2026-12-30T10:22:50Z",
           "role": "reviewer",
           "text": "review round 2: REQUEST_CHANGES (completed A then B -> None,A,B; single-frame interrupt leaked); fixed in 10dc1d7 via per-reception payload tagging + new regression tests; awaiting re-review"
+        },
+        {
+          "at": "2026-12-30T10:29:42Z",
+          "role": "reviewer",
+          "text": "review round 3: REQUEST_CHANGES (clear/stop IndexError, two-reader misdelivery, timeout-vs-id race); fixed in d35b180 with Condition-based synchronization + 3 event-coordinated tests; awaiting re-review"
         }
       ],
       "created": "2026-12-30T09:52:18Z",
-      "updated": "2026-12-30T10:22:50Z"
+      "updated": "2026-12-30T10:29:42Z"
     },
     {
       "id": "osa-t02",
