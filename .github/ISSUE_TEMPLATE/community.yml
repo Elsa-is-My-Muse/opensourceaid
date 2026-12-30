@@ -1,0 +1,41 @@
+name: "[Community] Project recommendation, experience, or partner search"
+description: "Recommend a project worth helping, share a story, or look for a collaborator. / 推荐项目、分享经验或找搭档。"
+title: "[Community] "
+labels: ["community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Anything public and respectful is welcome here — write in any language. No secrets, private data, or confidential code.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Type / 类型"
+      options:
+        - "Project worth helping / 推荐需要帮助的项目"
+        - "Experience or story / 经验分享"
+        - "Looking for a partner / 找搭档"
+        - "Compute experiment idea / 算力实验设想"
+        - "Other / 其他"
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: "Details / 内容"
+      description: "Include public links. For a project recommendation, say what kind of help it needs."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Extra context (optional) / 补充信息（可选）"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Checklist / 确认"
+      options:
+        - label: "This is public-safe: no secrets, private logs, or confidential code. / 内容可公开，不含密钥、私人日志或内部代码。"
+          required: true

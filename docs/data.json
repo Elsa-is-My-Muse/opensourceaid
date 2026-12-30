@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "name": "OpenSourceAid",
+    "tagline": "Lend a hand — or a GPU — to open source projects that need it.",
+    "repo": "YOUR_GITHUB_USERNAME/opensourceaid",
+    "repo_url": "",
+    "as_of": "2026-12-30"
+  },
+  "stats": {
+    "contributors": 0,
+    "volunteers_registered": 0,
+    "projects": 0,
+    "records_total": 0,
+    "pr_total": 0,
+    "merged": 0,
+    "accepted_manually": 0,
+    "accepted": 0,
+    "open": 0,
+    "closed_unaccepted": 0,
+    "other_total": 0,
+    "as_of": "2026-12-30"
+  },
+  "tiers": [
+    {
+      "key": "core",
+      "label": "Core Hand",
+      "min_accepted": 10
+    },
+    {
+      "key": "skilled",
+      "label": "Skilled Hand",
+      "min_accepted": 3
+    },
+    {
+      "key": "rising",
+      "label": "Rising Hand",
+      "min_accepted": 1
+    },
+    {
+      "key": "newcomer",
+      "label": "Newcomer",
+      "min_accepted": 0
+    }
+  ],
+  "volunteers": [],
+  "records": []
+}

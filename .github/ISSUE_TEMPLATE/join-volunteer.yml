@@ -1,0 +1,67 @@
+name: "[Volunteer] Join the volunteer list"
+description: "Tell the community what you can help with. Maintainers add you to data/volunteers.json and the dashboard. / 登记成为志愿者。"
+title: "[Volunteer] "
+labels: ["volunteer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Optional but helpful: it lets request authors and maintainers find you. Your entry only contains what you write here.
+  - type: input
+    id: github
+    attributes:
+      label: "GitHub login / GitHub 用户名"
+      placeholder: "your-login"
+    validations:
+      required: true
+  - type: input
+    id: display
+    attributes:
+      label: "Display name (optional) / 展示昵称（可选）"
+      placeholder: "How you want to be listed"
+    validations:
+      required: false
+  - type: checkboxes
+    id: skills
+    attributes:
+      label: "What can you help with? / 你能帮什么？"
+      options:
+        - label: "Bug fixes / 修 bug"
+        - label: "Code review / 代码审查"
+        - label: "Testing / reproduction / 测试、复现"
+        - label: "Documentation / 文档"
+        - label: "Translation / 翻译"
+        - label: "Spare compute / 算力支持"
+        - label: "Design / UI / 设计"
+        - label: "Mentoring / scoping / 答疑、把关范围"
+  - type: textarea
+    id: intro
+    attributes:
+      label: "Short intro / 自我介绍"
+      description: "A sentence or two: your background and what kind of help you enjoy. Public — no private contact details."
+      placeholder: "Backend engineer. Happy to review small Python PRs or reproduce bugs on Linux."
+    validations:
+      required: true
+  - type: input
+    id: timezone
+    attributes:
+      label: "Timezone / 时区"
+      placeholder: "UTC+8"
+    validations:
+      required: false
+  - type: input
+    id: links
+    attributes:
+      label: "Public links (optional) / 公开链接（可选）"
+      placeholder: "https://github.com/your-login"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Checklist / 确认"
+      options:
+        - label: "I agree to be listed publicly in data/volunteers.json and on the dashboard / 同意在志愿者列表和看板上公开展示"
+          required: true
+        - label: "No secrets or private contact details are included / 不含密钥或私人联系方式"
+          required: true

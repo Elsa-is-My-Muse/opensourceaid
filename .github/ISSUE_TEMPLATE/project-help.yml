@@ -1,0 +1,84 @@
+name: "[Help] Project help request"
+description: "Ask volunteers for help with a public open source project — code, tests, docs, review, or a bounded compute experiment. / 为公开开源项目求助：代码、测试、文档、审查或一次边界清晰的算力实验。"
+title: "[Help] "
+labels: ["help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Write in any language — use the one that is clearest for you. / 可以用任何语言填写。**
+        One issue, one problem. Public links only: never paste API keys, passwords, private logs, or internal code.
+        Read the [guide for help seekers](https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/docs/guides/for-help-seekers.md) first.
+  - type: input
+    id: project
+    attributes:
+      label: "Project link / 项目链接"
+      description: "Public repository URL, or a gist with a minimal reproduction."
+      placeholder: "https://github.com/owner/project"
+    validations:
+      required: true
+  - type: textarea
+    id: stuck
+    attributes:
+      label: "Where are you stuck? / 卡在哪里？"
+      description: "The exact error, failing test, missing documentation, or blocked decision. Include the command you ran."
+      placeholder: "Running `...` fails with `...`"
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: "What have you already tried? / 已经试过什么？"
+      description: "Steps you tried, links you read, and the results."
+    validations:
+      required: false
+  - type: textarea
+    id: wanted
+    attributes:
+      label: "What would help look like? / 希望别人怎么帮？"
+      description: "e.g. reproduce on Windows, review the parser change, write a test, fix the bug, translate the README."
+      placeholder: "A fix PR would be ideal, or a confirmed reproduction on Windows 11."
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: "Environment / 环境"
+      description: "OS, runtime/language version, package manager, device, anything unusual."
+      placeholder: "Windows 11, Python 3.13, pnpm 9"
+    validations:
+      required: false
+  - type: textarea
+    id: compute
+    attributes:
+      label: "Compute needs (optional) / 算力需求（可选）"
+      description: "Task, expected usage (hours, GPU memory, model size), and what counts as a successful run. Leave empty if none."
+      placeholder: "Fine-tune a small model: ~2 GPU-hours on a 16GB GPU; success = eval script runs end to end."
+    validations:
+      required: false
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Preferred language / 首选语言"
+      options:
+        - English
+        - 简体中文
+        - 日本語
+        - 한국어
+        - Español
+        - Deutsch
+        - Français
+        - Português (Brasil)
+        - Русский
+        - Other (write in the comments)
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Checklist / 确认"
+      options:
+        - label: "This issue is public-safe: no secrets, private logs, or confidential code. / 内容可公开，不含密钥、私人日志或内部代码。"
+          required: true
+        - label: "I searched existing issues and did not find the same request. / 已搜索过，没有重复的求助。"
+          required: true

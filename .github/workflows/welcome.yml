@@ -1,0 +1,33 @@
+name: Welcome first-time contributors
+
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  welcome:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/first-interaction@v1
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          issue-message: |
+            Welcome, and thank you for opening your first issue here!
+
+            A few quick tips:
+            - Keep one issue to one problem, and never paste secrets, private logs, or internal code.
+            - For project help requests, a maintainer will usually reply within a few days. Remember this is volunteer help — there are no promised deadlines.
+            - Write in any language you are comfortable with.
+
+            Guides: [asking for help](docs/guides/for-help-seekers.md) · [lending a hand](docs/guides/for-volunteers.md) · [rules](docs/guides/contribution-rules.md)
+          pr-message: |
+            Welcome, and thank you for your first pull request here!
+
+            Please make sure you have run `python scripts/validate.py` and `python scripts/build.py --check` locally, and that no secrets or private data are included.
+            A maintainer will review as soon as possible. Thanks for lending a hand!

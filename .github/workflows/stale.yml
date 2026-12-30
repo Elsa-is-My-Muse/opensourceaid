@@ -1,0 +1,32 @@
+name: Gentle stale reminders
+
+on:
+  schedule:
+    - cron: "41 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          days-before-stale: 45
+          days-before-close: 30
+          stale-issue-label: "waiting for response"
+          close-issue-label: "closed as stale"
+          exempt-issue-labels: "contribution,volunteer,community,pinned,verified,in progress"
+          stale-issue-message: |
+            This request has had no new activity for 45 days, so it is being marked "waiting for response".
+            Still blocked? Add a comment with what you have tried or a smaller reproduction — any comment keeps it open.
+            Found help elsewhere? Tell us what worked; it may help the next person.
+          close-issue-message: |
+            Closing this for now as there has been no activity for 30 more days.
+            If the problem is still open, feel free to reopen with an update — smaller reproductions get better answers.
+          days-before-pr-stale: -1
+          days-before-pr-close: -1
+          operations-per-run: 100

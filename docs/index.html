@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenSourceAid — Lend a hand, or a GPU, to open source</title>
+  <meta name="description" content="Global volunteer mutual aid for open source: lend your time, skills, reviews, translations, or spare compute to projects that need it.">
+  <meta property="og:title" content="OpenSourceAid — Lend a hand, or a GPU, to open source">
+  <meta property="og:description" content="Connect stuck open source projects with people who have an hour, a skill, or an idle machine. Every contribution verified against a public link.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/banner.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6f4e'/%3E%3Cpath d='M18 34c0-7 5-12 12-12h8v6h-8c-3 0-5 2-5 5s2 5 5 5h14v6H30c-7 0-12-5-12-10z' fill='%23fffdf8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">OpenSourceAid <small id="brandTag">Open source mutual aid</small></a>
+      <div class="header-spacer"></div>
+      <div class="header-actions">
+        <a class="nav-link" href="#requests" id="navRequests">Open requests</a>
+        <a class="nav-link" href="#hall" id="navHall">Hall of Fame</a>
+        <a class="nav-link" href="#ledger" id="navLedger">Ledger</a>
+        <select class="lang-select" id="langSelect" aria-label="Language"></select>
+        <a class="btn btn-ghost" id="ghLink" href="#" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow" id="brandTag2">Open source mutual aid</span>
+        <h1 id="heroTitle">Lend a hand — or a GPU — to open source projects that need it.</h1>
+        <p class="lead" id="heroLead"></p>
+        <div class="cta-row">
+          <a class="btn btn-primary" id="ctaAsk" href="#">Ask for help</a>
+          <a class="btn btn-ghost" id="ctaHelp" href="#">Lend a hand</a>
+          <a class="btn btn-ghost" id="ctaRegister" href="#">Register a contribution</a>
+          <a class="btn btn-text" id="ctaGuide" href="#">Read the guides →</a>
+        </div>
+        <div class="stats" aria-live="polite">
+          <div class="stat"><b id="statContributors">0</b><span id="lblContributors">Contributors</span></div>
+          <div class="stat"><b id="statProjects">0</b><span id="lblProjects">Upstream projects</span></div>
+          <div class="stat"><b id="statPRs">0</b><span id="lblPRs">PRs recorded</span></div>
+          <div class="stat"><b id="statAccepted">0</b><span id="lblAccepted">Accepted PRs</span></div>
+        </div>
+        <p class="asof" id="statAsOf"></p>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2 id="howTitle">How it works</h2>
+        <p class="sub" id="howSub"></p>
+        <div class="two-col">
+          <div class="panel">
+            <h3 id="seekTitle">Your project is stuck</h3>
+            <ol class="steps">
+              <li id="seek1"></li>
+              <li id="seek2"></li>
+              <li id="seek3"></li>
+            </ol>
+          </div>
+          <div class="panel">
+            <h3 id="helpTitle">You have a little time</h3>
+            <ol class="steps">
+              <li id="help1"></li>
+              <li id="help2"></li>
+              <li id="help3"></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="requests">
+      <div class="wrap">
+        <h2 id="reqTitle">Open requests</h2>
+        <p class="sub" id="reqSub"></p>
+        <div class="requests" id="requestsList"></div>
+      </div>
+    </section>
+
+    <section id="hall">
+      <div class="wrap">
+        <h2 id="hallTitle">Hall of Fame</h2>
+        <p class="sub" id="hallSub"></p>
+        <div class="people" id="peopleList"></div>
+      </div>
+    </section>
+
+    <section id="ledger">
+      <div class="wrap">
+        <h2 id="ledgerTitle">Contribution ledger</h2>
+        <p class="sub" id="ledgerSub"></p>
+        <div class="filters" id="ledgerFilters">
+          <button class="chip active" data-filter="all" id="filterAll">All</button>
+          <button class="chip" data-filter="merged" id="filterMerged">Merged</button>
+          <button class="chip" data-filter="accepted_manually" id="filterAccepted">Accepted manually</button>
+          <button class="chip" data-filter="open" id="filterOpen">Open</button>
+          <button class="chip" data-filter="other" id="filterOther">Other deliveries</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th id="thDate">Date</th>
+                <th id="thWho">Contributor</th>
+                <th id="thProject">Project</th>
+                <th id="thStatus">Status</th>
+                <th id="thWhat">What was done</th>
+              </tr>
+            </thead>
+            <tbody id="ledgerBody"></tbody>
+          </table>
+        </div>
+        <p class="asof" id="ledgerEmpty" hidden></p>
+      </div>
+    </section>
+
+    <section id="trust">
+      <div class="wrap">
+        <h2 id="trustTitle">What we count</h2>
+        <div class="principles">
+          <div class="principle"><span class="mark">01</span><div><b id="trust1Title"></b><span id="trust1"></span></div></div>
+          <div class="principle"><span class="mark">02</span><div><b id="trust2Title"></b><span id="trust2"></span></div></div>
+          <div class="principle"><span class="mark">03</span><div><b id="trust3Title"></b><span id="trust3"></span></div></div>
+          <div class="principle"><span class="mark">04</span><div><b id="trust4Title"></b><span id="trust4"></span></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="font-size:18px">OpenSourceAid</div>
+          <div id="footerTagline" class="footer-note" style="margin-top:4px">Built by volunteers, for open source.</div>
+        </div>
+        <div class="footer-links">
+          <a href="guides/for-help-seekers.md" id="footerGuides">Guides</a>
+          <a href="../CONTRIBUTING.md" id="footerContribute" data-repo-path="CONTRIBUTING.md">Contributing</a>
+          <a href="guides/contribution-rules.md" id="footerRules">Counting rules</a>
+          <a href="../CODE_OF_CONDUCT.md" id="footerCoC" data-repo-path="CODE_OF_CONDUCT.md">Code of Conduct</a>
+          <a href="../SECURITY.md" id="footerSecurity" data-repo-path="SECURITY.md">Security</a>
+          <a href="https://github.com/" id="footerSource" data-repo-root="1" target="_blank" rel="noopener">Source</a>
+        </div>
+      </div>
+      <p class="footer-note" id="footerLicense"></p>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

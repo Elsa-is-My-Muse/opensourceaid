@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guide — Asking for help / 求助指南
+    url: https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/docs/guides/for-help-seekers.md
+    about: Read this first to write a request that gets answered quickly.
+  - name: Guide — Lending a hand / 搭把手指南
+    url: https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/docs/guides/for-volunteers.md
+    about: How to pick a request, claim a slice, and report results.
+  - name: Rules & counting / 统计口径
+    url: https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/docs/guides/contribution-rules.md
+    about: What counts as a contribution and how statuses are verified.
+  - name: Security & privacy / 安全与隐私
+    url: https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/SECURITY.md
+    about: What never to post and how to report a problem.

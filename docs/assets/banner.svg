@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="OpenSourceAid — lend a hand, or a GPU, to open source projects that need it">
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f2e8"/>
+      <stop offset="1" stop-color="#efe6d4"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d9cdb6" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="420" fill="url(#warm)"/>
+  <rect width="1280" height="420" fill="url(#grid)"/>
+  <circle cx="1130" cy="96" r="150" fill="#2f6f4e" opacity="0.10"/>
+  <circle cx="1180" cy="330" r="90" fill="#b45309" opacity="0.10"/>
+  <rect x="64" y="64" width="6" height="292" rx="3" fill="#2f6f4e"/>
+  <text x="96" y="120" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="26" letter-spacing="4" fill="#2f6f4e" font-weight="700">OPEN SOURCE MUTUAL AID</text>
+  <text x="96" y="208" font-family="Georgia, 'Times New Roman', 'Noto Serif SC', serif" font-size="86" font-weight="700" fill="#1f2933">OpenSourceAid</text>
+  <text x="96" y="264" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="30" fill="#3f4a56">Lend a hand — or a GPU — to open source projects that need it.</text>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="20" font-weight="600">
+    <rect x="96" y="300" width="170" height="46" rx="23" fill="#2f6f4e"/>
+    <text x="181" y="330" fill="#ffffff" text-anchor="middle">Code &amp; reviews</text>
+    <rect x="282" y="300" width="150" height="46" rx="23" fill="#ffffff" stroke="#2f6f4e" stroke-width="2"/>
+    <text x="357" y="330" fill="#2f6f4e" text-anchor="middle">Tests &amp; docs</text>
+    <rect x="448" y="300" width="150" height="46" rx="23" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+    <text x="523" y="330" fill="#b45309" text-anchor="middle">Spare compute</text>
+    <rect x="614" y="300" width="170" height="46" rx="23" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+    <text x="699" y="330" fill="#1f2933" text-anchor="middle">Translations</text>
+  </g>
+  <text x="1180" y="392" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans SC', sans-serif" font-size="18" fill="#6b7280" text-anchor="end">github.com/YOUR_GITHUB_USERNAME/opensourceaid</text>
+</svg>
