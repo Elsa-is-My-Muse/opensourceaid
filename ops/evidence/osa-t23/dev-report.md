@@ -79,9 +79,9 @@ elsewhere in that file).
 | `~/osa-t23-build/test/test_issue1776` (shared), 3 runs | rc 0, verdict pass each: test 1 3501/3500/3501 ms, test 2 500/501/501 ms, test 3 A 1201/1201/1201 ms, B 300/301/301 ms |
 | `~/osa-t23-build/test/test_issue1776-static`, 3 runs | rc 0, verdict pass each: test 1 3501/3501/3501 ms, test 2 501/501/502 ms, test 3 A 1201/1201/1202 ms, B 300/300/300 ms |
 | `ctest -R "^test_issue1776" --output-on-failure -j1` (final build) | **6/6 passed** (13.84 s): tests 1-3 for shared and static |
-| `ctest -R "^(test_issue1776\|test_issue1541\|test_issue1689\|test1-\|test2-\|test4-\|test45-\|test10-\|test11-\|test_conformance)" -E "ws" --output-on-failure -j1` | FINAL_MAIN |
-| extra issue batch (`test_connect_*`, `test_create_cleanup`, `test_pending_write`, `test_queue_persistence*`, `test_persistence_restore`, `test_issue1617/1619/1653/1661/1700/1705/1727/1741/1744/1746/1749/1750/1751/1766`, `test_malformed_packets`, `test_unit_coverage`, excluding `ws`/`sync`) | FINAL_EXTRA |
-| `ctest -R "^test_async_" --output-on-failure -j1` | FINAL_ASYNC |
+| `ctest -R "^(test_issue1776\|test_issue1541\|test_issue1689\|test1-\|test2-\|test4-\|test45-\|test10-\|test11-\|test_conformance)" -E "ws" --output-on-failure -j1` | **122/122 passed** (320.51 s): test1 14, test2 2, test4 16, test45 16, test10 18, test11 20, conformance 20, issue1541 4, issue1689 6, issue1776 6 |
+| extra issue batch (`test_connect_*`, `test_create_cleanup`, `test_pending_write`, `test_queue_persistence*`, `test_persistence_restore`, `test_issue1617/1619/1653/1661/1700/1705/1727/1741/1744/1746/1749/1750/1751/1766`, `test_malformed_packets`, `test_unit_coverage`, excluding `ws`/`sync`) | **151/151 passed** (291.92 s) |
+| `ctest -R "^test_async_" --output-on-failure -j1` | **24/24 passed** (17.98 s) |
 
 Logs in WSL: `~/osa-t23-r2-build-final.log`, `~/osa-t23-r2-ctest-main-final.log`,
 `~/osa-t23-r2-ctest-extra-final.log`, `~/osa-t23-r2-ctest-async-final.log`; repeated direct runs

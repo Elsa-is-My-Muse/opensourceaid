@@ -1,0 +1,11 @@
+Abort finding default config path
+path :/home/elsa/osa-t26-build-bin/nanomq/nanomq
+Set new conf path from env: (null)
+NanoMQ Broker is started successfully!
+2026-12-31 02:57:51 [70374] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: obs-c905263412 online!
+2026-12-31 02:57:51 [70382] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: ta-c905263412 online!
+2026-12-31 02:57:52 [70372] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/nmq_mqtt.c:191 nano_pipe_timer_cb: closing pipe due to session conflict
+2026-12-31 02:57:52 [70381] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: ta-c905263412 online!
+2026-12-31 02:57:52 [70385] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1365 nano_msg_notify: obs-c905263412 offline!
+2026-12-31 02:57:52 [70366] ERROR /mnt/g/test/work/upstream/nanomq/nanomq/apps/broker.c:117 sig_handler: signal signumber: 15 received!
+

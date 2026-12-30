@@ -35,6 +35,17 @@
       "summary": "Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries."
     },
     {
+      "id": "2026-12-30-paho-mqtt-c-1788",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "eclipse-paho/paho.mqtt.c",
+      "url": "https://github.com/eclipse-paho/paho.mqtt.c/pull/1788",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Make MQTTAsync disconnect complete promptly by servicing pending disconnect deadlines outside the 3s timeout throttle, with regression tests."
+    },
+    {
       "id": "2026-12-30-paho-mqtt-c-1786",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

@@ -1348,19 +1348,21 @@
       "title": "paho.mqtt.c: MQTTAsync_disconnect completes up to ~3s late due to 3s checkTimeouts throttle (#1776)",
       "kind": "development",
       "role": "developer-3",
-      "status": "in_progress",
+      "status": "done",
       "priority": 2,
       "repo": "eclipse-paho/paho.mqtt.c",
       "issue": 1776,
       "dedupe_key": "eclipse-paho/paho.mqtt.c#1776",
       "deps": [],
-      "owner": "developer-3",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T18:47:19Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t23",
       "artifacts": [
-        "ops/evidence/osa-t23/dev-report.md"
+        "ops/evidence/osa-t23/dev-report.md",
+        "ops/evidence/osa-t23/dev-report.md,ops/evidence/osa-t23/review.md,ops/evidence/osa-t23/review-round2.md",
+        "ops/evidence/osa-t23/dev-report.md,ops/evidence/osa-t23/review.md,ops/evidence/osa-t23/review-round2.md,ops/evidence/osa-t23/tests.md,ops/evidence/osa-t23/tests-round2.md,ops/approvals/osa-t23.md"
       ],
       "notes": [
         {
@@ -1377,17 +1379,38 @@
           "at": "2026-12-30T18:29:39Z",
           "role": "developer-3",
           "text": "Codex review REQUEST CHANGES (ctx_70f7345e86fb): recompute wait before sleep, lower-bound tests+PUBACK send, C11 race fixes in test harness; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T18:59:05Z",
+          "role": "developer-3",
+          "text": "round-1 fix 5a6bfd37: deadline ref/recompute, batch checks, bounded tests+PUBACK+mutext test3; tests pass shared/static 6/6, 122/151/24; round-2 review dispatched"
+        },
+        {
+          "at": "2026-12-30T19:03:23Z",
+          "role": "developer-3",
+          "text": "Codex round2 APPROVE 5a6bfd37; final independent tests dispatched"
+        },
+        {
+          "at": "2026-12-30T19:17:02Z",
+          "role": "developer-3",
+          "text": "Codex round2 APPROVE 5a6bfd37; tests PASS; PR #1788 opened; registered 2026-12-30-paho-mqtt-c-1788"
+        },
+        {
+          "at": "2026-12-30T19:17:02Z",
+          "role": "manager",
+          "text": "submitted https://github.com/eclipse-paho/paho.mqtt.c/pull/1788"
         }
       ],
       "created": "2026-12-30T16:47:19Z",
-      "updated": "2026-12-30T18:29:39Z"
+      "updated": "2026-12-30T19:17:02Z",
+      "pr_url": "https://github.com/eclipse-paho/paho.mqtt.c/pull/1788"
     },
     {
       "id": "osa-t24",
       "title": "WAMR: quiet signalling NaN in interpreter f32/f64 ceil/floor/trunc/nearest (#5358)",
       "kind": "development",
       "role": "developer-1",
-      "status": "in_progress",
+      "status": "testing",
       "priority": 1,
       "repo": "wasm-micro-runtime/wasm-micro-runtime",
       "issue": 5358,
@@ -1397,24 +1420,31 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T20:38:19Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t24",
+      "artifacts": [
+        "ops/evidence/osa-t24/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T18:38:19Z",
           "role": "developer-1",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T19:12:02Z",
+          "role": "developer-1",
+          "text": "dev commit 462ef1fb: DEF_OP_MATH_QUIET for ceil/floor/trunc/nearest classic+fast interpreters; unit 10/10 both, ba-issues classic/fast/AOT pass; reviewer dispatched"
         }
       ],
       "created": "2026-12-30T18:38:19Z",
-      "updated": "2026-12-30T18:38:19Z"
+      "updated": "2026-12-30T19:12:02Z"
     },
     {
       "id": "osa-t25",
       "title": "FreeRTOS-Plus-TCP: accept ACK+FIN in eSYN_RECEIVED instead of resetting (#1440)",
       "kind": "development",
       "role": "developer-2",
-      "status": "in_progress",
+      "status": "testing",
       "priority": 1,
       "repo": "FreeRTOS/FreeRTOS-Plus-TCP",
       "issue": 1440,
@@ -1424,17 +1454,24 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T20:38:19Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t25",
+      "artifacts": [
+        "ops/evidence/osa-t25/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T18:38:19Z",
           "role": "developer-2",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T19:16:22Z",
+          "role": "developer-2",
+          "text": "dev commit 7cf344b8: ACK|FIN in eSYN_RECEIVED -> ESTABLISHED + shared FIN helper; 5 CMock tests, 62/62+60/60, ASan 62/62; review+tests dispatched"
         }
       ],
       "created": "2026-12-30T18:38:19Z",
-      "updated": "2026-12-30T18:38:19Z"
+      "updated": "2026-12-30T19:16:22Z"
     },
     {
       "id": "osa-t26",
@@ -1451,17 +1488,29 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T20:47:10Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t26",
+      "artifacts": [
+        "ops/evidence/osa-t26/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T18:47:10Z",
           "role": "developer-3",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T19:07:43Z",
+          "role": "developer-3",
+          "text": "dev commit 647dec2b: clear pipe topic-alias on new connection; unmapped alias -> PROTOCOL_ERROR/DISCONNECT 0x82; tests pass except 3/41 due leftover paho broker on port 1883; reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T19:16:22Z",
+          "role": "developer-3",
+          "text": "review REQUEST CHANGES: alias ownership across connection takeover/disconnect + broker-level test; dev fix dispatched"
         }
       ],
       "created": "2026-12-30T18:47:09Z",
-      "updated": "2026-12-30T18:47:10Z"
+      "updated": "2026-12-30T19:16:22Z"
     }
   ]
 }

@@ -1,0 +1,24 @@
+  [obs] --> CONNECT id=obs-08d7be8bdb cs=1 sei=0             102000044d5154540502003c051100000000000e6f62732d30386437626538626462
+  [obs] <-- CONNACK sp=0 rc=0x00                              20160000132a012901280111000000002204002700a00000
+  [obs] --> SUBSCRIBE 'repro/ta/08d7be8bdb' qos=1            82190001000013726570726f2f74612f3038643762653862646201
+  [obs] <-- SUBACK pid=1 codes=['0x1']                       900400010001
+  [conn1] --> CONNECT id=ta-08d7be8bdb cs=0 sei=120            101f00044d5154540500003c051100000078000d74612d30386437626538626462
+  [conn1] <-- CONNACK sp=0 rc=0x00                              20160000132a012901280111000000782204002700a00000
+  [conn1] --> PUBLISH 'repro/ta/08d7be8bdb' alias=1 b'setup'   32200013726570726f2f74612f303864376265386264620001032300017365747570
+  [conn1] <-- PUBACK pid=1 rc=0x00 props={}          40020001
+  [obs] <-- PUBLISH qos=1 dup=0 ret=0 pid=1 topic='repro/ta/08d7be8bdb' pay=b'setup' 321d0013726570726f2f74612f303864376265386264620001007365747570
+  [obs] --> PUBACK pid=1                                     40020001
+  [conn1] --> PUBLISH '' alias=1 b'same-conn' (control)        3211000000020323000173616d652d636f6e6e
+  [conn1] <-- PUBACK pid=2 rc=0x00 props={}          40020002
+  [obs] <-- PUBLISH qos=1 dup=0 ret=0 pid=2 topic='repro/ta/08d7be8bdb' pay=b'same-conn' 32210013726570726f2f74612f3038643762653862646200020073616d652d636f6e6e
+  [obs] --> PUBACK pid=2                                     40020002
+  [conn1] --> DISCONNECT rc=0x00                               e000
+  [conn2] --> CONNECT id=ta-08d7be8bdb cs=0 sei=0              101f00044d5154540500003c051100000000000d74612d30386437626538626462
+  [conn2] <-- CONNACK sp=1 rc=0x00                              20160100132a012901280111000000002204002700a00000
+  [conn2] --> PUBLISH '' alias=1 b'leaked' (MUST fail)         320e00000003032300016c65616b6564
+  [conn2] <-- PUBACK pid=3 rc=0x00 props={}          40020003
+control (same-conn alias=1): delivered=True (srv_tam=1024)
+arm (conn2 stale alias=1)  : sp=1 c2_closed=False c2_pkts=[(4, 0)] leaked_to_obs=False
+RESULT: NOT REPRODUCED (stale Topic Alias did not route across connections)
+  [conn2] --> DISCONNECT rc=0x00 sei=0                         e00700051100000000
+  [obs] --> DISCONNECT rc=0x00                               e000

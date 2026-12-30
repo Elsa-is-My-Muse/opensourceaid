@@ -1,0 +1,87 @@
+Internal ctest changing into directory: /home/elsa/osa-t26-build
+Test project /home/elsa/osa-t26-build
+      Start  77: nng.mqtt.transport.mqtt.mqtt_tcp_test
+ 1/17 Test  #77: nng.mqtt.transport.mqtt.mqtt_tcp_test ....   Passed    2.30 sec
+      Start  97: nng.mqtt_tcp
+ 2/17 Test  #97: nng.mqtt_tcp .............................   Passed   11.11 sec
+      Start  98: nng.mqtt_broker_tcp
+ 3/17 Test  #98: nng.mqtt_broker_tcp ......................***Failed    0.01 sec
+=== RUN: Broker-MQTT-TCP Transport
+
+  MQTT broker given transport ✔✔✔
+    mqtt broker pub and sub ✔✔✔✔✔✘✔✔✔
+
+
+Failures:
+
+  * Assertion Failed (mqtt broker pub and sub)
+  File: /mnt/g/test/work/upstream/nanomq/nng/tests/trantest.h
+  Line: 762
+  Test: nng_listener_start(listener, 0) == 0
+  
+
+
+12 assertions thus far
+
+--- FAIL: Broker-MQTT-TCP Transport (0.00s)
+FAIL
+FAIL    /home/elsa/osa-t26-build/nng/tests/mqtt_broker_tcp     0.002s
+
+      Start  99: nng.mqttv5_broker_tcp
+ 4/17 Test  #99: nng.mqttv5_broker_tcp ....................***Failed    0.01 sec
+=== RUN: Broker-MQTTv5-TCP Transport
+
+  MQTTv5 broker given transport ✔✔✔
+    mqttv5 broker pub and sub ✔✔✔✔✔✘✔✔✔
+
+
+Failures:
+
+  * Assertion Failed (mqttv5 broker pub and sub)
+  File: /mnt/g/test/work/upstream/nanomq/nng/tests/trantest.h
+  Line: 762
+  Test: nng_listener_start(listener, 0) == 0
+  
+
+
+12 assertions thus far
+
+--- FAIL: Broker-MQTTv5-TCP Transport (0.00s)
+FAIL
+FAIL    /home/elsa/osa-t26-build/nng/tests/mqttv5_broker_tcp   0.002s
+
+      Start 122: nanomq.sub_handler_test
+ 5/17 Test #122: nanomq.sub_handler_test ..................   Passed    0.00 sec
+      Start 123: nanomq.unsub_handler_test
+ 6/17 Test #123: nanomq.unsub_handler_test ................   Passed    0.00 sec
+      Start 126: nanomq.broker_recv_error_test
+ 7/17 Test #126: nanomq.broker_recv_error_test ............   Passed    0.01 sec
+      Start 129: nanomq.pub_handler_test
+ 8/17 Test #129: nanomq.pub_handler_test ..................   Passed    0.01 sec
+      Start 130: nanomq.acl_deny_action_test
+ 9/17 Test #130: nanomq.acl_deny_action_test ..............   Passed    0.00 sec
+      Start 132: nanomq.auth_http_fail_closed_test
+10/17 Test #132: nanomq.auth_http_fail_closed_test ........   Passed    0.00 sec
+      Start 133: nanomq.broker_test
+11/17 Test #133: nanomq.broker_test .......................   Passed    0.05 sec
+      Start 134: nanomq.broker_disconnect_lifetime_test
+12/17 Test #134: nanomq.broker_disconnect_lifetime_test ...   Passed    1.21 sec
+      Start 135: nanomq.broker_dup_test
+13/17 Test #135: nanomq.broker_dup_test ...................   Passed   49.01 sec
+      Start 151: nanomq.hashmap_test
+14/17 Test #151: nanomq.hashmap_test ......................   Passed    0.00 sec
+      Start 152: nanomq.broker_auth_anon_test
+15/17 Test #152: nanomq.broker_auth_anon_test .............   Passed    0.16 sec
+      Start 157: nanomq.properties_test
+16/17 Test #157: nanomq.properties_test ...................   Passed    0.18 sec
+      Start 158: nanomq.connect_limit_test
+17/17 Test #158: nanomq.connect_limit_test ................   Passed    1.32 sec
+
+88% tests passed, 2 tests failed out of 17
+
+Total Test time (real) =  65.39 sec
+
+The following tests FAILED:
+	 98 - nng.mqtt_broker_tcp (Failed)
+	 99 - nng.mqttv5_broker_tcp (Failed)
+Errors while running CTest

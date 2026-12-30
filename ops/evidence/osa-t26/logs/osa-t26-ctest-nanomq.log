@@ -1,0 +1,140 @@
+Internal ctest changing into directory: /home/elsa/osa-t26-build
+Test project /home/elsa/osa-t26-build
+      Start 122: nanomq.sub_handler_test
+ 1/41 Test #122: nanomq.sub_handler_test ...................   Passed    0.00 sec
+      Start 123: nanomq.unsub_handler_test
+ 2/41 Test #123: nanomq.unsub_handler_test .................   Passed    0.00 sec
+      Start 124: nanomq.auth_config_read_test
+ 3/41 Test #124: nanomq.auth_config_read_test ..............   Passed    0.01 sec
+      Start 125: nanomq.auth_config_validation_test
+ 4/41 Test #125: nanomq.auth_config_validation_test ........   Passed    0.00 sec
+      Start 126: nanomq.broker_recv_error_test
+ 5/41 Test #126: nanomq.broker_recv_error_test .............   Passed    0.00 sec
+      Start 127: nanomq.unsub_failure_contract_test
+ 6/41 Test #127: nanomq.unsub_failure_contract_test ........   Passed    0.00 sec
+      Start 128: nanomq.unsub_workflow_test
+ 7/41 Test #128: nanomq.unsub_workflow_test ................   Passed    0.00 sec
+      Start 129: nanomq.pub_handler_test
+ 8/41 Test #129: nanomq.pub_handler_test ...................   Passed    0.00 sec
+      Start 130: nanomq.acl_deny_action_test
+ 9/41 Test #130: nanomq.acl_deny_action_test ...............   Passed    0.00 sec
+      Start 131: nanomq.acl_reload_test
+10/41 Test #131: nanomq.acl_reload_test ....................   Passed    0.00 sec
+      Start 132: nanomq.auth_http_fail_closed_test
+11/41 Test #132: nanomq.auth_http_fail_closed_test .........   Passed    0.00 sec
+      Start 133: nanomq.broker_test
+12/41 Test #133: nanomq.broker_test ........................   Passed    0.04 sec
+      Start 134: nanomq.broker_disconnect_lifetime_test
+13/41 Test #134: nanomq.broker_disconnect_lifetime_test ....   Passed    1.21 sec
+      Start 135: nanomq.broker_dup_test
+14/41 Test #135: nanomq.broker_dup_test ....................   Passed   49.02 sec
+      Start 136: nanomq.broker_order_test
+15/41 Test #136: nanomq.broker_order_test ..................   Passed    3.01 sec
+      Start 137: nanomq.broker_order_contract_test
+16/41 Test #137: nanomq.broker_order_contract_test .........   Passed    0.03 sec
+      Start 138: nanomq.broker_order_backpressure_test
+17/41 Test #138: nanomq.broker_order_backpressure_test .....   Passed   12.01 sec
+      Start 139: nanomq.webhook_test
+18/41 Test #139: nanomq.webhook_test .......................   Passed    0.12 sec
+      Start 140: nanomq.webhook_base62_test
+19/41 Test #140: nanomq.webhook_base62_test ................   Passed    0.16 sec
+      Start 141: nanomq.webhook_base64_test
+20/41 Test #141: nanomq.webhook_base64_test ................   Passed    0.15 sec
+      Start 142: nanomq.webhook_inproc_test
+21/41 Test #142: nanomq.webhook_inproc_test ................   Passed    0.01 sec
+      Start 143: nanomq.http_server_test
+22/41 Test #143: nanomq.http_server_test ...................***Timeout  60.05 sec
+skip: mosquitto_sub not found; omitting client-specific checks
+2026-12-31 03:02:53 [85341] ERROR /mnt/g/test/work/upstream/nanomq/nng/src/supplemental/nanolib/conf_ver2.c:2385 conf_parse_ver2: Configure file [../../../nanomq/tests/nanomq_test.conf] or [/etc/nanomq.conf] not found or unreadable
+old NanoMQ .pid file is removed
+2026-12-31 03:02:53 [85425] FATAL /mnt/g/test/work/upstream/nanomq/nanomq/apps/broker.c:1473 broker: broker nng_listen
+broker nng_listen: Address in use
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to localhost port 8081 after 0 ms: Connection refused
+test environment test assertion failed: wait_for_http_server_ready(2000) (/mnt/g/test/work/upstream/nanomq/nanomq/tests/http_server_test.c:1161)
+
+      Start 144: nanomq.rest_pipe_snapshot_contract_test
+23/41 Test #144: nanomq.rest_pipe_snapshot_contract_test ...   Passed    0.01 sec
+      Start 145: nanomq.admin_api_test
+24/41 Test #145: nanomq.admin_api_test .....................   Passed    0.01 sec
+      Start 146: nanomq.bridge_test
+25/41 Test #146: nanomq.bridge_test ........................   Passed    0.17 sec
+      Start 147: nanomq.bridge_ctx_bounds_test
+26/41 Test #147: nanomq.bridge_ctx_bounds_test .............   Passed    0.00 sec
+      Start 148: nanomq.bridge_disconnect_test
+27/41 Test #148: nanomq.bridge_disconnect_test .............   Passed    0.01 sec
+      Start 149: nanomq.bridge_resend_test
+28/41 Test #149: nanomq.bridge_resend_test .................   Passed    0.01 sec
+      Start 150: nanomq.rule_engine_test
+29/41 Test #150: nanomq.rule_engine_test ...................***Timeout  60.07 sec
+2026-12-31 03:03:53 [88873] ERROR /mnt/g/test/work/upstream/nanomq/nng/src/supplemental/nanolib/conf_ver2.c:2385 conf_parse_ver2: Configure file [../../../nanomq/tests/nanomq_test.conf] or [/etc/nanomq.conf] not found or unreadable
+old NanoMQ .pid file is removed
+2026-12-31 03:03:53 [88901] FATAL /mnt/g/test/work/upstream/nanomq/nanomq/apps/broker.c:1473 broker: broker nng_listen
+broker nng_listen: Address in use
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 8081 after 0 ms: Connection refused
+[FAIL] rule API did not become ready on 127.0.0.1:8081
+test environment test assertion failed: wait_for_rule_api(8081) (/mnt/g/test/work/upstream/nanomq/nanomq/tests/rule_engine_test.c:107)
+
+      Start 151: nanomq.hashmap_test
+30/41 Test #151: nanomq.hashmap_test .......................   Passed    0.00 sec
+      Start 152: nanomq.broker_auth_anon_test
+31/41 Test #152: nanomq.broker_auth_anon_test ..............   Passed    0.18 sec
+      Start 153: nanomq.bridge_rap_rh_test
+32/41 Test #153: nanomq.bridge_rap_rh_test .................   Passed    0.15 sec
+      Start 154: nanomq.mqtt_api_test
+33/41 Test #154: nanomq.mqtt_api_test ......................***Failed    0.00 sec
+test environment test assertion failed: pipe_get() == 0 (/mnt/g/test/work/upstream/nanomq/nanomq/tests/mqtt_api_test.c:203)
+
+      Start 155: nanomq.internal_publish_codec_test
+34/41 Test #155: nanomq.internal_publish_codec_test ........   Passed    0.00 sec
+      Start 156: nanomq.nmq_ws_test
+35/41 Test #156: nanomq.nmq_ws_test ........................   Passed    0.33 sec
+      Start 157: nanomq.properties_test
+36/41 Test #157: nanomq.properties_test ....................   Passed    0.19 sec
+      Start 158: nanomq.connect_limit_test
+37/41 Test #158: nanomq.connect_limit_test .................   Passed    1.30 sec
+      Start 159: nanomq.connect_alloc_failure_test
+38/41 Test #159: nanomq.connect_alloc_failure_test .........   Passed    1.57 sec
+      Start 160: nanomq.ws_recv_quota_test
+39/41 Test #160: nanomq.ws_recv_quota_test .................   Passed    0.35 sec
+      Start 161: nanomq.nng_bridge_test
+40/41 Test #161: nanomq.nng_bridge_test ....................   Passed    0.00 sec
+      Start 162: nanomq.tests_api_test
+41/41 Test #162: nanomq.tests_api_test .....................   Passed    0.47 sec
+
+93% tests passed, 3 tests failed out of 41
+
+Total Test time (real) = 190.65 sec
+
+The following tests FAILED:
+	143 - nanomq.http_server_test (Timeout)
+	150 - nanomq.rule_engine_test (Timeout)
+	154 - nanomq.mqtt_api_test (Failed)
+Errors while running CTest

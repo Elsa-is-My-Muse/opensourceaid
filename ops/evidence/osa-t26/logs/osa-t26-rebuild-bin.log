@@ -1,0 +1,4 @@
+ninja: Entering directory `/home/elsa/osa-t26-build-bin'
+[1/3] Building C object nanomq/CMakeFiles/nanomq.dir/pub_handler.c.o
+[2/3] Building C object nanomq/CMakeFiles/nanomq.dir/apps/broker.c.o
+[3/3] Linking C executable nanomq/nanomq

@@ -1,0 +1,12 @@
+Internal ctest changing into directory: /home/elsa/osa-t26-build
+Test project /home/elsa/osa-t26-build
+    Start 136: nanomq.broker_order_test
+1/3 Test #136: nanomq.broker_order_test ................   Passed    3.01 sec
+    Start 137: nanomq.broker_order_contract_test
+2/3 Test #137: nanomq.broker_order_contract_test .......   Passed    0.03 sec
+    Start 138: nanomq.broker_order_backpressure_test
+3/3 Test #138: nanomq.broker_order_backpressure_test ...   Passed   11.00 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =  14.04 sec

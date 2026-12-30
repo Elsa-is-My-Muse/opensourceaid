@@ -18,7 +18,7 @@ Every verified contribution earns a place here. The wall is generated from `data
 
 ### [elsa-is-my-muse](https://github.com/elsa-is-my-muse) — **Rising Hand**
 
-- PRs: 15 (merged 1, accepted manually 0, open 14, closed 0)
+- PRs: 16 (merged 1, accepted manually 0, open 15, closed 0)
 - Details: [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
 
 ## How to join the wall

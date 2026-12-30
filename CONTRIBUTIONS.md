@@ -4,17 +4,17 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **13 upstream projects**: **15 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **13 upstream projects**: **16 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 15 | 1 | 0 | 14 | 0 |
+| 16 | 1 | 0 | 15 | 0 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 15 | 1 | 0 | 14 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 16 | 1 | 0 | 15 | 0 | 0 |
 
 ## Pull request records
 
@@ -23,6 +23,7 @@ As of **2026-12-30**, verified records from **1 contributors** cover **13 upstre
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-udsoncan | [link](https://github.com/pylessard/python-udsoncan/pull/323) | Open | Treat only response code 0x00 as positive and reject a 0x00 code inside a negative response. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-can-isotp | [link](https://github.com/pylessard/python-can-isotp/pull/168) | Open | Make blocking ISO-TP recv() wait for an in-progress multi-frame reception instead of timing out mid-message. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pegainfer-project/pegainfer | [link](https://github.com/pegainfer-project/pegainfer/pull/1385) | Open | Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | eclipse-paho/paho.mqtt.c | [link](https://github.com/eclipse-paho/paho.mqtt.c/pull/1788) | Open | Make MQTTAsync disconnect complete promptly by servicing pending disconnect deadlines outside the 3s timeout throttle, with regression tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | eclipse-paho/paho.mqtt.c | [link](https://github.com/eclipse-paho/paho.mqtt.c/pull/1786) | Open | Reject wildcard characters in PUBLISH topic names across packet parsing, serialization, client APIs and restored persisted commands, with MQTT 3.1.1/5 tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | open62541/open62541 | [link](https://github.com/open62541/open62541/pull/8912) | Open | Add unit tests for OperationLimits nodes and maxNodesPerMethodCall boundary handling. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | nanopb/nanopb | [link](https://github.com/nanopb/nanopb/pull/1278) | Open | Reuse the active decode walk state when releasing allocations on nested decode errors, avoiding an extra walk stack buffer. |
