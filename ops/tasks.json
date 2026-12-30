@@ -494,7 +494,7 @@
       "title": "MQTT consumer: read MQTT 5 user-properties (#11258)",
       "kind": "development",
       "role": "developer-2",
-      "status": "testing",
+      "status": "blocked",
       "priority": 2,
       "repo": "influxdata/telegraf",
       "issue": 11258,
@@ -553,10 +553,20 @@
           "at": "2026-12-30T18:12:07Z",
           "role": "developer-3",
           "text": "round-5 review REQUEST CHANGES (ctx_d3dc1e453cee): shared channel rollback, ack truncation, 64-metric batching limit, pre-ready QoS1/2 overflow, per-connection readiness, proxy writer serialization, double proxy WSS; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T18:42:52Z",
+          "role": "developer-3",
+          "text": "round-5 fix commit 05ee82c: synchronous whole-group submissions + per-message window, manual acks after complete submission, bounded rollback/Stop, per-connection readiness, ThreadSafeConn/single-proxy fixes; round-6 review dispatched"
+        },
+        {
+          "at": "2026-12-30T18:47:09Z",
+          "role": "developer-3",
+          "text": "paused after 6 review rounds: round-6 Codex still finds high-severity concurrency/proxy issues (Stop abandons senders, mixed QoS blocks SUBACK, early delivery strands slot, HTTPS proxy double TLS); no PR submitted; local branch 05ee82c retained for redesign; avoid shipping unverified complex transport"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T18:12:07Z"
+      "updated": "2026-12-30T18:47:09Z"
     },
     {
       "id": "osa-t09",
@@ -1425,6 +1435,33 @@
       ],
       "created": "2026-12-30T18:38:19Z",
       "updated": "2026-12-30T18:38:19Z"
+    },
+    {
+      "id": "osa-t26",
+      "title": "NanoMQ: MQTT5 topic alias leaks across network connections (#2524)",
+      "kind": "development",
+      "role": "developer-3",
+      "status": "in_progress",
+      "priority": 2,
+      "repo": "nanomq/nanomq",
+      "issue": 2524,
+      "dedupe_key": "nanomq/nanomq#2524",
+      "deps": [],
+      "owner": "developer-3",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T20:47:10Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T18:47:10Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T18:47:09Z",
+      "updated": "2026-12-30T18:47:10Z"
     }
   ]
 }
