@@ -4,17 +4,17 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **12 upstream projects**: **13 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **12 upstream projects**: **14 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 13 | 1 | 0 | 12 | 0 |
+| 14 | 1 | 0 | 13 | 0 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 13 | 1 | 0 | 12 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 14 | 1 | 0 | 13 | 0 | 0 |
 
 ## Pull request records
 
@@ -28,6 +28,7 @@ As of **2026-12-30**, verified records from **1 contributors** cover **12 upstre
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | nanopb/nanopb | [link](https://github.com/nanopb/nanopb/pull/1278) | Open | Reuse the active decode walk state when releasing allocations on nested decode errors, avoiding an extra walk stack buffer. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | Unidata/MetPy | [link](https://github.com/Unidata/MetPy/pull/4264) | Open | Add path_type='linear' to cross_section for straight paths through projection coordinates, with inferred two-ended steps and tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | liuguowei4/LocalDoc | [link](https://github.com/liuguowei4/LocalDoc/pull/19) | Merged | Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list). |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | crankyoldgit/IRremoteESP8266 | [link](https://github.com/crankyoldgit/IRremoteESP8266/pull/2322) | Open | Fix HITACHI_AC1 setFan() to honor Low/Medium/High in Heat/Fan modes with Hitachi and IRac regression tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | crankyoldgit/IRremoteESP8266 | [link](https://github.com/crankyoldgit/IRremoteESP8266/pull/2321) | Open | Allow turning TCL112AC Quiet off through IRac with transition handling and GZ055BE1 model preservation tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | crankyoldgit/IRremoteESP8266 | [link](https://github.com/crankyoldgit/IRremoteESP8266/pull/2320) | Open | Fix IRDaikin128::convertMode() mapping Dry to the DAIKIN128 Dry constant with GoogleTest coverage. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | cduck/drawsvg | [link](https://github.com/cduck/drawsvg/pull/160) | Open | Add opt-in transparent GIF output (gif_transparency / gif_alpha_threshold) to save_video with Pillow-backed palette handling and tests. |

@@ -1154,7 +1154,7 @@
       "title": "Contiki-NG: fix build with SICSLOWPAN_COMPRESSION_IPV6 (#3326)",
       "kind": "development",
       "role": "developer-1",
-      "status": "testing",
+      "status": "review",
       "priority": 2,
       "repo": "contiki-ng/contiki-ng",
       "issue": 3326,
@@ -1166,7 +1166,8 @@
       "lease_expires_at": "2026-12-30T17:53:25Z",
       "branch": "osa/osa-t20",
       "artifacts": [
-        "ops/evidence/osa-t20/dev-report.md"
+        "ops/evidence/osa-t20/dev-report.md",
+        "ops/evidence/osa-t20/dev-report.md,ops/evidence/osa-t20/review-round2.md"
       ],
       "notes": [
         {
@@ -1188,10 +1189,15 @@
           "at": "2026-12-30T16:37:31Z",
           "role": "developer-1",
           "text": "P1 fix 9dd10423: frag_size guard + combined FRAG=0 compile-base entry; builds/packet tests pass; round-2 review+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T16:42:10Z",
+          "role": "developer-1",
+          "text": "Codex round2 APPROVE 9dd10423; round-2 independent tests running"
         }
       ],
       "created": "2026-12-30T15:53:25Z",
-      "updated": "2026-12-30T16:37:31Z"
+      "updated": "2026-12-30T16:42:10Z"
     },
     {
       "id": "osa-t21",
@@ -1259,27 +1265,78 @@
       "title": "IRremoteESP8266: HITACHI_AC1 setFan ignores speed in Heat/Fan (#2313)",
       "kind": "development",
       "role": "developer-1",
-      "status": "in_progress",
+      "status": "done",
       "priority": 2,
       "repo": "crankyoldgit/IRremoteESP8266",
       "issue": 2313,
       "dedupe_key": "crankyoldgit/IRremoteESP8266#2313",
       "deps": [],
-      "owner": "developer-1",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T18:30:52Z",
-      "branch": null,
-      "artifacts": [],
+      "lease_expires_at": null,
+      "branch": "osa/osa-t22",
+      "artifacts": [
+        "ops/evidence/osa-t22/dev-report.md",
+        "ops/evidence/osa-t22/dev-report.md,ops/evidence/osa-t22/review.md,ops/evidence/osa-t22/tests.md,ops/approvals/osa-t22.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T16:30:52Z",
           "role": "developer-1",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T16:42:10Z",
+          "role": "developer-1",
+          "text": "dev commit 55832119: HITACHI_AC1 setFan Low/Med/High in Heat/Fan; Hitachi 68/68, IRac 87/87, cpplint clean; review+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T16:47:06Z",
+          "role": "developer-1",
+          "text": "Codex APPROVE 55832119; tests PASS"
+        },
+        {
+          "at": "2026-12-30T16:47:06Z",
+          "role": "developer-1",
+          "text": "PR #2322 opened; registered 2026-12-30-irremoteesp8266-2322"
+        },
+        {
+          "at": "2026-12-30T16:47:07Z",
+          "role": "manager",
+          "text": "submitted https://github.com/crankyoldgit/IRremoteESP8266/pull/2322"
         }
       ],
       "created": "2026-12-30T16:30:52Z",
-      "updated": "2026-12-30T16:30:52Z"
+      "updated": "2026-12-30T16:47:07Z",
+      "pr_url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2322"
+    },
+    {
+      "id": "osa-t23",
+      "title": "paho.mqtt.c: MQTTAsync_disconnect completes up to ~3s late due to 3s checkTimeouts throttle (#1776)",
+      "kind": "development",
+      "role": "developer-3",
+      "status": "in_progress",
+      "priority": 2,
+      "repo": "eclipse-paho/paho.mqtt.c",
+      "issue": 1776,
+      "dedupe_key": "eclipse-paho/paho.mqtt.c#1776",
+      "deps": [],
+      "owner": "developer-3",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T18:47:19Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T16:47:19Z",
+          "role": "developer-3",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T16:47:19Z",
+      "updated": "2026-12-30T16:47:19Z"
     }
   ]
 }

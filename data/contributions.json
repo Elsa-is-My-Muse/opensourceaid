@@ -90,6 +90,17 @@
       "summary": "Add a bilingual portable-edition FAQ (docs/FAQ.md, README links, source-ZIP release list)."
     },
     {
+      "id": "2026-12-30-irremoteesp8266-2322",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "crankyoldgit/IRremoteESP8266",
+      "url": "https://github.com/crankyoldgit/IRremoteESP8266/pull/2322",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Fix HITACHI_AC1 setFan() to honor Low/Medium/High in Heat/Fan modes with Hitachi and IRac regression tests."
+    },
+    {
       "id": "2026-12-30-irremoteesp8266-2321",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

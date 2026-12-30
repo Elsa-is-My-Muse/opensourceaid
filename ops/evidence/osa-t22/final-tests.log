@@ -1,0 +1,21 @@
+== final verification 2026-12-30T16:37:50Z ==
+[----------] Global test environment tear-down
+[==========] 68 tests from 20 test suites ran. (11 ms total)
+[  PASSED  ] 68 tests.
+ir_Hitachi_test rc=
+[----------] Global test environment tear-down
+[==========] 87 tests from 1 test suite ran. (19 ms total)
+[  PASSED  ] 87 tests.
+IRac_test rc=
+Running main() from ../lib/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = TestIRac.Hitachi1FanSpeedInHeatAndFanModes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TestIRac
+[ RUN      ] TestIRac.Hitachi1FanSpeedInHeatAndFanModes
+[       OK ] TestIRac.Hitachi1FanSpeedInHeatAndFanModes (0 ms)
+[----------] 1 test from TestIRac (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
