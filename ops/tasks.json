@@ -442,13 +442,13 @@
       "title": "UDS Response code classification: unknown negative codes treated positive (#321) and 0x00 accepted in negative response (#322)",
       "kind": "development",
       "role": "developer-1",
-      "status": "review",
+      "status": "awaiting_owner_approval",
       "priority": 2,
       "repo": "pylessard/python-udsoncan",
       "issue": 321,
       "dedupe_key": "pylessard/python-udsoncan#321",
       "deps": [],
-      "owner": "reviewer",
+      "owner": "manager",
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T12:47:20Z",
@@ -471,10 +471,15 @@
           "at": "2026-12-30T10:49:21Z",
           "role": "reviewer",
           "text": "submitted for independent Codex review"
+        },
+        {
+          "at": "2026-12-30T10:53:19Z",
+          "role": "manager",
+          "text": "Codex review: APPROVE on 589acb1 (952 passed / 8 skipped; optional notes only: clarify ResponseCode.is_negative comment, optional clear_dtc regression test); dedupe check before submit: reporter sbondorf has no PR for #321/#322 yet"
         }
       ],
       "created": "2026-12-30T10:47:20Z",
-      "updated": "2026-12-30T10:49:21Z"
+      "updated": "2026-12-30T10:53:19Z"
     }
   ]
 }
