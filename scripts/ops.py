@@ -78,6 +78,15 @@ def load_team() -> dict:
     return {r["id"]: r for r in team.get("roles", [])}
 
 
+def concurrency_cap() -> int:
+    """Active-task cap, configured by runtime.max_concurrent_bots in ops/team.json."""
+    try:
+        team = load_json(TEAM_REL)
+        return int(team.get("runtime", {}).get("max_concurrent_bots", 10))
+    except (OSError, ValueError, TypeError):
+        return 10
+
+
 def validate_data(data, team: dict) -> list[str]:
     errors: list[str] = []
     if not isinstance(data, dict):
@@ -90,7 +99,7 @@ def validate_data(data, team: dict) -> list[str]:
     seen_ids: set[str] = set()
     seen_keys: dict[str, str] = {}
     by_id = {}
-    max_concurrent = 10
+    max_concurrent = concurrency_cap()
     for t in tasks:
         if isinstance(t, dict) and isinstance(t.get("id"), str):
             by_id[t["id"]] = t

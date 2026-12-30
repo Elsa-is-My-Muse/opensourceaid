@@ -86,10 +86,12 @@ class ValidateOpsTests(OpsTestCase):
         self.assertIn("unknown dependency", out)
 
     def test_validate_enforces_concurrency_cap(self):
+        team = json.loads((Path(__file__).resolve().parent.parent / "ops" / "team.json").read_text(encoding="utf-8"))
+        cap = int(team["runtime"]["max_concurrent_bots"])
         tasks = [
             {"id": f"osa-{i}", "title": "t", "kind": "development", "role": "developer-1",
              "status": "in_progress"}
-            for i in range(11)
+            for i in range(cap + 1)
         ]
         write_tasks(self.repo, tasks)
         proc = run_ops(self.repo, "validate")
