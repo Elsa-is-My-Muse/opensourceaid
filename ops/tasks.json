@@ -1410,19 +1410,20 @@
       "title": "WAMR: quiet signalling NaN in interpreter f32/f64 ceil/floor/trunc/nearest (#5358)",
       "kind": "development",
       "role": "developer-1",
-      "status": "testing",
+      "status": "done",
       "priority": 1,
       "repo": "wasm-micro-runtime/wasm-micro-runtime",
       "issue": 5358,
       "dedupe_key": "wasm-micro-runtime/wasm-micro-runtime#5358",
       "deps": [],
-      "owner": "developer-1",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T20:38:19Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t24",
       "artifacts": [
-        "ops/evidence/osa-t24/dev-report.md"
+        "ops/evidence/osa-t24/dev-report.md",
+        "ops/evidence/osa-t24/dev-report.md,ops/evidence/osa-t24/review.md,ops/evidence/osa-t24/tests.md,ops/approvals/osa-t24.md"
       ],
       "notes": [
         {
@@ -1434,17 +1435,33 @@
           "at": "2026-12-30T19:12:02Z",
           "role": "developer-1",
           "text": "dev commit 462ef1fb: DEF_OP_MATH_QUIET for ceil/floor/trunc/nearest classic+fast interpreters; unit 10/10 both, ba-issues classic/fast/AOT pass; reviewer dispatched"
+        },
+        {
+          "at": "2026-12-30T19:35:12Z",
+          "role": "developer-1",
+          "text": "Codex APPROVE 462ef1fb; independent tests PASS"
+        },
+        {
+          "at": "2026-12-30T19:35:13Z",
+          "role": "developer-1",
+          "text": "PR #5361 opened; registered 2026-12-30-wamr-5361"
+        },
+        {
+          "at": "2026-12-30T19:35:13Z",
+          "role": "manager",
+          "text": "submitted https://github.com/wasm-micro-runtime/wasm-micro-runtime/pull/5361"
         }
       ],
       "created": "2026-12-30T18:38:19Z",
-      "updated": "2026-12-30T19:12:02Z"
+      "updated": "2026-12-30T19:35:13Z",
+      "pr_url": "https://github.com/wasm-micro-runtime/wasm-micro-runtime/pull/5361"
     },
     {
       "id": "osa-t25",
       "title": "FreeRTOS-Plus-TCP: accept ACK+FIN in eSYN_RECEIVED instead of resetting (#1440)",
       "kind": "development",
       "role": "developer-2",
-      "status": "testing",
+      "status": "in_progress",
       "priority": 1,
       "repo": "FreeRTOS/FreeRTOS-Plus-TCP",
       "issue": 1440,
@@ -1468,10 +1485,15 @@
           "at": "2026-12-30T19:16:22Z",
           "role": "developer-2",
           "text": "dev commit 7cf344b8: ACK|FIN in eSYN_RECEIVED -> ESTABLISHED + shared FIN helper; 5 CMock tests, 62/62+60/60, ASan 62/62; review+tests dispatched"
+        },
+        {
+          "at": "2026-12-30T19:21:31Z",
+          "role": "developer-2",
+          "text": "Codex review REQUEST CHANGES: preserve receive sequence on empty ACK+FIN gap; add gap regressions; dev fix dispatched"
         }
       ],
       "created": "2026-12-30T18:38:19Z",
-      "updated": "2026-12-30T19:16:22Z"
+      "updated": "2026-12-30T19:21:31Z"
     },
     {
       "id": "osa-t26",
@@ -1507,10 +1529,47 @@
           "at": "2026-12-30T19:16:22Z",
           "role": "developer-3",
           "text": "review REQUEST CHANGES: alias ownership across connection takeover/disconnect + broker-level test; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T19:30:02Z",
+          "role": "developer-3",
+          "text": "round-1 fix f933bf29: per-connection alias key map, broker_topic_alias_test; focused 11/11, full 40/42; round-2 review dispatched"
+        },
+        {
+          "at": "2026-12-30T19:34:31Z",
+          "role": "developer-3",
+          "text": "round-2 Codex REQUEST CHANGES: retired-address stale state, close orphan queue, key uniqueness; dev fix dispatched"
         }
       ],
       "created": "2026-12-30T18:47:09Z",
-      "updated": "2026-12-30T19:16:22Z"
+      "updated": "2026-12-30T19:34:31Z"
+    },
+    {
+      "id": "osa-t27",
+      "title": "fujinet-firmware: mg_tls_send drops buffered bytes on TLS WANT_WRITE/partial record write (#2952)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "in_progress",
+      "priority": 2,
+      "repo": "FujiNetWIFI/fujinet-firmware",
+      "issue": 2952,
+      "dedupe_key": "FujiNetWIFI/fujinet-firmware#2952",
+      "deps": [],
+      "owner": "developer-1",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T21:35:20Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T19:35:20Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T19:35:19Z",
+      "updated": "2026-12-30T19:35:20Z"
     }
   ]
 }

@@ -2,6 +2,17 @@
   "version": 1,
   "records": [
     {
+      "id": "2026-12-30-wamr-5361",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "wasm-micro-runtime/wasm-micro-runtime",
+      "url": "https://github.com/wasm-micro-runtime/wasm-micro-runtime/pull/5361",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Quiet signalling NaN in scalar f32/f64 ceil/floor/trunc/nearest in classic and fast interpreters with unit and regression tests."
+    },
+    {
       "id": "2026-12-30-python-udsoncan-323",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

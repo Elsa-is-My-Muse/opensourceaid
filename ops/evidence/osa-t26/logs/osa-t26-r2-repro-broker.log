@@ -1,0 +1,16 @@
+Abort finding default config path
+path :/home/elsa/osa-t26-build-bin/nanomq/nanomq
+Set new conf path from env: (null)
+NanoMQ Broker is started successfully!
+2026-12-31 03:21:51 [119803] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: obs-0bdc4856c1 online!
+2026-12-31 03:21:51 [119809] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: ta-0bdc4856c1 online!
+2026-12-31 03:21:52 [119800] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/nmq_mqtt.c:191 nano_pipe_timer_cb: closing pipe due to session conflict
+2026-12-31 03:21:52 [119804] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1361 nano_msg_notify: ta-0bdc4856c1 online!
+2026-12-31 03:21:52 [119810] ERROR /mnt/g/test/work/upstream/nanomq/nanomq/pub_handler.c:1842 handle_pub: Topic Alias 1 is not established on this connection
+2026-12-31 03:21:52 [119803] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/transport/mqtt/broker_tcp.c:594 tcptran_pipe_recv_cb: nni aio recv error!! Object closed
+
+2026-12-31 03:21:52 [119803] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/transport/mqtt/broker_tcp.c:865 tcptran_pipe_recv_cb: tcptran_pipe_recv_cb: recv_error rv: 139
+
+2026-12-31 03:21:53 [119807] WARN  /mnt/g/test/work/upstream/nanomq/nng/src/sp/protocol/mqtt/mqtt_parser.c:1365 nano_msg_notify: obs-0bdc4856c1 offline!
+2026-12-31 03:21:53 [119794] ERROR /mnt/g/test/work/upstream/nanomq/nanomq/apps/broker.c:117 sig_handler: signal signumber: 15 received!
+
