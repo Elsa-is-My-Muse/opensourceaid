@@ -1,0 +1,11 @@
+New review task (read-only; do not modify repositories): osa-t14 in apache/fluss, issue #5935 ("[rust] Writes are no longer batched after a cancelled flush").
+
+Repo: G:\test\work\upstream\fluss (branch osa/osa-t14, commit 01f04c1d, base f342728 = upstream main). Rust workspace in fluss-rust/.
+Diff: git -C G:/test/work/upstream/fluss diff f342728..osa/osa-t14
+Issue: https://github.com/apache/fluss/issues/5935
+
+Patch summary (one file, +54/-10): fluss-rust/crates/fluss/src/client/write/accumulator.rs — added private RAII guard FlushInProgressGuard whose Drop decrements flushes_in_progress; created at top of RecordAccumulator::await_flush_completion() so cancellation/drop of the flush future also decrements. New unit test flush_counter_decremented_when_flush_future_is_dropped registers an incomplete batch, mirrors WriterClient::flush, polls pending, drops the boxed future, asserts flushes_in_progress == 0.
+
+Verification: red test fails on pristine HEAD (left 1 vs right 0); after fix cargo test -p fluss-rs flush_counter_decremented -> 2 passed; full crate 1214 passed / 3 pre-existing failures reproduced on HEAD; cargo fmt check clean; git diff --check clean. Upstream AGENTS.md requires PR body Generative AI disclosure + `Generated-by:` line (commit message kept clean). See G:\test\opensourceaid\ops\evidence\osa-t14\tests.md and dev-report.md.
+
+Diff-only static review: please do not write or compile probe programs. Review the diff by reading it and the surrounding code (WriterClient::flush, begin_flush/await_flush_completion, other flush paths, senders/incomplete_batches lifecycle); check correctness (drop ordering, memory ordering, double-decrement, panic/error paths, interaction with begin_flush callers), test quality, and fit with issue #5935 / AGENTS.md. Write your report to G:\test\opensourceaid\ops\evidence\osa-t14\review.md with a verdict (APPROVE or REQUEST_CHANGES with findings), and reply with it.

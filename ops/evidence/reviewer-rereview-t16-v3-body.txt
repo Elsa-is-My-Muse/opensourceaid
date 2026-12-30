@@ -1,0 +1,10 @@
+osa-t16 was amended again in place (read-only; do not modify repositories): cduck/drawsvg branch osa/osa-t16 is now at 97e33ddd (base eadf725b).
+
+Changes addressing your round-2 review:
+1. Transparent mode now forces the GIF background index to 255 alongside the transparency index, and setup.py raises the extras floor to Pillow>=8.3.2 (documented reason: disposal/transparency handling). Regression test checks the encoded background index. Developer also ran the suite on Python 3.10 + Pillow 8.3.2: 11 passed; Pillow 8.0.0 has no wheels for Python 3.10/3.13 so could not be installed (noted honestly).
+2. Caller overrides of the reserved transparency/palette/background options in transparent mode are now rejected with a clear ValueError; new regression tests cover each rejected option.
+3. save_video docstring now qualifies duration/fps units by mode (transparent mode converts seconds->ms; ImageIO path forwards verbatim).
+
+Verification: 11 passed on Python 3.13 / Pillow 13.0.0 (independent tester fresh clone re-verified), 11 passed on Python 3.10 / Pillow 8.3.2 (developer), dev-extra-only venv 1 passed / 1 skipped, git diff --check clean. Details: G:\test\opensourceaid\ops\evidence\osa-t16\tests.md and dev-report.md.
+
+Diff-only static review: please do not write or compile probes. Review git -C G:/test/work/upstream/drawsvg diff eadf725b..osa/osa-t16, update G:\test\opensourceaid\ops\evidence\osa-t16\review.md with the verdict, and reply with it.

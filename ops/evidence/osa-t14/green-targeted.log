@@ -1,2 +1,28 @@
 'vswhere.exe' 不是内部或外部命令，也不是可运行的程序
 或批处理文件。
+warning: unused workspace dependency `opendal`
+  --> Cargo.toml:42:1
+   |
+42 | opendal = "0.53"
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `opendal`
+warning: workspace (manifest) generated 1 warning
+   Compiling fluss-rs v1.0.0 (G:\test\work\upstream\fluss\fluss-rust\crates\fluss)
+   Compiling fluss-test-cluster v1.0.0 (G:\test\work\upstream\fluss\fluss-rust\crates\fluss-test-cluster)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 06s
+     Running unittests src\lib.rs (target\debug\build\fluss-rs/5477754cad75cc5d\out\fluss-5477754cad75cc5d.exe)
+
+running 2 tests
+test client::write::accumulator::tests::flush_counter_decremented_when_flush_future_is_dropped ... ok
+test client::write::accumulator::tests::flush_counter_decremented_on_error ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 1215 filtered out; finished in 0.00s
+
+     Running tests\test_fluss.rs (target\debug\build\fluss-rs/92525a8232bfce8e\out\test_fluss-92525a8232bfce8e.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

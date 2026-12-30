@@ -1,0 +1,14 @@
+New review task (read-only; do not modify repositories): osa-t16 in cduck/drawsvg, issue #16 ("Transparent gifs").
+
+Repo: G:\test\work\upstream\drawsvg (branch osa/osa-t16, commit f5c5fae0, base eadf725b = master 2.5.1).
+Diff: git -C G:/test/work/upstream/drawsvg diff eadf725b..osa/osa-t16
+Issue: https://github.com/cduck/drawsvg/issues/16
+
+Patch summary (3 files, +258/-2):
+- drawsvg/video.py: save_video accepts gif_transparency (default False) and gif_alpha_threshold (default None). When enabled, RGBA frames are converted to P-mode with 255 adaptive colors, pixels with alpha == 0 (or alpha < threshold) mapped to palette index 255, info['transparency']=255 set, saved via Pillow (save_all, disposal=2, optimize=False, duration seconds->ms); non-GIF target raises ValueError; default imageio path unchanged when flag off; delay_import_pil() error message if Pillow missing. Note: issue mentions animate_video (1.x); current 2.5.1 has frame_animate_video which forwards kwargs to save_video.
+- setup.py: Pillow>=8.0 added to raster and all extras.
+- test/test_gif_transparency.py: 5 pytest tests (array frames, file-like sink with threshold, threshold semantics, default-off, end-to-end frame_animate_video with CairoSVG).
+
+Verification: independent tester in fresh clone ran pytest -q -> 6 passed (1 existing + 5 new); git diff --check clean; environment Windows/Python 3.13/Pillow 13.0.0. See G:\test\opensourceaid\ops\evidence\osa-t16\tests.md and dev-report.md.
+
+Diff-only static review: please do not write or compile probe programs. Review the diff by reading it and the repo code/tests; check correctness (transparency index/palette, threshold semantics, multi-frame disposal, duration handling, format validation, API/back-compat, packaging extras), test quality, and fit with issue #16. Write your report to G:\test\opensourceaid\ops\evidence\osa-t16\review.md with a verdict (APPROVE or REQUEST_CHANGES with findings), and reply with it.

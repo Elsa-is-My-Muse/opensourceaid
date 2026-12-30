@@ -1,0 +1,14 @@
+'vswhere.exe' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+warning: unused workspace dependency `opendal`
+  --> Cargo.toml:42:1
+   |
+42 | opendal = "0.53"
+   | ^^^^^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `opendal`
+warning: workspace (manifest) generated 1 warning
+   Compiling fluss-test-cluster v1.0.0 (G:\test\work\upstream\fluss\fluss-rust\crates\fluss-test-cluster)
+    Checking fluss-rs v1.0.0 (G:\test\work\upstream\fluss\fluss-rust\crates\fluss)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 59.20s

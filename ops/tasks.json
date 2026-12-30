@@ -693,27 +693,130 @@
       "title": "fluss-rust: writes no longer batched after cancelled flush (#5935)",
       "kind": "development",
       "role": "developer-3",
-      "status": "in_progress",
+      "status": "blocked",
       "priority": 1,
       "repo": "apache/fluss",
       "issue": 5935,
       "dedupe_key": "apache/fluss#5935",
       "deps": [],
-      "owner": "developer-3",
+      "owner": "reviewer",
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T14:51:02Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t14",
+      "artifacts": [
+        "ops/evidence/osa-t14/tests.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T12:51:02Z",
           "role": "developer-3",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T13:23:42Z",
+          "role": "tester",
+          "text": "dev=developer-3; commit 01f04c1; targeted tests 2/2 pass, red fails on base (counter=1); fmt/diff-check clean; full crate 1214 pass + 3 pre-existing failures"
+        },
+        {
+          "at": "2026-12-30T13:23:42Z",
+          "role": "reviewer",
+          "text": "submitted for Codex diff-only review"
+        },
+        {
+          "at": "2026-12-30T13:26:10Z",
+          "role": "reviewer",
+          "text": "PR held: @Sirwagya posted a claim comment on #5935 at 2026-12-30T13:18Z (after development started). No assignee and no PR yet, but per no-duplicate rule we do not submit a competing PR now. Approved patch ready at osa/osa-t14 (01f04c1d); revisit if the claim lapses."
         }
       ],
       "created": "2026-12-30T12:51:02Z",
-      "updated": "2026-12-30T12:51:02Z"
+      "updated": "2026-12-30T13:26:10Z"
+    },
+    {
+      "id": "osa-t15",
+      "title": "MetPy cross_section: linear path through projection coordinates (#2463)",
+      "kind": "development",
+      "role": "developer-1",
+      "status": "in_progress",
+      "priority": 1,
+      "repo": "Unidata/MetPy",
+      "issue": 2463,
+      "dedupe_key": "Unidata/MetPy#2463",
+      "deps": [],
+      "owner": "developer-1",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T15:08:43Z",
+      "branch": null,
+      "artifacts": [],
+      "notes": [
+        {
+          "at": "2026-12-30T13:08:43Z",
+          "role": "developer-1",
+          "text": "claimed (lease 120m)"
+        }
+      ],
+      "created": "2026-12-30T13:08:43Z",
+      "updated": "2026-12-30T13:08:43Z"
+    },
+    {
+      "id": "osa-t16",
+      "title": "drawsvg: transparent GIF output (gif_transparency/gif_alpha_threshold) (#16)",
+      "kind": "development",
+      "role": "developer-2",
+      "status": "review",
+      "priority": 1,
+      "repo": "cduck/drawsvg",
+      "issue": 16,
+      "dedupe_key": "cduck/drawsvg#16",
+      "deps": [],
+      "owner": "reviewer",
+      "attempts": 0,
+      "max_retries": 3,
+      "lease_expires_at": "2026-12-30T15:08:44Z",
+      "branch": "osa/osa-t16",
+      "artifacts": [
+        "ops/evidence/osa-t16/tests.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T13:08:44Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T13:17:00Z",
+          "role": "tester",
+          "text": "dev=developer-2; commit f5c5fae; fresh-clone tester: pytest 6 passed, diff-check clean"
+        },
+        {
+          "at": "2026-12-30T13:17:00Z",
+          "role": "reviewer",
+          "text": "submitted for Codex diff-only review"
+        },
+        {
+          "at": "2026-12-30T13:21:23Z",
+          "role": "reviewer",
+          "text": "Codex round 1: REQUEST_CHANGES (palette index 255 outside color table; blank frame second GIF header; test optional deps; test strengthening); sent back to developer"
+        },
+        {
+          "at": "2026-12-30T13:25:09Z",
+          "role": "reviewer",
+          "text": "round 1 fixes in 49541d31; tester re-verified 9 passed, diffcheck clean; sent for Codex re-review"
+        },
+        {
+          "at": "2026-12-30T13:27:58Z",
+          "role": "reviewer",
+          "text": "Codex round 2: REQUEST_CHANGES (Pillow 8.0.0 background/disposal drops final opaque frame; forwarded transparency/palette overrides; doc note); sent back to developer"
+        },
+        {
+          "at": "2026-12-30T13:32:30Z",
+          "role": "reviewer",
+          "text": "round 2 fixes in 97e33ddd; tester re-verified 11 passed (Pillow 13), diffcheck clean; sent for Codex round 3"
+        }
+      ],
+      "created": "2026-12-30T13:08:44Z",
+      "updated": "2026-12-30T13:32:30Z"
     }
   ]
 }
