@@ -73,3 +73,18 @@ point at the new code.
 - PR #1265 (open) adds a second `pb_release_s()` failure path (`pb_decode_close_substream` failure after a
   successful decode); that path is not in master and is not changed here. Once merged it can call the same
   helper.
+
+## Review round 1 (Codex REQUEST_CHANGES) and fix — commit `a82610c`
+
+Codex review (ops/evidence/osa-t05/review.md) found: (1) at depth zero the reused walk continued
+into the parent message and freed unrelated outer fields; (2) with a limited nesting budget
+(PB_MESSAGE_NESTING_MAX=1) the reused walk failed and leaked allocations; (3) the test could not
+detect these (TEST inside callback, always-fail callback, no parent allocation).
+
+Fixes in `a82610c`: raise depth baseline by one around the reused release walk and restore
+`iter.submsg_desc` too; check `pb_walk()` result and fall back to standalone `pb_release_s()` when
+the active state cannot finish the release. `RepeatedMessage` gains `optional string tail = 3
+[(nanopb).type = FT_POINTER]`; tests now record callback results/tags and assert parent `tail`
+survives a handled inner failure, plus a limited-depth test (walk_state max_depth=1) asserting zero
+leaks. Re-verified: 15 scons targets exit 0 (93 [ OK ] checks); a `-DPB_MESSAGE_NESTING_MAX=1`
+probe leaks 2 allocations on `28c8ef1` and passes (0 allocations) on `a82610c`.

@@ -345,10 +345,15 @@
           "at": "2026-12-30T11:25:48Z",
           "role": "reviewer",
           "text": "submitted for independent Codex review"
+        },
+        {
+          "at": "2026-12-30T11:35:42Z",
+          "role": "reviewer",
+          "text": "Codex round 1: REQUEST_CHANGES (depth-zero parent release, nesting-budget leak, weak test); fixed in a82610c; awaiting re-review"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T11:25:48Z"
+      "updated": "2026-12-30T11:35:42Z"
     },
     {
       "id": "osa-t06",
