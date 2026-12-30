@@ -1,0 +1,82 @@
+title = "OpenSourceAid Gitleaks configuration"
+
+[extend]
+useDefault = true
+
+# Provider-format rules with strict boundaries on both sides. The default
+# Gitleaks rules miss key-shaped strings that are embedded in paths or URLs
+# (for example `src/AIza...-/app.ts`) or that look low-entropy to the
+# heuristic filters. These rules catch the literal shape wherever it appears.
+# Placeholders such as YOUR_GOOGLE_API_KEY never match.
+
+[[rules]]
+id = "osa-google-api-key"
+description = "Google API key (AIza + 35 characters, any context)"
+regex = '''AIza[0-9A-Za-z_-]{35}'''
+keywords = ["AIza"]
+
+[[rules]]
+id = "osa-github-classic-token"
+description = "GitHub classic token (ghp_/gho_/ghu_/ghs_/ghr_ + 36 characters)"
+regex = '''gh[pousr]_[A-Za-z0-9]{36}'''
+keywords = ["ghp_", "gho_", "ghu_", "ghs_", "ghr_"]
+
+[[rules]]
+id = "osa-github-fine-grained-token"
+description = "GitHub fine-grained personal access token"
+regex = '''github_pat_[A-Za-z0-9_]{22,}'''
+keywords = ["github_pat_"]
+
+[[rules]]
+id = "osa-aws-access-key-id"
+description = "AWS access key ID"
+regex = '''\b(?:AKIA|ASIA|ABIA|ACCA)[A-Z0-9]{16}\b'''
+keywords = ["AKIA", "ASIA", "ABIA", "ACCA"]
+
+[[rules]]
+id = "osa-openai-api-key"
+description = "OpenAI-style secret key (sk-/rk- with optional project variants)"
+regex = '''\b(?:sk|rk)-(?:proj-|svcacct-|admin-|ant-)?[A-Za-z0-9]{20,}\b'''
+keywords = ["sk-", "rk-"]
+
+[[rules]]
+id = "osa-stripe-key"
+description = "Stripe secret/restricted key"
+regex = '''\b[sr]k_(?:live|test)_[0-9A-Za-z]{16,}\b'''
+keywords = ["sk_live_", "rk_live_", "sk_test_", "rk_test_"]
+
+[[rules]]
+id = "osa-slack-token"
+description = "Slack token (xox[baprs]-)"
+regex = '''xox[baprs]-[0-9A-Za-z-]{10,}'''
+keywords = ["xoxb-", "xoxa-", "xoxp-", "xoxr-", "xoxs-"]
+
+[[rules]]
+id = "osa-npm-token"
+description = "npm access token"
+regex = '''\bnpm_[A-Za-z0-9]{36}\b'''
+keywords = ["npm_"]
+
+# Synthetic credential fixtures that were committed to this repository's
+# evidence docs and to the devrescue test suite on 2026-12-30. They are test
+# data, not real credentials, but they remain in older commits. Keep them
+# allowlisted so full-history scans stay green while new literals are still
+# caught. New fixtures must be assembled at runtime from placeholders such as
+# YOUR_GOOGLE_API_KEY instead of being written as key-shaped literals.
+[[allowlists]]
+description = "Documented synthetic credential fixtures (historical commits only)"
+regexTarget = "match"
+regexes = [
+  '''AIzaSyA1234567890abcdefghijklmnopqrstu[v-]?''',
+  '''xoxb-123456789012(-abcdefghijkl)?''',
+  '''ghp_1234567890''',
+  '''sk_live_1234567890''',
+  '''sk-proj-AbCdEfGhIjKlMnOpQrStUvWx[Yz0-9]*''',
+  '''sk-AbCdEfGhIjKlMnOpQrStUvWx''',
+  '''sk_live_1234567890abcdef''',
+  '''ghp_1234567890abcdefghijklmnopqrstuvwxyz''',
+  '''github_pat_1234567890abcdefghijklmnopqrstuvwxyz''',
+  '''AKIAIOSFODNN7EXAMPLE''',
+  '''npm_1234567890abcdefghijklmnopqrstuvwxyz''',
+  '''eyJhbGciOiJIUzI1NiJ9\.eyJzdWIiOiIxMjM0NSJ9\.c2lnbmF0dXJl''',
+]

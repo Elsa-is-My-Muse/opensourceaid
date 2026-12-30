@@ -1,0 +1,10 @@
+# Local pre-commit secret scanning (Gitleaks).
+# One-time setup:  pip install pre-commit && pre-commit install
+# Manual run:      pre-commit run gitleaks --all-files
+# Users without pre-commit can instead run: git config core.hooksPath .githooks
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+        args: ["--config=.gitleaks.toml", "--redact"]

@@ -1,0 +1,11 @@
+#!/bin/sh
+# Secret scan for staged changes before commit.
+# Enable with: git config core.hooksPath .githooks
+# Requires gitleaks v8.19+ on PATH (https://github.com/gitleaks/gitleaks/releases).
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "pre-commit: gitleaks not found; skipping secret scan (install gitleaks to enable)." >&2
+  exit 0
+fi
+root=$(git rev-parse --show-toplevel) || exit 1
+cd "$root" || exit 1
+gitleaks git --pre-commit --staged --redact --no-banner --config "$root/.gitleaks.toml" .
