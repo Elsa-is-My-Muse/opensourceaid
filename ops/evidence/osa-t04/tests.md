@@ -63,3 +63,14 @@ rebuilt/run on this host; only the two touched suites were built and run.
 - The first local attempt with the older MinGW GCC 6.3 failed on `intrin.h` (POSIX arch header expected a
   Win32/MSVC intrinsic header); GCC 16.2 (MinGW-w64) builds and runs the suites.
 - Behavior on Linux CI (the project's primary platform) was not exercised locally.
+
+## Review round 1 (Codex REQUEST_CHANGES) and fix — commit `1d7e16d`
+
+Codex review (ops/evidence/osa-t04/review.md) found: (1) both Call tests changed/restored the live
+server config (`maxNodesPerMethodCall`) from the client thread, against the public API contract;
+(2) `checkUInt32NodeValue` checked only `out.type`, not scalar shape; (3) optional: share request setup.
+
+Fixes in `1d7e16d`: added a pre-startup config global + `setupLimitedMethodCalls` fixture (limit 2) and
+a dedicated `AsyncMethodCallLimit` Check test case; boundary test uses 2 calls, exceeded test uses 3;
+`initSyncMethodCalls()` helper; `UA_Variant_hasScalarType()` check. Rebuilt and re-ran both suites:
+60 checks / 0 failures (diagnostics), 73 checks / 0 failures (asyncop).

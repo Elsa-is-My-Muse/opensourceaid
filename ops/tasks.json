@@ -324,10 +324,15 @@
           "at": "2026-12-30T11:59:02Z",
           "role": "reviewer",
           "text": "submitted for independent Codex review"
+        },
+        {
+          "at": "2026-12-30T12:05:27Z",
+          "role": "reviewer",
+          "text": "Codex round 1: REQUEST_CHANGES (live config mutation in Call tests; scalar shape check; optional helper); fixed in 1d7e16d with pre-startup fixture; awaiting re-review"
         }
       ],
       "created": "2026-12-30T09:52:19Z",
-      "updated": "2026-12-30T11:59:02Z"
+      "updated": "2026-12-30T12:05:27Z"
     },
     {
       "id": "osa-t05",

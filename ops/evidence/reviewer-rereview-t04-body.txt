@@ -1,0 +1,10 @@
+osa-t04 was amended in place (read-only; do not modify repositories): open62541/open62541 branch osa/osa-t04 is now at 1d7e16d (base 3f45395).
+
+Changes since c25b0c9, addressing your review:
+1. Call limit tests no longer modify live server configuration. Added a global limitMaxNodesPerMethodCall that setup() applies before UA_Server_run_startup(), plus a dedicated checked fixture setupLimitedMethodCalls (limit 2). The two tests are registered in a new AsyncMethodCallLimit Check test case with that fixture: Async_service_call_at_limit sends 2 calls (GOOD, two GOOD results); Async_service_call_toomanyoperations sends 3 calls (BadTooManyOperations, resultsSize 0). No config writes/restores happen while the server runs.
+2. checkUInt32NodeValue() now uses ck_assert(UA_Variant_hasScalarType(&out, &UA_TYPES[UA_TYPES_UINT32])) before dereferencing out.data.
+3. initSyncMethodCalls(calls, count) helper fills the CallMethodRequest entries in a loop; both tests share it.
+
+Verification: rebuilt with MinGW-w64 GCC 16.2 + local libcheck; check_server_ns0_diagnostics.exe 60 checks 0 failures; check_server_asyncop.exe 73 checks 0 failures. Details: G:\test\opensourceaid\ops\evidence\osa-t04\resolution.md.
+
+Diff-only static review: please do not write or compile probe programs. Review git -C G:/test/work/upstream/open62541 diff 3f45395..osa/osa-t04 (two test files), update G:\test\opensourceaid\ops\evidence\osa-t04\review.md with the verdict, and reply with it.
