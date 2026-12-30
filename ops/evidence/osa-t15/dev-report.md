@@ -137,3 +137,41 @@ All run from `G:/test/work/upstream/MetPy` unless noted.
 
 None. The two `tests/calc/test_cross_sections.py` failures are pre-existing environment/dependency
 failures reproduced on the unmodified base commit.
+
+## Follow-up after Codex review (REQUEST CHANGES)
+
+Review: `G:/test/opensourceaid/ops/evidence/osa-t15/review.md`; independent tests:
+`G:/test/opensourceaid/ops/evidence/osa-t15/tests.md`.
+
+New commit on `osa/osa-t15` (parent is `a218f522c55227a3a3ca9d417276a4a2e4acd825`, not amended):
+`a91b4b1e7dbd1d904f67e7a3519dc238e7d354e6` — `Ensure inferred linear cross_section steps include both endpoints`
+(author/committer `Elsa-is-My-Muse <chenkanghao001@outlook.com>`, no attribution trailers).
+
+Changes:
+1. Blocking finding 1 — `src/metpy/interpolate/slices.py`, `_linear_path`: after the zero-count
+   fallback to 100, inferred `steps` is now clamped to at least 2 when `start` and `end` differ
+   (`elif steps < 2 and np.any(start != end): steps = 2`). Explicit user-supplied `steps` semantics
+   are unchanged (explicit `steps=1` still returns only the start).
+2. Nonblocking finding 2 — zero-count fallback documented in `cross_section` and `_linear_path`
+   docstrings (off-grid path spanning no grid coordinates gets 100 samples) and tests added:
+   `test_cross_section_linear_path_default_steps_off_grid_fallback`, parametrized for
+   `(100, 50) -> (300, 150)` and reverse, asserting 100 samples, both off-grid endpoints, and
+   analytic field values 350 and 1050.
+3. Blocking finding 1 regression test — `test_cross_section_linear_path_default_steps_minimum_two`,
+   parametrized for `(100, 100) -> (300, 300)` and reverse on the existing
+   `x=linspace(0, 2000, 5)`, `y=linspace(0, 1000, 6)` grid with omitted `steps`, asserting 2 samples,
+   first/last x and y coordinates, and analytic field values 500 and 1500.
+4. Nonblocking finding 3 — `cross_section` docstring for `start` now states linear endpoints are
+   plain numeric magnitudes in the parsed x/y coordinate units with no automatic Pint conversion.
+   No conversion-error handling was added (kept scope minimal; existing shape validation still
+   raises `ValueError` for non-pair inputs).
+
+Exact commands and results (from `G:/test/work/upstream/MetPy`, Python
+`G:/test/work/venvs/metpy/Scripts/python.exe`):
+- `python -m pytest tests/interpolate/test_slices.py -q` → `26 passed in 2.78s` (22 previous +
+  4 new parametrized cases).
+- `python -m ruff check src/metpy/interpolate/slices.py tests/interpolate/test_slices.py` →
+  `All checks passed!`
+- `git diff --check` → exit 0, no output; `git diff --check db46823..HEAD` → exit 0, no output.
+- `python -m pytest tests/interpolate -q` → `127 passed in 424.42s (0:07:04)` (123 previous +
+  4 new cases; exit 0).

@@ -9,13 +9,13 @@
   "stats": {
     "contributors": 1,
     "volunteers_registered": 0,
-    "projects": 8,
-    "records_total": 8,
-    "pr_total": 8,
+    "projects": 9,
+    "records_total": 9,
+    "pr_total": 9,
     "merged": 1,
     "accepted_manually": 0,
     "accepted": 1,
-    "open": 7,
+    "open": 8,
     "closed_unaccepted": 0,
     "other_total": 0,
     "as_of": "2026-12-30"
@@ -52,8 +52,8 @@
       "accepted": 1,
       "merged": 1,
       "accepted_manually": 0,
-      "pr_total": 8,
-      "pr_open": 7,
+      "pr_total": 9,
+      "pr_open": 8,
       "other": 0,
       "skills": [],
       "interests": [],
@@ -127,6 +127,19 @@
       "status_label": "Open",
       "date": "2026-12-30",
       "summary": "Reuse the active decode walk state when releasing allocations on nested decode errors, avoiding an extra walk stack buffer."
+    },
+    {
+      "id": "2026-12-30-metpy-4264",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "kind_label": "Pull request",
+      "repo": "Unidata/MetPy",
+      "url": "https://github.com/Unidata/MetPy/pull/4264",
+      "status": "open",
+      "status_label": "Open",
+      "date": "2026-12-30",
+      "summary": "Add path_type='linear' to cross_section for straight paths through projection coordinates, with inferred two-ended steps and tests."
     },
     {
       "id": "2026-12-30-localdoc-19",

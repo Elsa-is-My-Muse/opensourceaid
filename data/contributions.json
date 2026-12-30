@@ -57,6 +57,17 @@
       "summary": "Reuse the active decode walk state when releasing allocations on nested decode errors, avoiding an extra walk stack buffer."
     },
     {
+      "id": "2026-12-30-metpy-4264",
+      "contributor": "Elsa-is-My-Muse",
+      "co_contributors": [],
+      "kind": "pr",
+      "repo": "Unidata/MetPy",
+      "url": "https://github.com/Unidata/MetPy/pull/4264",
+      "status": "open",
+      "date": "2026-12-30",
+      "summary": "Add path_type='linear' to cross_section for straight paths through projection coordinates, with inferred two-ended steps and tests."
+    },
+    {
       "id": "2026-12-30-localdoc-19",
       "contributor": "Elsa-is-My-Muse",
       "co_contributors": [],

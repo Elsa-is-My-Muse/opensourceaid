@@ -462,16 +462,16 @@
       "title": "Windows env switching requires .pio cleanup / .pio-link cwd case (#5348)",
       "kind": "development",
       "role": "developer-1",
-      "status": "in_progress",
+      "status": "cancelled",
       "priority": 2,
       "repo": "platformio/platformio-core",
       "issue": 5348,
       "dedupe_key": "platformio/platformio-core#5348",
       "deps": [],
-      "owner": "developer-2",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T16:08:30Z",
+      "lease_expires_at": null,
       "branch": null,
       "artifacts": [],
       "notes": [
@@ -479,17 +479,22 @@
           "at": "2026-12-30T14:08:30Z",
           "role": "developer-2",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T14:16:03Z",
+          "role": "manager",
+          "text": "stopped at pre-flight: competing open PRs platformio/platformio-core#5559 and #5621 already implement the same .pio-link cwd-case fix; not duplicated; CLA requires human signer"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T14:08:30Z"
+      "updated": "2026-12-30T14:16:03Z"
     },
     {
       "id": "osa-t08",
       "title": "MQTT consumer: read MQTT 5 user-properties (#11258)",
       "kind": "development",
       "role": "developer-2",
-      "status": "in_progress",
+      "status": "testing",
       "priority": 2,
       "repo": "influxdata/telegraf",
       "issue": 11258,
@@ -499,17 +504,24 @@
       "attempts": 0,
       "max_retries": 3,
       "lease_expires_at": "2026-12-30T16:08:30Z",
-      "branch": null,
-      "artifacts": [],
+      "branch": "osa/osa-t08",
+      "artifacts": [
+        "ops/evidence/osa-t08/dev-report.md"
+      ],
       "notes": [
         {
           "at": "2026-12-30T14:08:30Z",
           "role": "developer-3",
           "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T14:39:03Z",
+          "role": "developer-3",
+          "text": "dev=developer-3; commit 993e852; short tests + fake v5 broker tests pass, gofmt/vet/golangci-lint clean; tester dispatched"
         }
       ],
       "created": "2026-12-30T09:52:20Z",
-      "updated": "2026-12-30T14:08:30Z"
+      "updated": "2026-12-30T14:39:03Z"
     },
     {
       "id": "osa-t09",
@@ -537,21 +549,34 @@
       "title": "Decouple CAN C-source generator tests from full-file comparison (#782)",
       "kind": "development",
       "role": "developer-1",
-      "status": "ready",
+      "status": "testing",
       "priority": 2,
       "repo": "cantools/cantools",
       "issue": 782,
       "dedupe_key": "cantools/cantools#782",
       "deps": [],
-      "owner": null,
+      "owner": "developer-2",
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": null,
-      "branch": null,
-      "artifacts": [],
-      "notes": [],
+      "lease_expires_at": "2026-12-30T16:16:03Z",
+      "branch": "osa/osa-t10",
+      "artifacts": [
+        "ops/evidence/osa-t10/dev-report.md"
+      ],
+      "notes": [
+        {
+          "at": "2026-12-30T14:16:03Z",
+          "role": "developer-2",
+          "text": "claimed (lease 120m)"
+        },
+        {
+          "at": "2026-12-30T14:34:31Z",
+          "role": "developer-2",
+          "text": "dev commit fd45af2; tests/test_command_line.py structural C-source assertions; pytest 898 passed 27 skipped, ruff clean; reviewer dispatched"
+        }
+      ],
       "created": "2026-12-30T09:52:24Z",
-      "updated": "2026-12-30T09:52:24Z"
+      "updated": "2026-12-30T14:34:31Z"
     },
     {
       "id": "osa-t11",
@@ -608,7 +633,7 @@
       "title": "Classic ELB: cookie stickiness policies (floci #12888)",
       "kind": "development",
       "role": "developer-1",
-      "status": "in_progress",
+      "status": "testing",
       "priority": 1,
       "repo": "floci-io/floci",
       "issue": 12888,
@@ -637,10 +662,15 @@
           "at": "2026-12-30T14:05:49Z",
           "role": "developer-1",
           "text": "tester PASS 68/68 (ctx_a6f9fa321c9d); Codex review REQUEST CHANGES (ctx_35579b3d010b): missing PolicyNames must 400 not clear; reject XML-forbidden cookie chars; dev follow-up ctx_a0ba053777c6 fixing"
+        },
+        {
+          "at": "2026-12-30T14:29:40Z",
+          "role": "developer-1",
+          "text": "dev fix commit 8699e68 (ctx_a0ba053777c6): omitted PolicyNames 400 preserves listener; XML-forbidden cookie chars rejected; persistence/HTTPS/SSL/replacement tests added; Service 51/51, Integration 23/23, Isolation 2/2; round-2 tester+reviewer dispatched"
         }
       ],
       "created": "2026-12-30T12:47:50Z",
-      "updated": "2026-12-30T14:05:49Z"
+      "updated": "2026-12-30T14:29:40Z"
     },
     {
       "id": "osa-t13",
@@ -761,19 +791,22 @@
       "title": "MetPy cross_section: linear path through projection coordinates (#2463)",
       "kind": "development",
       "role": "developer-1",
-      "status": "testing",
+      "status": "done",
       "priority": 1,
       "repo": "Unidata/MetPy",
       "issue": 2463,
       "dedupe_key": "Unidata/MetPy#2463",
       "deps": [],
-      "owner": "developer-1",
+      "owner": null,
       "attempts": 0,
       "max_retries": 3,
-      "lease_expires_at": "2026-12-30T15:08:43Z",
+      "lease_expires_at": null,
       "branch": "osa/osa-t15",
       "artifacts": [
-        "ops/evidence/osa-t15/dev-report.md"
+        "ops/evidence/osa-t15/dev-report.md",
+        "ops/evidence/osa-t15/dev-report.md,ops/evidence/osa-t15/tests.md",
+        "ops/evidence/osa-t15/dev-report.md,ops/evidence/osa-t15/tests.md,ops/evidence/osa-t15/review.md",
+        "ops/evidence/osa-t15/dev-report.md,ops/evidence/osa-t15/tests.md,ops/evidence/osa-t15/review.md,ops/evidence/osa-t15/review-round2.md,ops/approvals/osa-t15.md"
       ],
       "notes": [
         {
@@ -785,10 +818,36 @@
           "at": "2026-12-30T14:08:30Z",
           "role": "developer-1",
           "text": "tester dispatched for independent verification (commit a218f522)"
+        },
+        {
+          "at": "2026-12-30T14:20:54Z",
+          "role": "developer-1",
+          "text": "tester PASS: tests/interpolate 123 passed, test_slices 22 passed, ruff clean; calc 2 pre-existing failures confirmed; Codex review dispatched (ctx_pending)"
+        },
+        {
+          "at": "2026-12-30T14:25:52Z",
+          "role": "developer-1",
+          "text": "Codex review REQUEST CHANGES (ctx_c1aff135ece9): infer >=2 linear samples for distinct endpoints; dev fix dispatched"
+        },
+        {
+          "at": "2026-12-30T14:34:30Z",
+          "role": "developer-1",
+          "text": "fix a91b4b1: clamp inferred linear steps >=2, fallback test + doc; test_slices 26 passed, interpolate 127 passed, ruff clean; round-2 Codex review dispatched"
+        },
+        {
+          "at": "2026-12-30T14:42:36Z",
+          "role": "developer-1",
+          "text": "PR #4264 opened 2026-12-30; Codex round2 APPROVE on a91b4b1; registered 2026-12-30-metpy-4264"
+        },
+        {
+          "at": "2026-12-30T14:42:37Z",
+          "role": "manager",
+          "text": "submitted https://github.com/Unidata/MetPy/pull/4264"
         }
       ],
       "created": "2026-12-30T13:08:43Z",
-      "updated": "2026-12-30T14:08:30Z"
+      "updated": "2026-12-30T14:42:37Z",
+      "pr_url": "https://github.com/Unidata/MetPy/pull/4264"
     },
     {
       "id": "osa-t16",

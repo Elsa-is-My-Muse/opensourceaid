@@ -1,0 +1,104 @@
+# OSA-T10 — Decouple CAN C-source generator tests from full-file comparison
+
+## Issue and policy verification
+
+- Issue: https://github.com/cantools/cantools/issues/782
+  - State: open, unassigned, no linked PR that fixes it (timeline checked with
+    `gh api repos/cantools/cantools/issues/782/timeline --paginate`).
+  - The only cross-referenced PR, #783 ("feat: add is_in_phys_range() to
+    generated C source"), is the merged feature that motivated the issue; it
+    is not a competing fix for #782.
+  - Comments describe a preference for avoiding full-file reference
+    comparison; the last comments mention a fork-only experiment
+    (`ilovegarick/cantools:test/generated-c-range-check`) and a standalone C99
+    harness, not an upstream PR or branch.
+  - Searched upstream PRs with `gh pr list --repo cantools/cantools --state all
+    --search "generate_c_source"` and `--search "782"`: no competing PR found.
+- Repository policy: no `CONTRIBUTING*`, `.github/PULL_REQUEST_TEMPLATE*`, or
+  AI-policy file exists in the cloned repository. `.github/workflows/
+  pythonpackage.yml` defines the expected checks: `tox -e gh` (pytest),
+  `tox -e codegen` (CMake compile/run), `tox -e mypy`, `tox -e ruff`.
+  No upstream comments/labels/PRs/branches were modified, and nothing was
+  pushed.
+
+## Workspace / branch / commit
+
+- Clone: `G:/test/work/upstream/cantools` (shallow clone of `master`, base
+  commit `3e8712d`).
+- Branch: `osa/osa-t10` (created from `master`).
+- Commit: `fd45af2bfa3c582025a8f455377763e902c36652`
+  - Message: `test: decouple C source generator tests from full-file comparison`
+  - No AI attribution trailers.
+
+## Changed files
+
+- `tests/test_command_line.py`
+  - Removed `assert_files_equal`, `read_utf8_file`, and `remove_date_time`.
+  - Added structural C-output helpers that strip comments, normalize
+    signatures/whitespace, and parse header prototypes, source definitions,
+    struct members (including bit-field widths), and macros.
+  - Added `assert_c_source_structure` / `assert_c_source_matches_database`,
+    which verify against the loaded database:
+    - include guard and standard includes;
+    - frame ID, length, extended-frame, cycle-time, message-name and
+      signal-name macros with expected values;
+    - structs and member raw C types, excluding excluded messages and
+      preserving bit-field widths under `--bit-fields`;
+    - header declarations and source definitions for pack/unpack/init and
+      per-signal encode/decode/is_in_range/is_in_phys_range functions,
+      with raw/physical types, `--no-floating-point-numbers`,
+      `--use-float`, `--no-exact-integers`, and `--node` filtering;
+    - `--use-round` including `<math.h>` and calling `round()`.
+  - Converted all `assert_files_equal` users:
+    `test_generate_c_source`,
+    `test_generate_c_source_no_signal_encode_decode`,
+    `test_generate_c_source_sender_node_no_signal_encode_decode`,
+    `test_generate_c_source_database_name`,
+    `test_generate_c_source_working_directory` (cleanup now in `finally`),
+    `test_generate_c_source_bit_fields`,
+    `test_generate_c_source_sender_node`,
+    `test_generate_c_source_generate_fuzzer` (now checks fuzzer test function
+    per message, `LLVMFuzzerTestOneInput`, calls, and makefile source names),
+    `test_generate_c_source_sym`.
+  - Added explicit normalized checks for representative motohawk functions
+    and choices macros.
+- `tests/files/c_source/*` was intentionally **not deleted**: `README.rst`
+  links to `tests/files/c_source/motohawk.h`, `motohawk.c`,
+  `my_database_name.*`, `motohawk_no_floating_point_numbers.*`, and
+  `motohawk_sender_node.*` as documentation examples. No test reads these
+  files anymore.
+
+## Commands and results
+
+Environment created outside the repo:
+`uv venv G:/test/work/venv-osa-t10 --python 3.13`
+then `uv pip install -e ".[dev]" pytest parameterized freezegun` and
+`uv pip install diskcache`. Python 3.13.7, pytest 9.2.0, editable install of
+this checkout.
+
+| Command | Result |
+| --- | --- |
+| `python -m pytest tests/test_command_line.py -k generate_c_source -q` (first run) | 21 passed, 1 failed: explicit motohawk `assertIn` used a mismatched newline-space snippet; fixed to use normalized parsed signature. |
+| `python -m pytest tests/test_command_line.py -q` | **52 passed** |
+| `python -m ruff check tests/test_command_line.py` | **All checks passed!** |
+| `python -m ruff check src tests` | **All checks passed!** |
+| `python -m pytest tests/test_command_line.py tests/test_c_source.py -q` | **62 passed, 5 warnings** (expected UserWarnings from collision tests) |
+| `python -m pytest -q` (first full run, without optional `diskcache`) | 894 passed, 27 skipped, 4 failed (`tests/test_database.py`: `test_cache_env_var`, `test_database_comment_reparses_legacy_cache`, `test_kcd_document_comment_reparses_legacy_cache`, `test_message_receivers_reparse_legacy_cache`; failures due optional `diskcache` not installed / `AttributeError: module 'cantools.database' has no attribute 'diskcache'`) |
+| `uv pip install diskcache` then `python -m pytest tests/test_database.py -q` | **429 passed, 747 warnings** |
+| `python -m pytest -q` (full suite with diskcache) | **898 passed, 27 skipped, 1223 warnings** |
+
+## Unverified / gaps
+
+- Did not run `tox -e codegen` (CMake compile of generated C) or full `tox`
+  environments; only Python tests and ruff were run locally. The C codegen
+  suite is not affected by these test-only changes, but CI should confirm.
+- Did not run `tox -e mypy`; mypy config excludes `tests/` (`exclude =
+  "^(?!src).*$"`).
+- Local pytest is 9.2.0, while CI/tox pins `pytest==7.4.*`; tests use standard
+  unittest/assertions and should be compatible, but exact pinned-version run
+  was not performed.
+- Did not update README links or delete documentation-only reference fixtures;
+  these outputs are now snapshots rather than test goldens.
+- No formatting change test was added; structural parsing was designed for
+  whitespace/wrapping/order/additive changes, but only current generator
+  output was exercised.
