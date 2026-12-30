@@ -1,18 +1,5 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T07:58:51Z",
-  "requests": [
-    {
-      "number": 3,
-      "title": "[Help] ledger-notes: CSV export crashes on Windows 11 — need a reproduction",
-      "url": "https://github.com/Elsa-is-My-Muse/opensourceaid/issues/3",
-      "author": "Elsa-is-My-Muse",
-      "labels": [
-        "help wanted"
-      ],
-      "created_at": "2026-12-30T06:23:33Z",
-      "updated_at": "2026-12-30T06:23:33Z",
-      "excerpt": "SAMPLE — replace with a real project before publishing. Fictional project: example-org/ledger-notes . This post demonstrates the fields and the level of detail that gets answered…"
-    }
-  ]
+  "generated_at": "2026-12-30T08:07:09Z",
+  "requests": []
 }
