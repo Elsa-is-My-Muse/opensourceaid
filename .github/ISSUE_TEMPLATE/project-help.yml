@@ -8,7 +8,7 @@ body:
       value: |
         **Write in any language — use the one that is clearest for you. / 可以用任何语言填写。**
         One issue, one problem. Public links only: never paste API keys, passwords, private logs, or internal code.
-        Read the [guide for help seekers](https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/docs/guides/for-help-seekers.md) first.
+        Read the [guide for help seekers](https://github.com/Elsa-is-My-Muse/opensourceaid/blob/main/docs/guides/for-help-seekers.md) first.
   - type: input
     id: project
     attributes:

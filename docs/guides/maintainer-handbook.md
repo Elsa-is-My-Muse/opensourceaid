@@ -9,7 +9,7 @@ README.md                 Main page (English) + auto-updated stats block
 README.<lang>.md          Translations (9 languages)
 CONTRIBUTIONS.md          Generated ledger
 HALL_OF_FAME.md           Generated wall + tiers
-data/meta.json            Name, tagline, repo slug (replace YOUR_GITHUB_USERNAME here)
+data/meta.json            Name, tagline, repo slug (replace Elsa-is-My-Muse here)
 data/contributions.json   Verified records (source of truth)
 data/volunteers.json      Volunteer profiles (source of truth)
 scripts/build.py          Generates the files above + docs/data.json + badges
@@ -60,7 +60,7 @@ Create these labels in the repository (script: `scripts/init_labels.sh`, require
 
 ## Publishing checklist (one time)
 
-1. Create the GitHub repository and replace `YOUR_GITHUB_USERNAME/opensourceaid` in `data/meta.json` (used for dashboard issue links).
+1. Create the GitHub repository and replace `Elsa-is-My-Muse/opensourceaid` in `data/meta.json` (used for dashboard issue links).
 2. Push the repository, then check **Settings → General**:
    - Description: `Lend a hand — or a GPU — to open source projects that need it. Global volunteer mutual aid for open source.`
    - Website: your GitHub Pages URL once enabled.

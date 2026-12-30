@@ -2,8 +2,8 @@
   "meta": {
     "name": "OpenSourceAid",
     "tagline": "Lend a hand — or a GPU — to open source projects that need it.",
-    "repo": "YOUR_GITHUB_USERNAME/opensourceaid",
-    "repo_url": "",
+    "repo": "Elsa-is-My-Muse/opensourceaid",
+    "repo_url": "https://github.com/Elsa-is-My-Muse/opensourceaid",
     "as_of": "2026-12-30"
   },
   "stats": {

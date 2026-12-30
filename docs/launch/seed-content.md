@@ -10,7 +10,7 @@ Related docs: [launch-plan.md](launch-plan.md) · [posts.md](posts.md) · [maint
 - [ ] Replace `<OWNER>` in issue links.
 - [ ] Labels exist: `help wanted`, `contribution`, `volunteer`, `community`. See `scripts/init_labels.sh`.
 - [ ] Discussions are enabled (**Settings → Features → Discussions**) and the categories below are created.
-- [ ] Placeholders like `YOUR_GITHUB_USERNAME` are gone from `data/meta.json` and the issue forms.
+- [ ] Placeholders like `Elsa-is-My-Muse` are gone from `data/meta.json` and the issue forms.
 - [ ] Every "SAMPLE" issue is either replaced with a real project/contribution or closed after a week.
 
 > **Honesty rule for seed content:** do not invent contribution records, stars, user counts, or partner organizations. The sample issues below are explicitly labelled as examples and use fictional projects (`example-org/ledger-notes`). Never copy a sample link into `data/contributions.json`.

@@ -8,7 +8,7 @@ body:
       value: |
         **Public links only.** A maintainer will open each link to verify the status before it appears in `CONTRIBUTIONS.md` / the Hall of Fame.
         The accepted total is the sum of merged and manually accepted PRs; a passing test run, an approving review, and an actual merge are checked as separate facts.
-        Rules: [docs/guides/contribution-rules.md](https://github.com/YOUR_GITHUB_USERNAME/opensourceaid/blob/main/docs/guides/contribution-rules.md)
+        Rules: [docs/guides/contribution-rules.md](https://github.com/Elsa-is-My-Muse/opensourceaid/blob/main/docs/guides/contribution-rules.md)
   - type: textarea
     id: items
     attributes:
