@@ -7,7 +7,7 @@
 | Upstream repo | EVerest/EVerest |
 | Upstream issue | https://github.com/EVerest/EVerest/issues/3726 |
 | Task | osa-t28 — libocpp ChangeConfiguration accepts SupplyVoltage=0 causing FLT_MAX/0W |
-| Branch / commit | `osa/osa-t28` at `9e490ddb` (base from dev report), local clone `G:\test\work\upstream\EVerest`; not pushed |
+| Branch / commit | `osa/osa-t28` at `9e490ddb` (base from dev report), local clone `G:\test\work\upstream\EVerest`; fork branch `Elsa-is-My-Muse/everest-core:fix/supply-voltage-zero` (pushed) |
 | Diff scope | See `ops/evidence/osa-t28/dev-report.md` (v16 config backends/schemas + profile schedule guard + tests) |
 | Developer | developer-2 (Claude, deepseek-flash[1m]) |
 | Independent review | Codex `gpt-6.3-astra`: **APPROVE** (`ops/evidence/osa-t28/review.md`); optional hardening for simultaneous negative voltage + phase count |
@@ -30,4 +30,5 @@
 
 ## Follow-up
 
-- If owner approves and submits: push branch to `Elsa-is-My-Muse/EVerest` fork, open PR against `main`, register in `data/contributions.json`.
+- Draft PR material for the human to rewrite: `ops/submission/pr-bodies/osa-t28-everest-3726.md`.
+- If owner approves and submits: open PR from `Elsa-is-My-Muse:fix/supply-voltage-zero` against `main` with a human-written description, then register in `data/contributions.json`.
