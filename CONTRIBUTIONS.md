@@ -4,25 +4,25 @@
 
 ## Verified results
 
-As of **2026-12-30**, verified records from **1 contributors** cover **16 upstream projects**: **19 pull requests** (**1 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
+As of **2026-12-30**, verified records from **1 contributors** cover **16 upstream projects**: **19 pull requests** (**2 accepted**) plus **0 other deliveries** (patches, reviews, reproductions, docs, tests, translations).
 
 | Upstream PRs | Merged | Accepted manually | Open | Closed, not accepted |
 | ---: | ---: | ---: | ---: | ---: |
-| 19 | 1 | 0 | 18 | 0 |
+| 19 | 2 | 0 | 14 | 3 |
 
 ## By volunteer
 
 | Volunteer | Tier | PRs | Merged | Accepted manually | Open | Closed, not accepted | Other deliveries |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 19 | 1 | 0 | 18 | 0 | 0 |
+| [elsa-is-my-muse](https://github.com/elsa-is-my-muse) | Rising Hand | 19 | 2 | 0 | 14 | 3 | 0 |
 
 ## Pull request records
 
 | Date | Contributor | Project | Upstream link | Status | What was done |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | wasm-micro-runtime/wasm-micro-runtime | [link](https://github.com/wasm-micro-runtime/wasm-micro-runtime/pull/5361) | Open | Quiet signalling NaN in scalar f32/f64 ceil/floor/trunc/nearest in classic and fast interpreters with unit and regression tests. |
-| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-udsoncan | [link](https://github.com/pylessard/python-udsoncan/pull/323) | Open | Treat only response code 0x00 as positive and reject a 0x00 code inside a negative response. |
-| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-can-isotp | [link](https://github.com/pylessard/python-can-isotp/pull/168) | Open | Make blocking ISO-TP recv() wait for an in-progress multi-frame reception instead of timing out mid-message. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-udsoncan | [link](https://github.com/pylessard/python-udsoncan/pull/323) | Closed (not accepted) | Treat only response code 0x00 as positive and reject a 0x00 code inside a negative response. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pylessard/python-can-isotp | [link](https://github.com/pylessard/python-can-isotp/pull/168) | Closed (not accepted) | Make blocking ISO-TP recv() wait for an in-progress multi-frame reception instead of timing out mid-message. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | pegainfer-project/pegainfer | [link](https://github.com/pegainfer-project/pegainfer/pull/1385) | Open | Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | eclipse-paho/paho.mqtt.c | [link](https://github.com/eclipse-paho/paho.mqtt.c/pull/1788) | Open | Make MQTTAsync disconnect complete promptly by servicing pending disconnect deadlines outside the 3s timeout throttle, with regression tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | eclipse-paho/paho.mqtt.c | [link](https://github.com/eclipse-paho/paho.mqtt.c/pull/1786) | Open | Reject wildcard characters in PUBLISH topic names across packet parsing, serialization, client APIs and restored persisted commands, with MQTT 3.1.1/5 tests. |
@@ -36,9 +36,9 @@ As of **2026-12-30**, verified records from **1 contributors** cover **16 upstre
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | FujiNetWIFI/fujinet-firmware | [link](https://github.com/FujiNetWIFI/fujinet-firmware/pull/2969) | Open | Clamp mbedTLS writes in mg_tls_send so partial records/retry do not drop FTPS upload bytes, with host tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | FreeRTOS/FreeRTOS-Plus-TCP | [link](https://github.com/FreeRTOS/FreeRTOS-Plus-TCP/pull/1446) | Open | Accept ACK+FIN in eSYN_RECEIVED, transition to ESTABLISHED and process FIN with sequence-gap protection and CMock tests. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | cduck/drawsvg | [link](https://github.com/cduck/drawsvg/pull/160) | Open | Add opt-in transparent GIF output (gif_transparency / gif_alpha_threshold) to save_video with Pillow-backed palette handling and tests. |
-| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | brunnojob/devrescue | [link](https://github.com/brunnojob/devrescue/pull/65) | Open | Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | brunnojob/devrescue | [link](https://github.com/brunnojob/devrescue/pull/65) | Merged | Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats. |
 | 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | contiki-ng/contiki-ng | [link](https://github.com/contiki-ng/contiki-ng/pull/3388) | Open | Fix build with SICSLOWPAN_COMPRESSION_IPV6 and FRAG=0 by guarding IPHC branch and frag_size, with compile-base coverage. |
-| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | cantools/cantools | [link](https://github.com/cantools/cantools/pull/1042) | Open | Decouple generate_c_source tests from full-file snapshots using structural assertions over generated C, macros, structs, functions and fuzzer build. |
+| 2026-12-30 | [Elsa-is-My-Muse](https://github.com/Elsa-is-My-Muse) | cantools/cantools | [link](https://github.com/cantools/cantools/pull/1042) | Closed (not accepted) | Decouple generate_c_source tests from full-file snapshots using structural assertions over generated C, macros, structs, functions and fuzzer build. |
 
 ## Other deliveries
 

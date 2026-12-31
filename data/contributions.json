@@ -19,7 +19,7 @@
       "kind": "pr",
       "repo": "pylessard/python-udsoncan",
       "url": "https://github.com/pylessard/python-udsoncan/pull/323",
-      "status": "open",
+      "status": "closed_unaccepted",
       "date": "2026-12-30",
       "summary": "Treat only response code 0x00 as positive and reject a 0x00 code inside a negative response."
     },
@@ -30,7 +30,7 @@
       "kind": "pr",
       "repo": "pylessard/python-can-isotp",
       "url": "https://github.com/pylessard/python-can-isotp/pull/168",
-      "status": "open",
+      "status": "closed_unaccepted",
       "date": "2026-12-30",
       "summary": "Make blocking ISO-TP recv() wait for an in-progress multi-frame reception instead of timing out mid-message."
     },
@@ -184,7 +184,7 @@
       "kind": "pr",
       "repo": "brunnojob/devrescue",
       "url": "https://github.com/brunnojob/devrescue/pull/65",
-      "status": "open",
+      "status": "merged",
       "date": "2026-12-30",
       "summary": "Add --redact flag to mask bearer tokens, API keys, passwords and emails across all exported report formats."
     },
@@ -206,7 +206,7 @@
       "kind": "pr",
       "repo": "cantools/cantools",
       "url": "https://github.com/cantools/cantools/pull/1042",
-      "status": "open",
+      "status": "closed_unaccepted",
       "date": "2026-12-30",
       "summary": "Decouple generate_c_source tests from full-file snapshots using structural assertions over generated C, macros, structs, functions and fuzzer build."
     }
