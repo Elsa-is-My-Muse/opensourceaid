@@ -16,9 +16,9 @@ Every verified contribution earns a place here. The wall is generated from `data
 
 ## Wall of Fame
 
-### [elsa-is-my-muse](https://github.com/elsa-is-my-muse) — **Rising Hand**
+### [elsa-is-my-muse](https://github.com/elsa-is-my-muse) — **Skilled Hand**
 
-- PRs: 19 (merged 2, accepted manually 0, open 14, closed 3)
+- PRs: 19 (merged 4, accepted manually 0, open 11, closed 4)
 - Details: [CONTRIBUTIONS.md](CONTRIBUTIONS.md)
 
 ## How to join the wall

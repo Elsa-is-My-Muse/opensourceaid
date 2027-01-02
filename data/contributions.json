@@ -41,7 +41,7 @@
       "kind": "pr",
       "repo": "pegainfer-project/pegainfer",
       "url": "https://github.com/pegainfer-project/pegainfer/pull/1385",
-      "status": "open",
+      "status": "merged",
       "date": "2026-12-30",
       "summary": "Remove the stale clippy-comm pre-commit hook and dead taplo exclude entries."
     },
@@ -85,7 +85,7 @@
       "kind": "pr",
       "repo": "nanopb/nanopb",
       "url": "https://github.com/nanopb/nanopb/pull/1278",
-      "status": "open",
+      "status": "closed_unaccepted",
       "date": "2026-12-30",
       "summary": "Reuse the active decode walk state when releasing allocations on nested decode errors, avoiding an extra walk stack buffer."
     },
@@ -151,7 +151,7 @@
       "kind": "pr",
       "repo": "FujiNetWIFI/fujinet-firmware",
       "url": "https://github.com/FujiNetWIFI/fujinet-firmware/pull/2969",
-      "status": "open",
+      "status": "merged",
       "date": "2026-12-30",
       "summary": "Clamp mbedTLS writes in mg_tls_send so partial records/retry do not drop FTPS upload bytes, with host tests."
     },
